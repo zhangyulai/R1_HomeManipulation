@@ -1,4 +1,6 @@
-# Generated demo pages and reports embed images and simulation data.
-/v6.html linguist-generated=true
-/v6_layouts.html linguist-generated=true
-/outputs/reports/*.html linguist-generated=true
+# These generated pages embed images and recorded simulation data.
+# Count the hand-written template in v6/viewer.html as source.
+v6.html                                 linguist-generated linguist-detectable=false
+v6_layouts.html                         linguist-generated linguist-detectable=false
+outputs/reports/v6_clutter.html         linguist-generated linguist-detectable=false
+outputs/reports/v6_crowd_timeline.html  linguist-generated linguist-detectable=false
