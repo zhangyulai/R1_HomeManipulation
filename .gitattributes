@@ -1,0 +1,4 @@
+# Generated demo pages and reports embed images and simulation data.
+/v6.html linguist-generated=true
+/v6_layouts.html linguist-generated=true
+/outputs/reports/*.html linguist-generated=true
