@@ -2,6 +2,8 @@
 
 **Unitree R1 EDU · MuJoCo · Python · V6.0**
 
+[V6 源码占比](#代码与数据)　**Python 98.6%** · HTML 1.2% · Shell 0.2%
+
 [下载单次取送视频（1080p，3 分 24 秒）](https://github.com/zhangyulai/R1_HomeManipulation/releases/download/v6.0.0/v6_arrival.mp4) · [完整录像与实验数据](https://github.com/zhangyulai/R1_HomeManipulation/releases/tag/v6.0.0) · [一键下载](#下载实验数据)
 
 > 帮我找一罐可乐，送到客厅茶几上。
@@ -303,6 +305,8 @@ bash scripts/run_v6.sh verify --decode
 </details>
 
 ## 代码与数据
+
+首页的源码占比按 V6 项目文件的字节数计算，排除第三方依赖和 4 个自动生成的 HTML 展示页。统计范围包括 284 个 Python 文件、手写的 `v6/viewer.html` 和 5 个 Shell 脚本，共 1,818,975 字节。
 
 | 路径 | 用途 |
 | --- | --- |
