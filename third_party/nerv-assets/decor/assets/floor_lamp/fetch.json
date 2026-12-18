@@ -1,0 +1,63 @@
+{
+  "source": "polyhaven",
+  "source_id": "modern_ceiling_lamp_01",
+  "license": "CC0-1.0",
+  "author": "James Ray Cock",
+  "label": "现代灯具",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 2944,
+      "sha256": "987db459f277946de212b684ab73b4b897c436cc347b06502c8ad52e47851a7c",
+      "offset": [
+        0.0,
+        0.0,
+        -0.32218
+      ],
+      "half": [
+        0.21582,
+        0.21583,
+        0.15359
+      ],
+      "png": "p0.png"
+    },
+    {
+      "obj": "p1.obj",
+      "tris": 2354,
+      "sha256": "d9382d72f21e744882c3f39bc1be47399453c9ccfb2a6d669f5e37d22c5dbf6d",
+      "offset": [
+        -0.0,
+        -0.0,
+        0.11845
+      ],
+      "half": [
+        0.14736,
+        0.14737,
+        0.35733
+      ],
+      "png": "p1.png"
+    },
+    {
+      "obj": "p2.obj",
+      "tris": 304,
+      "sha256": "e03f525bbfbed706d63c0159c3869b97b140ddfae771619c91476a1bfc4e898a",
+      "offset": [
+        0.0,
+        -0.0,
+        -0.27714
+      ],
+      "half": [
+        0.03556,
+        0.03556,
+        0.04282
+      ],
+      "png": "p2.png"
+    }
+  ],
+  "tris": 5602,
+  "size": [
+    0.4316,
+    0.4317,
+    0.9516
+  ]
+}

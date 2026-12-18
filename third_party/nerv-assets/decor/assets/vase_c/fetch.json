@@ -1,0 +1,31 @@
+{
+  "source": "polyhaven",
+  "source_id": "ceramic_vase_04",
+  "license": "CC0-1.0",
+  "author": "James Ray Cock",
+  "label": "现代壶形瓶",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 4000,
+      "sha256": "b7aa0c98bda16a5a7c5350a00b3b5efd966be873f69170167e7a9fa6473e5c96",
+      "offset": [
+        8e-05,
+        -4e-05,
+        -0.0
+      ],
+      "half": [
+        0.09037,
+        0.0906,
+        0.17097
+      ],
+      "png": "p0.png"
+    }
+  ],
+  "tris": 4000,
+  "size": [
+    0.1811,
+    0.1811,
+    0.3419
+  ]
+}

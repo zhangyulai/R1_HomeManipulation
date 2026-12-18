@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>陌生住宅里的 R1　/　MuJoCo 取送实验</title>
+<style>
+:root{--ink:#163337;--ink2:#284b50;--mint:#c6f0c6;--leaf:#006457;--muted:#526968;--line:#d5dfdc;--paper:#f5f6f2;--orange:#b53e17}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,nav,header,.wrap{max-width:1460px;margin:auto;padding-inline:4%}nav,header,.row,.options,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,header,.row{justify-content:space-between}nav{padding-block:19px;border-bottom:1px solid #ffffff25;font-size:14px}.brand b{padding:3px 10px;color:var(--ink);background:var(--mint);border-radius:7px;letter-spacing:1px}.brand,.eyebrow{font-weight:700}.night{background:#10282d;color:white}nav a{color:#d7e9e5;text-decoration:none}nav a:hover,.night a:hover{color:white}nav .options{gap:22px}
+a{color:var(--leaf);text-underline-offset:4px}.night main a,.night .wrap a{color:var(--mint)}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,3.6vw,50px);line-height:1.35;letter-spacing:-.035em}header{padding-block:32px 23px;align-items:end}h2{font-size:clamp(24px,2.55vw,36px);line-height:1.35;letter-spacing:-.02em}h3{font-size:20px}.eyebrow{font:600 12px/1.8 ui-monospace,monospace;letter-spacing:.14em;color:var(--leaf);margin-bottom:5px}.night .eyebrow{color:#a0dfc0}.small,small{font-size:14px;color:var(--muted);line-height:1.65}.night .small{color:#b1c9c6}
+button,select{font:inherit;font-size:14px;font-weight:600;cursor:pointer;touch-action:manipulation;color:var(--ink);border:1px solid var(--line);padding:8px 13px;border-radius:8px;background:white}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #f28f44;outline-offset:3px}button:hover,select:hover{border-color:var(--leaf)}button:disabled{cursor:default;opacity:.28}.night button{color:white;border-color:#719297;background:transparent}.night button[aria-pressed=true],.night button:hover{color:var(--ink);background:var(--mint);border-color:var(--mint)}.night .wrap{padding-bottom:28px}.night .row{margin:15px 0 6px}.night .row a{font-size:14px}
+#stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(205px,20%);border-radius:14px;overflow:hidden;background:#091b20}video{display:block;width:100%;aspect-ratio:16/9;align-self:center}aside{position:relative;min-width:0}#chapters{position:absolute;inset:0;overflow:auto;padding:14px 11px;scrollbar-color:#3d6265 #0a2125}#chapters button{display:flex;width:100%;text-align:left;gap:15px;align-items:center;padding:9px;color:#d4e4e4;border:none;font-weight:450;font-size:14px}#chapters time{font:13px monospace;color:#96b4b5}#chapters button[aria-current=true],#chapters button:hover{background:#214445;color:var(--mint)}#chapters button[aria-current=true] time{color:#9ee9b4}
+section{padding:39px 0;border-bottom:1px solid var(--line)}section>p{color:var(--muted);margin:9px 0 21px;max-width:85ch}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:19px 0}.cards>div,.card{background:white;border:1px solid var(--line);border-radius:13px;padding:20px;min-width:0}.cards>div{padding:14px 20px}.cards strong{display:block;font-size:clamp(23px,2.5vw,34px);line-height:1.5;letter-spacing:-.03em}.cards span{font-size:14px;color:var(--muted)}.cards em{display:block;font-size:12px;color:var(--leaf);font-style:normal}.cards .fail em,.warn{color:var(--orange)}
+.pair{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,1fr);gap:18px;align-items:start}.pair.trip{grid-template-columns:minmax(0,1fr) minmax(300px,1.16fr)}.card p{margin-block:10px}.stack{display:grid;gap:16px;min-width:0}
+#matrix{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:15px 0 8px}#matrix button{padding:6px 0;background:#d4efe4;color:#104940;border:none;font-size:13px;border-radius:5px}#matrix button.fail{background:#ffd5ba;color:#833213}#matrix button[aria-current=true]{outline:2px solid #163337;outline-offset:1px;background:#13595a;color:white}
+.list{margin:8px 0;font-size:14px}.list div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #e0e6e4;padding-block:5px;gap:10px}.list b{text-align:right;overflow-wrap:anywhere}.list span{color:var(--muted)}#why{font-size:14px;overflow-wrap:anywhere}.legend{display:flex;flex-wrap:wrap;gap:5px 13px;font-size:13px;color:var(--muted);margin-block:6px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+canvas{width:100%;display:block;border-radius:11px}#map{background:#ebebe1}#cloud{background:#112a30;cursor:grab;touch-action:none}input[type=range]{width:100%;accent-color:var(--leaf);cursor:pointer}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid a{font-size:14px;margin-right:12px}.volume{margin:18px 0 0}.volume .options{justify-content:space-between}.volume p{font-size:14px}.time{font:600 14px ui-monospace,monospace}.foot{padding:24px 0 52px}.foot a{margin-right:16px}.detail{margin:12px 0;background:#e5eeea;padding:14px 18px;border-radius:11px}.foot p{margin-top:8px}
+@media(max-width:1020px){#stage,.pair,.pair.trip{grid-template-columns:1fr}#chapters{position:relative;display:flex;gap:4px;padding:9px;white-space:nowrap}#chapters button{width:auto;gap:9px}.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.card{padding:17px}.pair{gap:15px}.stack{gap:14px}}
+@media(max-width:570px){body{font-size:15px}nav,header,main,.wrap{padding-inline:14px}nav .options{gap:13px}nav{padding-block:12px;gap:6px}header{padding-block:17px}section{padding-block:25px}.night .wrap{padding-bottom:17px}button,select{font-size:13px;padding:7px 10px}.options{gap:6px}.cards{gap:7px}.cards>div{padding:10px 12px}.cards em{font-size:11px}.cards span{font-size:13px}#matrix{gap:4px}#matrix button{font-size:11px;padding:8px 0}.card{padding:13px}.night .row{gap:7px}.small,small{font-size:13px}.foot a{margin-right:9px}.brand{font-size:13px}}
+</style></head><body>
+<div class="night"><nav><div class="brand"><b>R1</b> 家庭移动操作　/　V6.0</div><div class="options"><a href="#video">录像</a><a href="#tests">盲测与地图</a><a href="#vision">三维点云</a><a href="#stress">专项实验</a></div></nav>
+<header id="video"><div><div class="eyebrow">MUJOCO　 /　 UNITREE R1 EDU　 /　 26 DOF</div><h1>第一次走进这间屋子</h1></div><div id="films" class="options"></div></header>
+<div class="wrap"><div id="stage"><video id="movie" controls playsinline preload="metadata"></video><aside><div id="chapters"></div></aside></div>
+<div class="row"><p id="note"></p><div class="options"><a id="download" download>下载 1080p 录像</a><a id="proof">本次核验</a></div></div>
+<p class="small">两段均为原速连续仿真。右下角从上到下是头部、左腕与右腕相机，按当时的机器人姿态同步重绘。控制器在需要时读取带噪声的 RGB-D。</p></div></div>
+<main>
+<section id="tests"><div class="eyebrow">01　/　BLIND EVALUATION</div>
+<div class="row"><h2>空地图起步，逐次核对</h2><a href="outputs/reports/v6_trials.csv" download>下载 100 次记录（CSV）</a></div>
+<p>十套不同外墙轮廓的住宅，每套十次。每次在全屋可安全站立区域抽取位置，朝向全周随机。试验开始时不读取历史地图。每户另做一次全屋扫描，仅供覆盖率评分与回看。</p>
+<div id="scores" class="cards"></div><div class="pair trip">
+<div class="stack">
+<div class="card"><div class="row"><h3>选择一次任务</h3><select id="filter" aria-label="筛选试次"><option value="all">全部试次</option><option value="errors">未通过</option><option value="miss">首次空抓</option><option value="gaps">支撑异常</option><option value="cross">空手返回厨房</option><option value="left">左手送达</option><option value="right">右手送达</option></select></div><div id="matrix"></div>
+<div class="legend"><span><i style="background:#a9dbc9"></i>送达</span><span><i style="background:#ffbb8b"></i>未通过</span><span>每行对应一套住宅，数字是编号末两位</span></div></div>
+<div class="card" id="trial"><div class="row"><h3 id="title"></h3><a id="raw">本次原始数据</a></div><div class="list" id="values"></div><p id="why" class="warn"></p></div>
+</div>
+<div class="card"><div class="row"><h3 id="room"></h3><select id="floor" aria-label="户型"></select></div>
+<div class="volume"><canvas id="map" width="790" height="764" aria-label="地面识别结果和路线"></canvas><div class="legend"><span><i style="background:#add9cb"></i>已测地面</span><span><i style="background:#506869"></i>障碍物</span><span><i style="background:#f16d40"></i>未识别地面</span><span><i style="background:#3559b2"></i>空手</span><span><i style="background:#ad3e0e"></i>持物</span><span><i style="background:#923278"></i>行人观测</span></div>
+<input id="clock" type="range" min="0" max="1" value="0" step=".02" aria-label="路线进度"><div class="options"><button id="play">回看路线</button><span class="time" id="time"></span><a id="gridfile">建图记录</a></div>
+<p id="mapnote" class="small"></p><p class="small">底图来自独立扫描。折线连结每个步行段的目标站位，按段结束时刻插值，圆点显示最近一次行人观测。这里使用重置坐标做离线对齐。</p></div></div>
+</div><p class="detail" id="limits"></p></section>
+<section id="vision"><div class="eyebrow">02　/　HEAD RGB-D</div><h2>跟着头部相机看点云</h2><p>可乐录像中的深度图经相机内参反投影，再用运动估计变换到同一坐标系。每个 3.2 厘米体素只保留最早的测量点。拖动旋转，滚轮缩放，滑动时间轴查看新增观测。</p>
+<div class="pair"><canvas id="cloud" width="980" height="600" aria-label="可旋转的头部深度点云"></canvas><div class="card"><h3>从客厅到厨房</h3><div class="list" id="cloudInfo"></div><input type="range" id="cloudTime" step=".01" min="0" aria-label="点云进度"><div class="options"><button id="sync">跳到录像当前时间</button><button id="reset">复位视角</button></div><p class="small">画面空白通常由遮挡或未采样造成。点云只来自这次取罐任务。右腕相机负责近距离对准，三路展示窗均随关节运动。</p></div></div></section>
+<section id="stress"><div class="eyebrow">03　/　SPECIAL TESTS</div><h2>从单次动作到连续任务</h2><p>以下各项独立计分，场景和扰动条件不同。已建图场景、开发场景和重跑结果均不计入空地图盲测。</p><div class="grid" id="extra"></div></section>
+<div class="foot"><a href="outputs/reports/v6_protocol.json">试验协议</a><a href="outputs/reports/v6_plan.json">固定起点</a><a href="outputs/reports/v6_results.json">汇总记录</a><a href="outputs/reports/v6_verify.json">完整核验</a><p class="small">仅限仿真研究 · 使用既有视觉与步行模型 · 500 Hz 动力学</p></div>
+</main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),D=JSON.parse($('data').textContent),s=D.stats,V=$('movie'),clock=$('clock');
+const info=obj=>Object.entries(obj).map(([k,v])=>'<div><span>'+k+'</span><b>'+v+'</b></div>').join('');
+const time=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0'),pct=x=>(100*x).toFixed(2)+'%',raw=k=>'outputs/reports/v6_'+k+'.json';
+function button(where,text,callback){let b=document.createElement('button');b.textContent=text;b.onclick=callback;$(where).append(b);return b}
+function movie(i){
+ const f=D.films[i];
+ [...$('films').children].forEach((q,j)=>q.setAttribute('aria-pressed',i===j));
+ V.poster='outputs/images/v6_'+f.stem+'.png'; V.src='outputs/videos/v6_'+f.stem+'.mp4';V.load();
+ $('download').href=V.src;$('proof').href=raw(f.proof);$('note').textContent=f.note;$('sync').disabled=i!==0;
+ $('chapters').replaceChildren();f.chapters.forEach(([t,name])=>{
+    let b=button('chapters',name,()=>{V.currentTime=t;V.play().catch(()=>{})}),txt=document.createElement('time');txt.textContent=time(t);b.dataset.sec=t;b.prepend(txt);
+ })
+}
+D.films.forEach((f,i)=>button('films',f.title+'　'+time(f.sec),()=>movie(i)));
+V.ontimeupdate=()=>{let bs=[...$('chapters').children];bs.forEach((b,i)=>b.setAttribute('aria-current',V.currentTime>=+b.dataset.sec&&(!bs[i+1]||+bs[i+1].dataset.sec>V.currentTime)))};
+movie(0);
+const rates=D.homes.filter(h=>h.coverage>=.98).length;
+$('scores').innerHTML=[['完整取送',s.passed+' / 100',s.passed>=95,'目标 95%'],['视觉确认目标',s.found+' / 100',s.found>=98,'目标 98%'],['首次空抓后送达',s.recovery.join(' / '),s.recovery[0]>=19,'目标 95%'],['覆盖率达标户型',rates+' / 10',rates===10,'每户至少 98%']].map(([name,value,ok,goal])=>'<div class="'+(ok?'':'fail')+'"><span>'+name+'</span><strong>'+value+'</strong><em>'+goal+'　'+(ok?'达标':'未达标')+'</em></div>').join('');
+$('limits').textContent='监测 '+s.monitor.toLocaleString('zh-CN')+' 个物理步。人机接触 '+s.guest_contacts+' 步，碰撞 '+s.collision+' 趟，跌倒 '+s.fall+' 次，掉落 '+s.dropped+' 次。夹紧支撑异常 '+s.closing.gaps+' 个采样，卸力支撑异常 '+s.release.gaps+' 个采样。每个采样为 2 毫秒。';
+const M=$('map'),ctx=M.getContext('2d'),F=$('filter');
+let idx=0,playing=false,then=0,runId=0;
+const images=D.homes.map((h,i)=>{let b=new Image();b.src=h.data;b.onload=()=>{if(D.rows[idx].house===i)draw()};$('floor').add(new Option((i+1)+'　'+h.name,i));return b});
+function draw(){
+ const r=D.rows[idx],d=D.homes[r.house],img=images[r.house],now=+clock.value;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#ebebe1';ctx.fillRect(0,0,M.width,M.height);
+ ctx.setTransform(65,0,0,-65,385,463);ctx.lineWidth=.026;
+ const outline=d.outline;
+ ctx.beginPath();outline.forEach(([x,y],i)=>i===0?ctx.moveTo(x,y):ctx.lineTo(x,y));ctx.closePath();
+ ctx.save();ctx.clip();ctx.translate(d.base[0],d.base[1]);ctx.rotate(d.base[2]);ctx.imageSmoothingEnabled=false;
+ if(img.complete&&img.naturalWidth)ctx.drawImage(img,...d.origin,d.res*img.width,d.res*img.height);
+ ctx.restore();ctx.lineWidth=.052;ctx.strokeStyle='#1d373c';ctx.stroke();
+ ctx.save();ctx.translate(r.initial[0],r.initial[1]);ctx.rotate(r.initial[2]);ctx.lineCap='round';
+ const dot=(x,y,R,color)=>{ctx.fillStyle=color;ctx.strokeStyle='#fff';ctx.lineWidth=.031;ctx.beginPath();ctx.arc(x,y,R,0,Math.PI*2);ctx.fill();ctx.stroke()};
+ let a=r.track[0],x=0,y=0;for(let b of r.track.slice(1)){
+   let t=Math.min(1,Math.max(0,(now-a[0])/Math.max(.0001,b[0]-a[0])));x=a[1]+(b[1]-a[1])*t;y=a[2]+(b[2]-a[2])*t;
+   ctx.beginPath();ctx.moveTo(a[1],a[2]);ctx.lineTo(x,y);ctx.strokeStyle=b[3]?'#ad3e0e':'#3559b2';ctx.lineWidth=.074;ctx.stroke();if(t<1)break;a=b
+ }
+ let obs=r.guests.filter(g=>g[0]<=now);obs.slice(-15).forEach(([t,x,y])=>{ctx.globalAlpha=.18+.6*Math.max(0,1-(now-t)/14);dot(x,y,.07,'#923278')});ctx.globalAlpha=1;
+ if(obs.length)dot(obs.at(-1)[1],obs.at(-1)[2],.135,'#923278');
+ dot(0,0,.142,'#3559b2');dot(x,y,.166,'#10282d');ctx.restore();
+ ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#173338';ctx.font='600 17px monospace';ctx.fillRect(36,735,65,4);ctx.fillText('1 m',51,724);ctx.fillText('#'+r.key,663,739);
+ $('time').textContent=time(now)+' / '+time(r.sec);M.dataset.trial=r.key;
+}
+function stop(){playing=false;$('play').textContent='回看路线';cancelAnimationFrame(runId)}
+function tick(ts){if(!playing)return;clock.value=Math.min(+clock.max,+clock.value+(ts-then)*.005);then=ts;draw();if(+clock.value>=+clock.max-.01)stop();else runId=requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(playing)return stop();if(+clock.value>=+clock.max-.02)clock.value=0;then=performance.now();playing=true;$('play').textContent='暂停 · 5×';runId=requestAnimationFrame(tick)};
+clock.oninput=()=>{stop();draw()};
+function show(j){
+ stop();idx=j;
+ const r=D.rows[j],h=D.homes[r.house];
+ [...$('matrix').children].forEach((b,k)=>b.setAttribute('aria-current',j===k));$('floor').value=r.house;
+ $('trial').hidden=false;$('title').textContent='#'+r.key+'　'+r.label+' · '+(r.ok?'送达':'未通过');
+ $('raw').href=raw(r.stem);$('gridfile').href=raw(h.key);$('room').textContent=pct(h.coverage)+' 覆盖率';
+ const reasons={'EXPLORE: no swept staging path':'探索时未找到能让机身安全通过的进站路径。','RETRACT_ARM: unexpected environment contact':'放稳可乐后，收臂时左夹爪指垫擦碰客厅桌。','APPROACH_CAN: Retry limit: TCP/vision disagreement before closing':'抓杯时夹爪中心与视觉估计偏差超过 5.5 毫米，重试后仍未达标。'};
+ $('why').textContent=reasons[r.why]||r.why||''; $('values').innerHTML=info({'起始位置（米）':r.initial.slice(0,2).map(x=>x.toFixed(2)).join('，')+'　'+Math.round(r.initial[2]*180/Math.PI)+'°','视觉确认':r.found?'已确认':'未确认','总时间':r.sec.toFixed(2)+' 秒','曝光 / 腕部修正':r.requests+' / '+r.wrist+' 次','行人通道穿越':r.crossings+' 次','首次空抓预设':r.miss?'有 · 重抓 '+r.retry+' 次':'无','持物距离':r.carry==null?'—':(r.arm==='left'?'左手':'右手')+' · '+r.carry.toFixed(2)+' 米','放置误差':r.error==null?'—':r.error.toFixed(2)+' mm','夹紧 / 卸力异常':r.pinch+' / '+r.unload+' 个采样'});
+ $('mapnote').textContent='实测地面 '+h.count+' 格，评分范围 '+h.total+' 格。按 7 厘米栅格，统计离静态障碍超过 34 厘米且与起点四连通的地面。';
+ clock.max=r.sec;clock.value=r.sec;draw();
+}
+D.rows.forEach((r,i)=>{let b=button('matrix',String(i).padStart(2,'0'),()=>show(i));b.title='#'+r.key+' '+r.label;b.className='cell'+(r.ok?'':' fail')});
+const predicates={all:r=>true,errors:r=>!r.ok,miss:r=>r.miss,gaps:r=>r.pinch+r.unload>0,cross:r=>r.return_trip,left:r=>r.ok&&r.arm==='left',right:r=>r.ok&&r.arm==='right'};
+F.onchange=()=>{let pred=predicates[F.value],first=D.rows.findIndex(pred);
+ [...$('matrix').children].forEach((b,i)=>b.disabled=!pred(D.rows[i]));
+ if(first<0){stop();$('trial').hidden=false;$('title').textContent='没有符合条件的试次';$('why').textContent='地图保留此前的选择';$('values').replaceChildren();$('raw').removeAttribute('href');return}
+ show(first)
+};
+$('floor').onchange=()=>{let i=+$('floor').value;F.value='all';F.onchange();show(10*i)};show(0);
+D.overview.sections.forEach(q=>{
+ let item=document.createElement('article');item.className='card';let title=document.createElement('h3');title.textContent=q.title;item.append(title);let p=document.createElement('p');p.textContent=q.note;item.append(p);
+ for(let [label,path] of q.links){let a=document.createElement('a');a.textContent=label;a.href='outputs/reports/'+path;item.append(a)}$('extra').append(item)
+});
+const canvas=$('cloud'),gl=canvas.getContext('2d'),scrub=$('cloudTime'),W=canvas.width,H=canvas.height;
+const data=new DataView(Uint8Array.from(atob(D.cloud),q=>q.charCodeAt(0)).buffer);
+let ax=.84,ay=.93,zoom=1,mouse=null,queued=false;
+function project(){
+ if(queued)return;queued=true;
+ requestAnimationFrame(()=>{queued=false;
+ const out=gl.createImageData(W,H),rgba=out.data,zbuf=new Float32Array(W*H).fill(-Infinity),ca=Math.cos(ax),sa=Math.sin(ax),cb=Math.cos(ay),sb=Math.sin(ay),scale=zoom*52;
+ let count=0;
+ const until=+scrub.value*100;
+ for(let i=0;i<data.byteLength&&data.getUint16(i+9,true)<=until;i+=11){
+   count++;
+   const x=data.getInt16(i,true)/1000-cx,y=data.getInt16(i+2,true)/1000-cy,z=data.getInt16(i+4,true)/1000-.8,dx=x*ca-y*sa,dy=x*sa+y*ca,depth=z*sb-dy*cb;
+   const a=Math.round(W/2+scale*dx),b=Math.round(H/2-scale*(sb*dy+cb*z));if(a<=1||a>=W-2||b<=1||b>=H-2)continue;
+   for(let h=-1;h<=1;h++)for(let v=-1;v<=1;v++){
+     const k=a+h+(b+v)*W;if(zbuf[k]>=depth)continue;zbuf[k]=depth;
+     rgba[4*k]=data.getUint8(i+6);rgba[4*k+1]=data.getUint8(i+7);rgba[4*k+2]=data.getUint8(i+8);rgba[4*k+3]=255
+   }
+ }
+ canvas.dataset.count=count;gl.putImageData(out,0,0);
+ $('cloudInfo').innerHTML=info({'曝光时间上限':time(+scrub.value),'显示点数':count.toLocaleString('zh-CN'),'缩放':zoom.toFixed(1)+'×'});
+ })
+}
+let cx=0,cy=0;
+for(let i=0;i<data.byteLength;i+=11){cx+=data.getInt16(i,true);cy+=data.getInt16(i+2,true)}
+cx*=.011/data.byteLength;cy*=.011/data.byteLength;
+canvas.onpointerdown=e=>{mouse=e;canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(!mouse)return;ax+=.008*(e.clientX-mouse.clientX);ay=Math.min(1.57,Math.max(.08,ay+.008*(e.clientY-mouse.clientY)));mouse=e;project()};
+canvas.onpointerup=canvas.onpointercancel=()=>mouse=null;
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.max(.45,Math.min(4.5,zoom*Math.exp(-e.deltaY*.001)));project()};
+$('reset').onclick=()=>{ax=.84;ay=.93;zoom=1;project()};
+scrub.max=D.films[0].sec;scrub.value=scrub.max;scrub.oninput=project;
+$('sync').onclick=()=>{scrub.value=V.currentTime;project()};project()
+</script></body></html>

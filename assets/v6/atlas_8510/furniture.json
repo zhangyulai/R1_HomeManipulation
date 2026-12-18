@@ -1,0 +1,95 @@
+{
+  "furniture": [
+    {
+      "evidence": {
+        "method": "rim",
+        "radial_mad_mm": 1.862967009481853,
+        "rim_cells": 109,
+        "rim_sectors": 18
+      },
+      "first_seen": 0.6600000000000005,
+      "historical": false,
+      "id": "coffee_table",
+      "kind": "furniture",
+      "label": "coffee_table",
+      "size": [
+        1.06,
+        1.06
+      ],
+      "t": 186.30000000016145,
+      "views": 16,
+      "xyz": [
+        3.7585126219496847,
+        3.9392118963756166,
+        0.482021065408749
+      ],
+      "yaw": 0.0
+    },
+    {
+      "evidence": {
+        "arm_cells": 37,
+        "method": "upholstery_faces",
+        "observed_span_m": [
+          2.84484395980835,
+          0.9704628944396969
+        ],
+        "seat_cells": 126,
+        "voxels": 881
+      },
+      "first_seen": 0.6600000262260437,
+      "historical": false,
+      "id": "sofa",
+      "kind": "furniture",
+      "label": "sofa",
+      "last_seen": 186.3000030517578,
+      "size": [
+        2.95,
+        1.04
+      ],
+      "source": "offline_cloud",
+      "t": 186.3000030517578,
+      "views": 21,
+      "xyz": [
+        3.6453617572784425,
+        5.4739546298980715,
+        0.4985620230436325
+      ],
+      "yaw": 0.0
+    },
+    {
+      "evidence": {
+        "chair_cells": 574,
+        "edge_cells": 20,
+        "method": "place_settings",
+        "oak_cells": 124,
+        "plate_matches": 1
+      },
+      "first_seen": 22.739999771118164,
+      "historical": false,
+      "id": "dining_table",
+      "kind": "furniture",
+      "label": "dining_table",
+      "last_seen": 175.83999633789062,
+      "size": [
+        2.24,
+        1.04
+      ],
+      "source": "offline_cloud",
+      "t": 186.3000030517578,
+      "views": 10,
+      "xyz": [
+        -1.578489755574191,
+        -2.25729730529539,
+        0.7569334208965302
+      ],
+      "yaw": -0.00894810300363108
+    }
+  ],
+  "input_sha256": "a81aed59ad8f8ce6ae842436f8ce0eabd755c0c26b04fed18077249ca97431bc",
+  "moved": [],
+  "raw_points": 183890,
+  "scope": "Offline filtered map. The moving cart is tracked separately during navigation.",
+  "source": "map_8510",
+  "stable_points": 79696,
+  "stable_sha256": "1b58e4caed5f4b6d24c07e4c4e6067fbb564a2f10aead189834b660472c0d885"
+}

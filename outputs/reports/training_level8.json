@@ -1,0 +1,702 @@
+{
+  "checkpoint_sha256": "c36fa998d78b310c174d6c2d8695241b00cea23fd873b50478596beb2ce6509d",
+  "geometry_sha256": "067d7f8779c2c0c76c424a6c126c3af5fe541176a8865ab803c35723ad97d161",
+  "route_xy_yaw": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -1.015,
+      0.0,
+      0.0
+    ],
+    [
+      -1.015,
+      0.0,
+      1.5707963267948966
+    ],
+    [
+      -1.015,
+      3.52,
+      1.5707963267948966
+    ],
+    [
+      -0.55,
+      3.52,
+      1.5707963267948966
+    ]
+  ],
+  "count": 10,
+  "successes": 10,
+  "trials": [
+    {
+      "seed": 720001,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4726389284267243,
+      "final_tracking_error_m": 0.0003270257314947282,
+      "max_tracking_error_m": 0.007894585851563222,
+      "residual_rms_rad": 0.0009922423739717116,
+      "return_total": 172.31901707705646,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.585410585564727,
+      "max_offset_change_m": 0.007401956830771322,
+      "max_tilt_deg": 5.2538015577805375,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 0.9970928788848656,
+        "claw_mass_scale": 0.976250870852119,
+        "friction": 0.9491012281751393,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.34600752223839976
+      },
+      "perturbations_tick_lateral_newtons": [],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 1,
+      "peak_gripper_frame_drift_m": 0.007662727136495497,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          6.281350711862671e-06,
+          7.453530165811573e-05
+        ],
+        [
+          -1.0143183074151811,
+          0.0005235793851641468
+        ],
+        [
+          -1.015357397800845,
+          0.0006114796541213351
+        ],
+        [
+          -1.01539738757359,
+          3.520615370380221
+        ],
+        [
+          -0.5504866219693381,
+          3.520597393276863
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000282146720139,
+      "final_footcenter_error_m": 0.000770506111775608,
+      "final_yaw_error_deg": 0.13043414868779216
+    },
+    {
+      "seed": 720002,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4725950949440594,
+      "final_tracking_error_m": 0.00032137112514191266,
+      "max_tracking_error_m": 0.00788076171495897,
+      "residual_rms_rad": 0.0009921037243442049,
+      "return_total": 172.34138023302492,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.571585628764442,
+      "max_offset_change_m": 0.007427248190105278,
+      "max_tilt_deg": 5.229781993284185,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 1.0047806416332985,
+        "claw_mass_scale": 0.9937651463192211,
+        "friction": 0.8837564745653086,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.3563097311072054
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          2.901640488885889
+        ],
+        [
+          360,
+          2.680009781365837
+        ],
+        [
+          740,
+          -4.257897466548348
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 0,
+      "peak_gripper_frame_drift_m": 0.007676272682747649,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          0.00015179498734441826,
+          -6.107711851696673e-05
+        ],
+        [
+          -1.0143328767108324,
+          0.0005518518393296742
+        ],
+        [
+          -1.0153614188816182,
+          0.0006079504231885809
+        ],
+        [
+          -1.0153863701552048,
+          3.520601925793099
+        ],
+        [
+          -0.5504787797035984,
+          3.5206027263902095
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000416493662528,
+      "final_footcenter_error_m": 0.0007697461308981783,
+      "final_yaw_error_deg": 0.12720516573088908
+    },
+    {
+      "seed": 720003,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.472197747627835,
+      "final_tracking_error_m": 0.0002884504843719826,
+      "max_tracking_error_m": 0.007881201589891484,
+      "residual_rms_rad": 0.0009919484188826262,
+      "return_total": 172.31073934422886,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.575467604692529,
+      "max_offset_change_m": 0.007412872963615217,
+      "max_tilt_deg": 5.240414076229748,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 0.9855264879869137,
+        "claw_mass_scale": 1.0192871603837477,
+        "friction": 1.0881432171707555,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.3510980317418995
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          -4.03698382573516
+        ],
+        [
+          360,
+          -4.240047610031573
+        ],
+        [
+          740,
+          2.8730019025606
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 0,
+      "peak_gripper_frame_drift_m": 0.007673715155538415,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          -0.00018499063054311718,
+          -0.00018135262192591622
+        ],
+        [
+          -1.014343066121448,
+          0.00047628594990638956
+        ],
+        [
+          -1.0153063046602593,
+          0.0005959051966067282
+        ],
+        [
+          -1.0154046213353163,
+          3.520648234424301
+        ],
+        [
+          -0.5504466385619451,
+          3.520592917641575
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000139242927491,
+      "final_footcenter_error_m": 0.0007423188901725793,
+      "final_yaw_error_deg": 0.11591727708622725
+    },
+    {
+      "seed": 720004,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.472124492620926,
+      "final_tracking_error_m": 0.0003311398591765832,
+      "max_tracking_error_m": 0.00789266142344088,
+      "residual_rms_rad": 0.0009922724212264246,
+      "return_total": 172.35004175957656,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.585059759698714,
+      "max_offset_change_m": 0.007407619549174203,
+      "max_tilt_deg": 5.266956214291322,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 0.9889951120802725,
+        "claw_mass_scale": 1.0342329353311561,
+        "friction": 1.022783728439352,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.34057616327942725
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          4.737868530338096
+        ],
+        [
+          360,
+          -2.4813870178964486
+        ],
+        [
+          740,
+          5.549721899233115
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 1,
+      "peak_gripper_frame_drift_m": 0.007667022869463864,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          -5.583509586646121e-05,
+          -2.2975262123990647e-05
+        ],
+        [
+          -1.0143138743179203,
+          0.0005624178275484282
+        ],
+        [
+          -1.0153344260181918,
+          0.0006071260066713505
+        ],
+        [
+          -1.0153998868681784,
+          3.5206158748382013
+        ],
+        [
+          -0.5504872019550245,
+          3.520596150221201
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.0002011734432505,
+      "final_footcenter_error_m": 0.0007699096253572767,
+      "final_yaw_error_deg": 0.13002761090863774
+    },
+    {
+      "seed": 720005,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4729546341221993,
+      "final_tracking_error_m": 0.00031292385044486817,
+      "max_tracking_error_m": 0.007884109715428205,
+      "residual_rms_rad": 0.000992222813407791,
+      "return_total": 172.31840561365078,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.58112143656519,
+      "max_offset_change_m": 0.007405679915111746,
+      "max_tilt_deg": 5.24418241614141,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 1.0225449394278174,
+        "claw_mass_scale": 0.967845300445254,
+        "friction": 0.9114069143788457,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.3501376468598538
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          2.984596719173704
+        ],
+        [
+          360,
+          3.868377363048703
+        ],
+        [
+          740,
+          4.345883111190094
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 0,
+      "peak_gripper_frame_drift_m": 0.007666422746327787,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          0.000354364914264986,
+          8.438376521582858e-05
+        ],
+        [
+          -1.014339509085831,
+          0.0005541920909468492
+        ],
+        [
+          -1.015377306101069,
+          0.0006086281126265365
+        ],
+        [
+          -1.015383280481404,
+          3.5205994039839377
+        ],
+        [
+          -0.5504767861688898,
+          3.5205945542951627
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000630476688903,
+      "final_footcenter_error_m": 0.0007621153854508885,
+      "final_yaw_error_deg": 0.12654429620413202
+    },
+    {
+      "seed": 720006,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4720816093909614,
+      "final_tracking_error_m": 0.00032023785328818687,
+      "max_tracking_error_m": 0.00787902501117101,
+      "residual_rms_rad": 0.0009919911309433853,
+      "return_total": 172.32768407571825,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.57276764750155,
+      "max_offset_change_m": 0.0074168108936487065,
+      "max_tilt_deg": 5.245306685715728,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 0.9872941217180894,
+        "claw_mass_scale": 1.0381172205973963,
+        "friction": 0.8662123113290052,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.35166948807464726
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          -2.8380848160852326
+        ],
+        [
+          360,
+          -4.808304077002442
+        ],
+        [
+          740,
+          -5.233667577322379
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 0,
+      "peak_gripper_frame_drift_m": 0.0076776479051511885,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          0.0003339623806586263,
+          0.0001987057166653733
+        ],
+        [
+          -1.0143392283230293,
+          0.0005166041237255406
+        ],
+        [
+          -1.01530922088077,
+          0.000599014627965206
+        ],
+        [
+          -1.0153837258052187,
+          3.5206033192275434
+        ],
+        [
+          -0.5504775318670221,
+          3.5205960388975575
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000557226944556,
+      "final_footcenter_error_m": 0.000763740172717818,
+      "final_yaw_error_deg": 0.12581394065280094
+    },
+    {
+      "seed": 720007,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4723974497827146,
+      "final_tracking_error_m": 0.0003142340220606528,
+      "max_tracking_error_m": 0.007877366492693686,
+      "residual_rms_rad": 0.0009923538380323122,
+      "return_total": 172.33675131192322,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.586706809599548,
+      "max_offset_change_m": 0.0074053234052572055,
+      "max_tilt_deg": 5.269743499531786,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 1.008398358133908,
+        "claw_mass_scale": 1.0245369690772397,
+        "friction": 1.0357131812457034,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.33880040375478515
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          2.965047381526456
+        ],
+        [
+          360,
+          2.2656911124799133
+        ],
+        [
+          740,
+          4.923885244554588
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 0,
+      "peak_gripper_frame_drift_m": 0.007666084457117007,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          -0.00035504946774446086,
+          -7.392934680307967e-05
+        ],
+        [
+          -1.0143406940634436,
+          0.0005610031608047281
+        ],
+        [
+          -1.015358812116959,
+          0.0006049957158192343
+        ],
+        [
+          -1.0153826642573482,
+          3.520600093151646
+        ],
+        [
+          -0.550473302955572,
+          3.520592488636913
+        ]
+      ],
+      "measured_waypoint_distance_m": 4.999909370328129,
+      "final_footcenter_error_m": 0.0007583260991314753,
+      "final_yaw_error_deg": 0.12636764919574137
+    },
+    {
+      "seed": 720008,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4721115189986866,
+      "final_tracking_error_m": 0.0003313081914757743,
+      "max_tracking_error_m": 0.007880573894318461,
+      "residual_rms_rad": 0.0009920528836277278,
+      "return_total": 172.35006553108238,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.573808761822962,
+      "max_offset_change_m": 0.007456654013614451,
+      "max_tilt_deg": 5.247654338653011,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 1.003410794812733,
+        "claw_mass_scale": 1.0578650251675539,
+        "friction": 0.9812912360505327,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.34895880929155454
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          4.51590276033113
+        ],
+        [
+          360,
+          -4.930026932633114
+        ],
+        [
+          740,
+          2.3214050938066886
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 0,
+      "peak_gripper_frame_drift_m": 0.007678732307723087,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          0.0001788866306002175,
+          0.0003518077764757127
+        ],
+        [
+          -1.0143258917463847,
+          0.0005877167711619349
+        ],
+        [
+          -1.0153172045408039,
+          0.0005971255436137274
+        ],
+        [
+          -1.0153886856041274,
+          3.520600540554983
+        ],
+        [
+          -0.550485044606571,
+          3.5206016574099923
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000403219985518,
+      "final_footcenter_error_m": 0.0007728259243595579,
+      "final_yaw_error_deg": 0.12872732668938563
+    },
+    {
+      "seed": 720009,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4723034806856212,
+      "final_tracking_error_m": 0.0003377619028492372,
+      "max_tracking_error_m": 0.007896088742690486,
+      "residual_rms_rad": 0.0009921517295806005,
+      "return_total": 172.3566516040181,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.571371454961406,
+      "max_offset_change_m": 0.007418353426183458,
+      "max_tilt_deg": 5.238892013059525,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 0.9983618720627416,
+        "claw_mass_scale": 1.0243875356130112,
+        "friction": 0.9509793552900495,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.3529595735482615
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          4.08558276431353
+        ],
+        [
+          360,
+          3.3345542626367717
+        ],
+        [
+          740,
+          4.880157342958293
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 1,
+      "peak_gripper_frame_drift_m": 0.007679099617097039,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          0.00016818115988660384,
+          0.00020339359698018367
+        ],
+        [
+          -1.0143109764313496,
+          0.0005730988076417115
+        ],
+        [
+          -1.0153810388979903,
+          0.0006166059700665957
+        ],
+        [
+          -1.0154036836596003,
+          3.5206151268326638
+        ],
+        [
+          -0.5504931407874781,
+          3.520598547105034
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000459235629955,
+      "final_footcenter_error_m": 0.0007755298016316802,
+      "final_yaw_error_deg": 0.13026715774659833
+    },
+    {
+      "seed": 720010,
+      "level": 8,
+      "route": "back_turn_straight_side",
+      "status": "reached",
+      "steps": 1541,
+      "net_distance_m": 3.4720786821622416,
+      "final_tracking_error_m": 0.000321561972580869,
+      "max_tracking_error_m": 0.00787778850208215,
+      "residual_rms_rad": 0.000992010499223638,
+      "return_total": 172.37034290579805,
+      "equivalent_mass_kg": 0.0,
+      "carry": true,
+      "min_finger_force_N": 15.57337221948999,
+      "max_offset_change_m": 0.007418213555673611,
+      "max_tilt_deg": 5.247227429965226,
+      "success": true,
+      "domain": {
+        "robot_mass_scale": 0.9888390155489111,
+        "claw_mass_scale": 1.040611054031859,
+        "friction": 1.0111249267026694,
+        "equivalent_right_mass_kg": 0.0,
+        "can_mass_kg": 0.3490678556554152
+      },
+      "perturbations_tick_lateral_newtons": [
+        [
+          90,
+          3.7315106990812605
+        ],
+        [
+          360,
+          5.489002534507694
+        ],
+        [
+          740,
+          -4.2345768938482795
+        ]
+      ],
+      "pulses_duration_s": 0.08,
+      "delay_ticks": 0,
+      "peak_gripper_frame_drift_m": 0.007678945098950633,
+      "elapsed_s": 30.819999999993797,
+      "waypoints_xy_m": [
+        [
+          0.0002413718917742523,
+          7.215928057575233e-05
+        ],
+        [
+          -1.0143313693944664,
+          0.000575414797354179
+        ],
+        [
+          -1.0153871174920168,
+          0.0006122118643738864
+        ],
+        [
+          -1.015383583715377,
+          3.5206030455512844
+        ],
+        [
+          -0.55047862405385,
+          3.5205949736116793
+        ]
+      ],
+      "measured_waypoint_distance_m": 5.000525048686493,
+      "final_footcenter_error_m": 0.0007635932055213586,
+      "final_yaw_error_deg": 0.12656050896439827
+    }
+  ]
+}

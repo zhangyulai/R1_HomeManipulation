@@ -1,0 +1,612 @@
+{
+  "file": "v6_arrival.mp4",
+  "sha256": "a91c6923299df8a3fc644906a34c322552163260314b9b95672d253e364c15ad",
+  "trace": "outputs/traces/v6_arrival.npz",
+  "source_sha256": "0b6cf383c2fef129481b8e93da3ad0841b8f72a6cf5507decc8da16e8578a1a2",
+  "trial_sha256": "0e721acdfa093a5e39631b9b9cbee9185421af4103c50037f1bed3b63f64145c",
+  "renderer_sha256": "48546463afdf7777c14a430987ca10f496bf2e792f2bcfe8a1e3ebebb5583c65",
+  "objects_sha256": "820ebc6659e25c2c9a2cf757e9468be89d6f6e40fae053d15bb5d44787294040",
+  "base_renderer_sha256": "092c06d67742d70051d5685e895bcd1eb8cffa3227cbe448f95f17aa84bac60c",
+  "base_objects_sha256": "f32b931e64e94991ae91c5a12a2082c506e3b2b754d6931719c6816b87658650",
+  "scene_builder_sha256": "5bee8d1cc5206bf980e79c83393dc566562ac75d5b1065507325e1e6c40c23f2",
+  "rig_sha256": "64bb004cf539a85759ae39054254b9735a925f3bb615b55d60ef3a1cb4b3cb3e",
+  "shared_renderer_sha256": "df6ce27389004752f10e3a3404e266d2b3753bb3fc5a9eefe1e642539feadb18",
+  "screen_sha256": "10003c216a40ab4b32d8d7d23a3d9e65d17cbc80660ed06b3c6042b26cab37eb",
+  "player_sha256": "a25e80a234ef06212ff0bbb178e09917ebbbe279faae28920d8466d5a02b4921",
+  "insets_sha256": "852d97bd046628017be975bbd0ee60be264ec8820bbcb2fe96f4d90717e40aba",
+  "robot_sha256": "2345375529e0cebe3f02a7368fe05d15eafdf33bc2bf79893f0ad77f53e081d1",
+  "table_sha256": "e16c6cbf91bf888bcfa98d02f6ecd41a5c111c83d051f069d0fad800fc9b686e",
+  "layout_sha256": "1c4387e48f4d01f9cdca0a9bb96ffe7005f71ce58c0cf53f488e5120d8897806",
+  "legacy_hud_sha256": "ca14e597b6291a5aafe5529b3bc082d6e6a92eae777be20387d07d1979554f71",
+  "legacy_mission_sha256": "51336d4957182bc37ce3e99112de7f3c4ec353e4784449cff34ec979e5604078",
+  "sensor_sha256": "229d250f576770ec8e7553ac2c7a58fdfaa6416648dd260b74043e04f955ab61",
+  "v5_hud_sha256": "a4edfc856b41d3e7946802c2fce965956488222b5abfdaf5b59fffbb21dda17d",
+  "v5_world_sha256": "63c4f0eb1616be217d415c7b915f4dc52c008f58702dcc65ac588fc4c5340740",
+  "v5_rooms_sha256": "b0ede8d881b4d240e018027de58975e09161245021f52b5f3ef69a825bc2e70d",
+  "hud_sha256": "e270360b5e6dcef28ee139a653117da8525cb823b0848bfba26813385267bcb6",
+  "rooms_sha256": "f4c3021ac9a945f85e81be0fd2d101cfe53976defcd28f2424b4e4720a3cd732",
+  "world_sha256": "7caac7e13bed61933b5f6e2eb7cf4735067a0bdfce569df0dc0dde1b4e94bd1b",
+  "v53_scene_sha256": "55aae9dd2858dc2ce8f92da76a9c81ef81529a0b3d26ee7a184e85cc3c134a33",
+  "v53_traffic_sha256": "563383bc9b1037c3ade6972544e766f3039f652ae3e0608112865662672ecb16",
+  "v53_film_sha256": "67871321b0e0b1e60fd9d9671221167909add440bbd78f0fade8b9d69b5a7894",
+  "v53_mission_sha256": "30808eb3acf53dffb5d701fd16797db2325ed1975efa6bb2791d2dff2d3452d8",
+  "v53_wrist_sha256": "0c709cdcd7b1232ce5fee4068b77ffbe221fe87294d5adc6452a9c2d85c80d67",
+  "v53_feedback_sha256": "654d7576ee7eba571cf5a681433f01df7123f6e2c439a031b28fe134bddb5117",
+  "v53_obstacle_sha256": "b56f38dd121baead3d99a67b7f4445ea38994deb56b15d895ced41799ebafe3b",
+  "v53_demo_sha256": "6311ff04401ffb862c00f468bf8226247c8b2826c0a3a9577db2f477b3ac0d2c",
+  "v52_overlay_sha256": "f2b1a331d39a10735b1410a7598ce96def9b45a52ee1bcfcbba70c6979dd4289",
+  "v6_house_sha256": "480d46be95b4647d59becfe6758a8366a319d1faa7c114ec786d0b7f833fd220",
+  "v6_film_sha256": "85e719a61ec8f0ee656aa4b016a0a9c66a9eaac81b5459879483408b9f8513d6",
+  "v6_trial_sha256": "8228d770135748d380bb0653d0caa80dea2f493edd4a28ffb150b63115ad304b",
+  "v6_capture_sha256": "9e554228290c764a805390b5bddf8d86b13c18b2d4b9db96590fcbed196e6e66",
+  "v6_navigator_sha256": "86e04163f0d8e01db6d860c21a0a453f0aa1a37478475e5a3951ee00f3957f2b",
+  "v6_pinch_install_sha256": "63ebf40de54b26970c73b72cab3efb19f4ce79f15a17c54b0fb96accdeb83c7a",
+  "v6_pinch_sha256": "d7bbcd28f601f790fbfa67129ec02ec55f12d8d5444716bf6c267c98e1d8536e",
+  "cold_sha256": "92efb5439d6fb86c702cfb0d00057e83f08d92fc1afebd6a82223013d6c2aae5",
+  "frames": 6131,
+  "fps": 30,
+  "start_s": 0.0,
+  "end_s": 204.3200000002475,
+  "seed": 500821,
+  "order": [
+    "can"
+  ],
+  "cycles": [
+    {
+      "cycle": 0,
+      "target": "can",
+      "side": "right",
+      "address": 37,
+      "start_s": 0.0,
+      "end_s": 204.3200000002475,
+      "grasp_s": 133.1799999999078,
+      "lift_end_s": 140.23999999994152,
+      "place_s": 197.36000000021426,
+      "label": "can"
+    }
+  ],
+  "segments": [
+    {
+      "first": 0,
+      "stop": 900,
+      "frames": 900,
+      "sha256": "9c5f60b11020bd5b2af400f3c2e118ceaac3b1d14266cccf59627441e3d74c92"
+    },
+    {
+      "first": 900,
+      "stop": 1800,
+      "frames": 900,
+      "sha256": "9a4f4adc1a61ebdafe8fc8fc33f5a706587678431b8ed5740e8ef4e6b02933cc"
+    },
+    {
+      "first": 1800,
+      "stop": 2700,
+      "frames": 900,
+      "sha256": "64a772515d660c0e0b8ee7fbcaa34ef2b102a3e472a71d46b62141cc24dfe2f9"
+    },
+    {
+      "first": 2700,
+      "stop": 3600,
+      "frames": 900,
+      "sha256": "46a9cebc4c4f99b77c5b803de55ba1e9f4cb899d881a15be42e273d88c937bc5"
+    },
+    {
+      "first": 3600,
+      "stop": 4500,
+      "frames": 900,
+      "sha256": "fd40f5ed95207da31e3e8882e82373c4cfc195f8e6cc16bfb69a6f35a359d0c9"
+    },
+    {
+      "first": 4500,
+      "stop": 5400,
+      "frames": 900,
+      "sha256": "60a2168044bc354b314468cabd9945cf25b0115efd5e5020a43abf0cde594b2d"
+    },
+    {
+      "first": 5400,
+      "stop": 6131,
+      "frames": 731,
+      "sha256": "754c585f00a3153638297b4d596934c8acb2b1147a76cb595636b51e1d3504e4"
+    }
+  ],
+  "camera": "tracking",
+  "insets": [
+    {
+      "camera": "head_camera",
+      "xy": [
+        1508,
+        380
+      ],
+      "size": [
+        384,
+        216
+      ],
+      "label": "HEAD"
+    },
+    {
+      "camera": "left_wrist_camera",
+      "xy": [
+        1508,
+        608
+      ],
+      "size": [
+        384,
+        216
+      ],
+      "label": "LEFT WRIST"
+    },
+    {
+      "camera": "right_wrist_camera",
+      "xy": [
+        1508,
+        836
+      ],
+      "size": [
+        384,
+        216
+      ],
+      "label": "RIGHT WRIST"
+    }
+  ],
+  "synchronized_views": 4,
+  "inset_source": "MuJoCo RGB replay at the displayed pose, before exposure impairment",
+  "grid": {
+    "xy": [
+      28,
+      630
+    ],
+    "size": [
+      356,
+      422
+    ],
+    "resolution_m": 0.07,
+    "origin": [
+      -6.79,
+      -10.15
+    ],
+    "observations": 90,
+    "snapshots_used": 60,
+    "frames_before_map": 20,
+    "frames_with_route": 4880,
+    "future_frames": 0,
+    "pose": "odom",
+    "axes": "initial +X up, +Y left",
+    "trail": "odom",
+    "semantic_events": 118,
+    "events_used": 118,
+    "history_visible_s": null,
+    "history_cells": 0,
+    "history_rule": "Prior occupancy in grey. Changed cells and current RGB-D surface evidence in blue.",
+    "furniture_events": [
+      {
+        "t": 22.739999999998275,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105904694836003,
+          1.7811681389499177,
+          0.48225635203669887
+        ]
+      },
+      {
+        "t": 22.739999999998275,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.875332110640467,
+          3.0815799253185507,
+          0.4962624928410002
+        ]
+      },
+      {
+        "t": 66.86000000002558,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105832261888472,
+          1.7816651106785864,
+          0.48208224402817956
+        ]
+      },
+      {
+        "t": 66.86000000002558,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.8754409765084876,
+          3.0808098878917156,
+          0.49615700712422944
+        ]
+      },
+      {
+        "t": 90.09999999997142,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105818665162348,
+          1.7814670405385342,
+          0.4820309092775039
+        ]
+      },
+      {
+        "t": 90.09999999997142,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.879276448964376,
+          3.0596036367977857,
+          0.4961383349504617
+        ]
+      },
+      {
+        "t": 98.23999999995245,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105818665162348,
+          1.7814670405385342,
+          0.4820309092775039
+        ]
+      },
+      {
+        "t": 98.23999999995245,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.879276448964376,
+          3.0596036367977857,
+          0.4961383349504617
+        ]
+      },
+      {
+        "t": 121.69999999989777,
+        "kind": "furniture",
+        "label": "dining_table",
+        "id": "dining_table",
+        "xyz": [
+          0.14266748456245198,
+          -5.289814168217858,
+          0.7550307705876077
+        ]
+      },
+      {
+        "t": 121.69999999989777,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105818665162348,
+          1.7814670405385342,
+          0.4820309092775039
+        ]
+      },
+      {
+        "t": 121.69999999989777,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.879276448964376,
+          3.0596036367977857,
+          0.4961383349504617
+        ]
+      },
+      {
+        "t": 122.93999999989488,
+        "kind": "furniture",
+        "label": "dining_table",
+        "id": "dining_table",
+        "xyz": [
+          0.14266748456245198,
+          -5.289814168217858,
+          0.7550307705876077
+        ]
+      },
+      {
+        "t": 122.93999999989488,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105818665162348,
+          1.7814670405385342,
+          0.4820309092775039
+        ]
+      },
+      {
+        "t": 122.93999999989488,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.879276448964376,
+          3.0596036367977857,
+          0.4961383349504617
+        ]
+      },
+      {
+        "t": 171.68000000009164,
+        "kind": "furniture",
+        "label": "dining_table",
+        "id": "dining_table",
+        "xyz": [
+          0.14266748456245198,
+          -5.289814168217858,
+          0.7550307705876077
+        ]
+      },
+      {
+        "t": 171.68000000009164,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105770776404038,
+          1.7813342847903164,
+          0.4820208780254671
+        ]
+      },
+      {
+        "t": 171.68000000009164,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.8788620799442364,
+          3.0599777743392607,
+          0.4960952580070159
+        ]
+      },
+      {
+        "t": 183.06000000014598,
+        "kind": "furniture",
+        "label": "dining_table",
+        "id": "dining_table",
+        "xyz": [
+          0.14266748456245198,
+          -5.289814168217858,
+          0.7550307705876077
+        ]
+      },
+      {
+        "t": 183.06000000014598,
+        "kind": "furniture",
+        "label": "coffee_table",
+        "id": "coffee_table",
+        "xyz": [
+          4.105770776404038,
+          1.7813342847903164,
+          0.4820208780254671
+        ]
+      },
+      {
+        "t": 183.06000000014598,
+        "kind": "furniture",
+        "label": "sofa",
+        "id": "sofa",
+        "xyz": [
+          3.8788620799442364,
+          3.0599777743392607,
+          0.4960952580070159
+        ]
+      }
+    ],
+    "frontier_intervals": []
+  },
+  "cloud": {
+    "xy": [
+      28,
+      380
+    ],
+    "size": [
+      356,
+      238
+    ],
+    "points": 74502,
+    "displayed_points": 74502,
+    "updates": 32,
+    "frame": "current initial stance",
+    "projection": "orthographic",
+    "future_frames": 0,
+    "source": "current session, voxel-filtered RGB-D",
+    "voxel_m": 0.032
+  },
+  "detections": {
+    "xy": [
+      1508,
+      106
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "source": "controller RGB crop",
+    "hold_s": 2.5,
+    "exposures": 13,
+    "intervals": [
+      {
+        "exposure": 0,
+        "t": 0.66,
+        "first": 20,
+        "stop": 55,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle"
+        ]
+      },
+      {
+        "exposure": 1,
+        "t": 1.82,
+        "first": 55,
+        "stop": 117,
+        "camera": "head",
+        "labels": [
+          "bottle"
+        ]
+      },
+      {
+        "exposure": 3,
+        "t": 3.9,
+        "first": 117,
+        "stop": 192,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle"
+        ]
+      },
+      {
+        "exposure": 11,
+        "t": 42.34,
+        "first": 1271,
+        "stop": 1346,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle",
+          "cup"
+        ]
+      },
+      {
+        "exposure": 12,
+        "t": 45.56,
+        "first": 1367,
+        "stop": 1442,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle",
+          "cup"
+        ]
+      },
+      {
+        "exposure": 13,
+        "t": 50.28,
+        "first": 1509,
+        "stop": 1584,
+        "camera": "head",
+        "labels": [
+          "bottle",
+          "cup"
+        ]
+      },
+      {
+        "exposure": 32,
+        "t": 66.86,
+        "first": 2006,
+        "stop": 2076,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle",
+          "can",
+          "cup",
+          "apple"
+        ]
+      },
+      {
+        "exposure": 34,
+        "t": 69.18,
+        "first": 2076,
+        "stop": 2103,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle",
+          "can",
+          "cup"
+        ]
+      },
+      {
+        "exposure": 35,
+        "t": 70.1,
+        "first": 2103,
+        "stop": 2178,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle",
+          "can",
+          "cup",
+          "apple"
+        ]
+      },
+      {
+        "exposure": 36,
+        "t": 78.48,
+        "first": 2355,
+        "stop": 2430,
+        "camera": "head",
+        "labels": [
+          "box",
+          "bottle"
+        ]
+      },
+      {
+        "exposure": 44,
+        "t": 122.94,
+        "first": 3689,
+        "stop": 3764,
+        "camera": "head",
+        "labels": [
+          "can",
+          "cup",
+          "apple"
+        ]
+      },
+      {
+        "exposure": 70,
+        "t": 199.84,
+        "first": 5996,
+        "stop": 6071,
+        "camera": "head",
+        "labels": [
+          "can"
+        ]
+      }
+    ],
+    "future_frames": 0
+  },
+  "localization": {
+    "xy": [
+      28,
+      244
+    ],
+    "size": [
+      356,
+      124
+    ],
+    "mode": "explore",
+    "match": null,
+    "first_match_frame": null,
+    "future_frames": 0
+  },
+  "probe": {
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "codec": "h264",
+    "fps": 30,
+    "frames": 6131,
+    "seconds": 204.36666666666667,
+    "time_base": "1/15360",
+    "first_pts": 0,
+    "pts_step": 512,
+    "last_pts": 3138560,
+    "pts_sha256_le_i64": "a5ce6d985b61a17c2badb32ebc1053ea8c410b51f904f6470924770686162c8a",
+    "continuous": true
+  },
+  "still": "v6_arrival.png",
+  "still_frame": 4036,
+  "still_sha256": "0fdb367fcf1c6eacc2322d10cc6d8b8dd95fcb360c0cae6aba7c0a0e7ec43b6d",
+  "ok": true
+}

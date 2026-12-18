@@ -1,0 +1,31 @@
+{
+  "source": "polyhaven",
+  "source_id": "marble_bust_01",
+  "license": "CC0-1.0",
+  "author": "Rico Cilliers",
+  "label": "大理石胸像（画廊基座）",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 11999,
+      "sha256": "93cd150af6d0bd7a58847363f9876841f7de77484a1da642a2d8bf3c90474039",
+      "offset": [
+        0.0,
+        -6e-05,
+        -1e-05
+      ],
+      "half": [
+        0.13587,
+        0.14992,
+        0.25746
+      ],
+      "png": "p0.png"
+    }
+  ],
+  "tris": 11999,
+  "size": [
+    0.2717,
+    0.2997,
+    0.5149
+  ]
+}

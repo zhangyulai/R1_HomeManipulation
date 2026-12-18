@@ -1,0 +1,47 @@
+{
+  "source": "polyhaven",
+  "source_id": "throw_pillows_01",
+  "license": "CC0-1.0",
+  "author": "Serhii Khromov",
+  "label": "抱枕",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 3238,
+      "sha256": "2f094c0c76018229c0f3e8f31402a603accec2159fcbc760c736221cdacd9ef9",
+      "offset": [
+        -0.18405,
+        -0.01257,
+        -0.0
+      ],
+      "half": [
+        0.28598,
+        0.21336,
+        0.22508
+      ],
+      "png": "p0.png"
+    },
+    {
+      "obj": "p1.obj",
+      "tris": 3124,
+      "sha256": "956ff07794c3ef8d007fbe689e77e9f7cc4fc8d0f4aed51b08d78d97a0197305",
+      "offset": [
+        0.21903,
+        0.06087,
+        -0.00303
+      ],
+      "half": [
+        0.251,
+        0.16506,
+        0.2213
+      ],
+      "png": "p1.png"
+    }
+  ],
+  "tris": 6362,
+  "size": [
+    0.9401,
+    0.4519,
+    0.4502
+  ]
+}

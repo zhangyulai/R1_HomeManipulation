@@ -1,0 +1,5 @@
+发财树（⚠️ 一包 4 棵，用 parts= 取一棵）
+来源：polyhaven / pachira_aquatica_01
+作者：Rob Tuytel, Rico Cilliers
+许可：CC0-1.0
+加工：Y-up→Z-up、按材质拆成单网格 OBJ、减面到 14000 面/组、居中

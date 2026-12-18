@@ -1,0 +1,37 @@
+.venv/
+.cache/
+.runtime/
+.tmp/
+__pycache__/
+*.pyc
+logs/*.pid
+logs/*.lock
+*.zip
+
+# Workstation settings and local exports
+.vscode/
+*.zip.sha256
+/logs/*
+!/logs/ppo_tensorboard/
+
+# Restored from the matching GitHub Release with scripts/fetch_v6_data.py
+/outputs/videos/
+/outputs/sensors/
+/outputs/traces/
+
+# Research checkouts are local. Track only the vendored runtime resources.
+/third_party/*
+!/third_party/unitree_ros/
+!/third_party/sonic/
+!/third_party/lerobot/
+!/third_party/nerv-assets/
+/third_party/nerv-assets/*
+!/third_party/nerv-assets/LICENSE
+!/third_party/nerv-assets/README.md
+!/third_party/nerv-assets/build/
+!/third_party/nerv-assets/decor/
+!/third_party/nerv-assets/textures/
+/third_party/nerv-assets/build/*
+!/third_party/nerv-assets/build/apt-g1.xml
+/third_party/nerv-assets/textures/*
+!/third_party/nerv-assets/textures/house3/

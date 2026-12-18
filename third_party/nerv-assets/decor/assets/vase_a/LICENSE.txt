@@ -1,0 +1,5 @@
+白瓷高瓶（现代）
+来源：polyhaven / ceramic_vase_01
+作者：James Ray Cock
+许可：CC0-1.0
+加工：Y-up→Z-up、按材质拆成单网格 OBJ、减面到 4000 面/组、居中

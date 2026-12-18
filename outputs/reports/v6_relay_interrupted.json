@@ -1,0 +1,19 @@
+{
+  "name": "main",
+  "started_utc": "2026-12-17 06:20:21",
+  "observed_termination_utc": "2026-12-17 06:35:22",
+  "exit_status": 143,
+  "reason": "Terminated after approximately 900 wall seconds; sender unknown. No timeout in the Python program or its shell command.",
+  "sealed": false,
+  "success": false,
+  "complete_legs": 19,
+  "last_message": "2359.84 ALIGN_TABLE_B walk [ 1.808 -4.994  0.446]",
+  "log": "v6_relay_interrupted.log",
+  "log_sha256": "7b04325e9b6db11b57677f830b346da8350313c0b6507e7a0d72fe8a34421783",
+  "plan": "087d0b0f89040587ebe5eee5c56c8db680569a09e55e7bad1bf6e5971b19b489",
+  "file": "v6_relay_main.ctrl.part",
+  "encoding": "little-endian float64, 30 motor commands per row",
+  "saved_steps": 1183897,
+  "saved_seconds": 2367.794,
+  "prefix_sha256": "32066915e343f5f7e96b6cc063a1b536a476ebf1643c117247a431626bd20f53"
+}

@@ -1,0 +1,31 @@
+{
+  "source": "polyhaven",
+  "source_id": "coffee_table_round_01",
+  "license": "CC0-1.0",
+  "author": "Ulan Cabanilla",
+  "label": "圆形大理石茶几",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 4044,
+      "sha256": "80c8e97e0379315d03dddfc1259b45bdb6f24cfddcfa774a32b7815d4872a6bd",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "half": [
+        0.65065,
+        0.65065,
+        0.2455
+      ],
+      "png": "p0.png"
+    }
+  ],
+  "tris": 4044,
+  "size": [
+    1.3013,
+    1.3013,
+    0.491
+  ]
+}

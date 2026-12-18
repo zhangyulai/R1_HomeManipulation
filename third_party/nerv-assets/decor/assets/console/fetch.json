@@ -1,0 +1,63 @@
+{
+  "source": "polyhaven",
+  "source_id": "modern_wooden_cabinet",
+  "license": "CC0-1.0",
+  "author": "Patrik Pangerl",
+  "label": "现代木柜（条案）",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 3288,
+      "sha256": "a113f1e910fb584fedfa672c14c4f425fb7c68f82a885c25f40923bb19243ed9",
+      "offset": [
+        0.60532,
+        -0.07385,
+        0.06207
+      ],
+      "half": [
+        0.59467,
+        0.17611,
+        0.23816
+      ],
+      "png": "p0.png"
+    },
+    {
+      "obj": "p1.obj",
+      "tris": 3288,
+      "sha256": "62a9dc4f0af3c2ce3e3045328d3a66cdc2de4d4bdd28ce53a096e8cfcb29e0c1",
+      "offset": [
+        -0.60513,
+        -0.07396,
+        0.06207
+      ],
+      "half": [
+        0.59486,
+        0.17622,
+        0.23816
+      ],
+      "png": "p1.png"
+    },
+    {
+      "obj": "p2.obj",
+      "tris": 11999,
+      "sha256": "72dc8bd358db360b727b21ddaeda77ef0213d421a51084199accd3093b2757fb",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "half": [
+        1.22,
+        0.26,
+        0.34007
+      ],
+      "png": "p2.png"
+    }
+  ],
+  "tris": 18575,
+  "size": [
+    2.44,
+    0.52,
+    0.6801
+  ]
+}

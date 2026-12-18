@@ -1,0 +1,31 @@
+{
+  "source": "polyhaven",
+  "source_id": "wooden_bowl_01",
+  "license": "CC0-1.0",
+  "author": "Oliver Harries",
+  "label": "木碗",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 5999,
+      "sha256": "e18a86484709651b432c1f39f6df1a5812c3f9aff55d6f6a4dc29ab207415faa",
+      "offset": [
+        -5e-05,
+        -5e-05,
+        -0.00014
+      ],
+      "half": [
+        0.15654,
+        0.15452,
+        0.04668
+      ],
+      "png": "p0.png"
+    }
+  ],
+  "tris": 5999,
+  "size": [
+    0.3131,
+    0.3091,
+    0.0937
+  ]
+}

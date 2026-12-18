@@ -1,0 +1,54 @@
+{
+  "model": "Tabletop YOLO, anchor-free 2D grid",
+  "classes": [
+    "can",
+    "bottle",
+    "cup",
+    "apple",
+    "box"
+  ],
+  "num_parameters": 46186,
+  "train_frames": 1152,
+  "train_seed": 523001,
+  "val_seed": 623001,
+  "epoch": 24,
+  "validation": {
+    "frames": 180,
+    "recall50": 0.9987146529562982,
+    "precision50": 1.0,
+    "counts": {
+      "can": [
+        156,
+        156,
+        156
+      ],
+      "bottle": [
+        155,
+        156,
+        155
+      ],
+      "cup": [
+        159,
+        159,
+        159
+      ],
+      "apple": [
+        152,
+        152,
+        152
+      ],
+      "box": [
+        155,
+        155,
+        155
+      ]
+    },
+    "median_center_px": 1.0
+  },
+  "counts_order": [
+    "true_positive",
+    "visible",
+    "predicted"
+  ],
+  "sha256": "8291ff1b510a1e54498af0e9a7eb85e95e99cc7ea3daa4e19d0569165ea6b6ff"
+}

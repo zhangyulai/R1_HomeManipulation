@@ -1,0 +1,236 @@
+{
+  "carry_range_m": [
+    3.842729314078769,
+    4.443552902340317
+  ],
+  "chair_contact_steps": 0,
+  "clearance_hz": 25,
+  "close_gaps": 0,
+  "close_samples": 6000,
+  "code": "8854bb9fa9e8535e545d8179cfa5df5287f98520e55d62beb5a3fecf8ae0c4f2",
+  "collision": 0,
+  "contact_hz": 500,
+  "deliveries": 20,
+  "details": "Programmed human gait with randomized motion profiles. Visual identification assumes the shirt colours and circular seat geometry. Gates require observed clearance before leaving double support. No arbitrary mid-step braking. Exact stored-state comparison at 50 Hz and 500 Hz motor replay. Per-object/robot geometric clearance sampled at 25 Hz. Negative control kept separate from delivery counts.",
+  "dropped": 0,
+  "failures": [],
+  "fall": 0,
+  "identical_states": 110932,
+  "identified_stops": {
+    "jade": 18,
+    "seat": 20,
+    "violet": 20
+  },
+  "layouts": 5,
+  "loaded_lane_gaps": 0,
+  "loaded_lane_samples": 323840,
+  "min_gap_m": {
+    "can_chair": 0.48305364225191755,
+    "can_person": 0.5075956445280705,
+    "robot_seat": 0.3710977202108128,
+    "robot_visitors": 0.347206007722377,
+    "seat_fixed": 0.1386777657982447,
+    "violet_jade": 0.025090022225571107,
+    "visitors_fixed": 0.16151755746253504,
+    "visitors_seat": 0.10302868617145482
+  },
+  "negative": {
+    "blocked_s": 27.84,
+    "delivered": false,
+    "matching_states_before_intervention": true,
+    "row": {
+      "carry_m": 2.1274405021766043,
+      "collision": [],
+      "contact_safe": true,
+      "drop": false,
+      "duration_s": 97.32,
+      "fall": false,
+      "key": "blocked",
+      "physics": {
+        "chair_contact_steps": 0,
+        "closure_samples": 300,
+        "closure_support_gaps": 0,
+        "final_stand_gaps": 0,
+        "final_stand_samples": 0,
+        "loaded_lane_samples": 21800,
+        "matching_detection_sets": 0,
+        "matching_rgbd": 0,
+        "minimum_lift_in_lane_m": 0.17664535977030504,
+        "pad_missing_samples": 0,
+        "person_contact_steps": 0,
+        "placement_mm": null,
+        "release_samples": 0,
+        "release_table_gaps": 0,
+        "sampled_gap_m": {
+          "can_chair": {
+            "a": "can_collision",
+            "b": "office_back",
+            "min_m": 0.9808389049239242,
+            "time": 69.48000000001947
+          },
+          "can_person": {
+            "a": "can_collision",
+            "b": "violet_visitor_sleeve-1",
+            "min_m": 0.5450634296891377,
+            "time": 57.440000000024234
+          },
+          "robot_seat": {
+            "a": "left_pad_2",
+            "b": "office_back",
+            "min_m": 0.917405423568898,
+            "time": 97.31999999995459
+          },
+          "robot_visitors": {
+            "a": "left_pad_2",
+            "b": "violet_visitor_sleeve-1",
+            "min_m": 0.5160800102635379,
+            "time": 59.920000000027265
+          },
+          "seat_fixed": {
+            "a": "office_seat",
+            "b": "home_armchair",
+            "min_m": 0.23562158213022427,
+            "time": 0.04000000000000002
+          },
+          "violet_jade": {
+            "a": "violet_visitor_sleeve1",
+            "b": "jade_visitor_sleeve-1",
+            "min_m": 0.1155541826278147,
+            "time": 59.600000000026874
+          },
+          "visitors_fixed": {
+            "a": "violet_visitor_thigh-1",
+            "b": 658,
+            "min_m": 0.31288508760335054,
+            "time": 61.360000000029025
+          },
+          "visitors_seat": {
+            "a": "jade_visitor_hand1",
+            "b": "office_back",
+            "min_m": 0.10302868617145482,
+            "time": 63.60000000003176
+          }
+        },
+        "source_samples": 318,
+        "states": 4867,
+        "steps": 48660,
+        "traffic_frames_rerendered": 0,
+        "warnings": 0
+      },
+      "reason": "YIELD: crossing still blocked or insufficient visual evidence",
+      "replay": "623614c14445af088859b97ed73e03ed0e0b5239413d783c37f42ceb6b69b2a3",
+      "seed": 8510,
+      "side": "right",
+      "source": "350128dd06fb0c55a5ca91a682e494ab7e7778fd19f5bea2dc3ff6e64ea08f48",
+      "success": false,
+      "verified_delivery": false,
+      "vision": {
+        "clearance_confirmed": true,
+        "detections": {
+          "jade": 178,
+          "seat": 178,
+          "violet": 53
+        },
+        "final_feet_x_m": 1.1269456645680245,
+        "final_seat_y_m": -3.108624468950438e-14,
+        "gate_count": 1,
+        "max_error_m": {
+          "jade": 0.003332362783607407,
+          "seat": 0.004583116774911801,
+          "violet": 0.0029269267768773943
+        },
+        "observations": 182,
+        "second_pause_cues": 0,
+        "second_pause_s": 0.8708948199144312,
+        "smallest_seat_y_m": 3.108624468950438e-14,
+        "stop_frames": {
+          "jade": 6,
+          "seat": 125,
+          "violet": 8
+        },
+        "waits": [
+          {
+            "agents": [
+              "violet",
+              "jade"
+            ],
+            "drift_m": 3.42958073987172e-08,
+            "during_blockage_s": 3.28,
+            "lateral_at_release_m": [
+              1.075,
+              -0.7610764683150728
+            ],
+            "released": true,
+            "seconds": 6.96
+          },
+          {
+            "agents": [
+              "seat"
+            ],
+            "drift_m": 3.425079480971001e-08,
+            "during_blockage_s": 27.84,
+            "lateral_at_release_m": [],
+            "released": false,
+            "seconds": 27.84
+          }
+        ]
+      },
+      "wrist": {
+        "attempts": 1,
+        "closures": 1,
+        "max_correction_mm": 0.40860778238580897,
+        "max_tcp_error_mm": 1.0514077582093946,
+        "rejected": 0,
+        "retries": 0,
+        "updates": 10
+      }
+    },
+    "states_compared": 3812,
+    "stopped_with_can": true
+  },
+  "passed": 20,
+  "person_contact_steps": 0,
+  "placement_max_mm": 1.1831197035800527,
+  "placement_mean_mm": 0.9526331139463652,
+  "plan": "929f2714cb35436f0ad4ecb4b2349e3a98b26355ce352cf4e9a452cb85256d5b",
+  "release_samples": 6000,
+  "release_table_gaps": 0,
+  "replay_steps": 1109120,
+  "rgbd_comparison": {
+    "detection_matches": 135,
+    "frames": 135,
+    "raw_matches": 99
+  },
+  "rows_sha": "5cecfdfe65e9c811d0fdf965d73051bf41d7ddad773ea8b209b36edf7de945e0",
+  "scope": "20 independent dynamic conditions on the five known V5.1 layouts whose initial can is on the near worktop. Fixed corridor direction and start. R1 visually acquires the can, grasps, returns to the start, then traverses the aisle under load and sets the can on a visually measured free patch. Two externally animated pedestrians walk different curved trajectories and pause. The second may stop again, one step after resuming. A spring-damped seat moves in from the right, blocks the lane and withdraws. The disturbance clock starts when the loaded robot reaches the corridor. Neither times nor poses are supplied to the controller. All attempts count. No tuning on this set. Require stable placement within 30 mm, over 2.9 m carried, verified gates, no human contacts, drops, falls or environmental collisions. Motor replay separate.",
+  "second_pause_trials": 13,
+  "second_pauses_identified": 7,
+  "sides": {
+    "left": 4,
+    "right": 16
+  },
+  "source": "0645de582f0e09a529eb5931a716581c7224e546e07a94044e5919fd72643204",
+  "stable_gaps": 0,
+  "traffic_frames": 2721,
+  "trials": 20,
+  "wait_range_s": [
+    [
+      4.56,
+      9.12
+    ],
+    [
+      6.0,
+      13.92
+    ]
+  ],
+  "waited_during_blockage": [
+    20,
+    20
+  ],
+  "warning": 0,
+  "worst_detection_m": {
+    "jade": 0.003678528222829388,
+    "seat": 0.005412265883672019,
+    "violet": 0.003282990879542526
+  }
+}

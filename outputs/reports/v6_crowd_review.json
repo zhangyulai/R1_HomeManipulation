@@ -1,0 +1,2982 @@
+[
+  {
+    "carry_m": 4.141142291752791,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 105.78,
+    "fall": false,
+    "key": "case_00",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 16050,
+      "matching_detection_sets": 135,
+      "matching_rgbd": 99,
+      "minimum_lift_in_lane_m": 0.17679111292037075,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.1052961558042547,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5447107597458402,
+          "time": 87.9599999999764
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5450634296891377,
+          "time": 57.440000000024234
+        },
+        "robot_seat": {
+          "a": 773,
+          "b": "office_back",
+          "min_m": 0.44754317304662805,
+          "time": 87.9599999999764
+        },
+        "robot_visitors": {
+          "a": "left_pad_2",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5160800102635379,
+          "time": 59.920000000027265
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_armchair",
+          "min_m": 0.23562158213022427,
+          "time": 0.04000000000000002
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.1155541826278147,
+          "time": 59.600000000026874
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.31288508760335054,
+          "time": 61.360000000029025
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_hand1",
+          "b": "office_back",
+          "min_m": 0.10302868617145482,
+          "time": 63.60000000003176
+        }
+      },
+      "source_samples": 318,
+      "states": 5290,
+      "steps": 52890,
+      "traffic_frames_rerendered": 135,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "5f2cfd77b3838703e55772642a3a03a4562d5d1e5fa07e8ff4ff4f2511426a77",
+    "seed": 8510,
+    "side": "right",
+    "source": "13ecbf2b53c462789c4876e5646aaf8cfa30e93b92a51907b33b405800be3749",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 108,
+        "seat": 122,
+        "violet": 53
+      },
+      "final_feet_x_m": 2.8159294638001313,
+      "final_seat_y_m": -1.0543834655702011,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003332362783607407,
+        "seat": 0.004583116774911801,
+        "violet": 0.0029269267768773943
+      },
+      "observations": 135,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.8708948199144312,
+      "smallest_seat_y_m": 3.463167108641585e-07,
+      "stop_frames": {
+        "jade": 6,
+        "seat": 39,
+        "violet": 8
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.42958073987172e-08,
+          "during_blockage_s": 3.28,
+          "lateral_at_release_m": [
+            1.075,
+            -0.7610764683150728
+          ],
+          "released": true,
+          "seconds": 6.96
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.425079480971001e-08,
+          "during_blockage_s": 7.44,
+          "lateral_at_release_m": [
+            -0.8700173936900287
+          ],
+          "released": true,
+          "seconds": 9.12
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.40860778238580897,
+      "max_tcp_error_mm": 1.0514077582093946,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.8428182998303053,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 108.64,
+    "fall": false,
+    "key": "case_01",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15450,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.1768077551252878,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0632109586288359,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5227144752800776,
+          "time": 91.79999999996745
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5423038751993854,
+          "time": 62.52000000003044
+        },
+        "robot_seat": {
+          "a": 806,
+          "b": "office_back",
+          "min_m": 0.4254502593710678,
+          "time": 91.79999999996745
+        },
+        "robot_visitors": {
+          "a": "left_pad_2",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5143844095032242,
+          "time": 63.920000000032154
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.2099337835687191,
+          "time": 81.03999999999253
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.05858787744893226,
+          "time": 64.00000000003224
+        },
+        "visitors_fixed": {
+          "a": "jade_visitor_shoe1",
+          "b": "home_tv_wall",
+          "min_m": 0.22515611194906843,
+          "time": 70.92000000001612
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.12871688711289486,
+          "time": 69.36000000001975
+        }
+      },
+      "source_samples": 318,
+      "states": 5433,
+      "steps": 54320,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "3cd998590e6794b068fad66b43a6b2f8b804945e79dbd16fc654f52aae5dde95",
+    "seed": 8512,
+    "side": "right",
+    "source": "0eeefccd19cf90a62483702b5e02e39cd38939dfb1b39fa5ae4d95d46fa5e9a7",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 77,
+        "seat": 117,
+        "violet": 56
+      },
+      "final_feet_x_m": 2.6023175447093667,
+      "final_seat_y_m": -1.0318059786402343,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0036177632582630502,
+        "seat": 0.004906699205181128,
+        "violet": 0.003282990879542526
+      },
+      "observations": 130,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.877830800978915,
+      "smallest_seat_y_m": 2.854894246784312e-06,
+      "stop_frames": {
+        "jade": 9,
+        "seat": 32,
+        "violet": 5
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.430014509521814e-08,
+          "during_blockage_s": 3.14,
+          "lateral_at_release_m": [
+            1.075,
+            -0.7792901523303681
+          ],
+          "released": true,
+          "seconds": 7.68
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.422013854426993e-08,
+          "during_blockage_s": 5.46,
+          "lateral_at_release_m": [
+            -0.8634631335638464
+          ],
+          "released": true,
+          "seconds": 7.2
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.4667479596073133,
+      "max_tcp_error_mm": 0.6582247282534854,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.9612140137956557,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 110.68,
+    "fall": false,
+    "key": "case_02",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 16290,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17648324732775067,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 0.3714578133875399,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.9144322206735648,
+          "time": 84.51999999998442
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5137382636944674,
+          "time": 68.12000000002264
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.3710977202108128,
+          "time": 96.35999999995683
+        },
+        "robot_visitors": {
+          "a": "left_pad_2",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.512186688975319,
+          "time": 68.16000000002255
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.2795752021658764,
+          "time": 72.20000000001313
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.09345971540951059,
+          "time": 67.80000000002339
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.405881406247494,
+          "time": 69.32000000001985
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.11697683740847951,
+          "time": 71.52000000001472
+        }
+      },
+      "source_samples": 318,
+      "states": 5535,
+      "steps": 55340,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "bc74a99b2b25864489d47d8c02c4e3f62692330070dcc4d159e5c5cea2daa787",
+    "seed": 8517,
+    "side": "left",
+    "source": "ae289b7981014b36e4122498a9ce91f89f3c1ca298254973839665c7721619d0",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 109,
+        "seat": 127,
+        "violet": 52
+      },
+      "final_feet_x_m": 2.6801540043424286,
+      "final_seat_y_m": -0.9874696708143927,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003153589506630265,
+        "seat": 0.004552513637199463,
+        "violet": 0.0027207168585189397
+      },
+      "observations": 137,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.0,
+      "smallest_seat_y_m": 1.8248087874095376e-07,
+      "stop_frames": {
+        "jade": 9,
+        "seat": 42,
+        "violet": 5
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.443596749516191e-08,
+          "during_blockage_s": 4.24,
+          "lateral_at_release_m": [
+            1.075,
+            -0.71138194643998
+          ],
+          "released": true,
+          "seconds": 6.96
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.438705886226056e-08,
+          "during_blockage_s": 7.86,
+          "lateral_at_release_m": [
+            -0.8299466570174577
+          ],
+          "released": true,
+          "seconds": 9.6
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.2557277738819935,
+      "max_tcp_error_mm": 0.9763924384052779,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.153890669957348,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 111.6,
+    "fall": false,
+    "key": "case_03",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15610,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.1767955259653271,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0441136953920418,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.6023053289843998,
+          "time": 95.75999999995823
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5151106445583495,
+          "time": 68.88000000002087
+        },
+        "robot_seat": {
+          "a": 793,
+          "b": "office_back",
+          "min_m": 0.5046885970863256,
+          "time": 95.75999999995823
+        },
+        "robot_visitors": {
+          "a": "left_pad_2",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5088017021414908,
+          "time": 65.12000000002963
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_sofa",
+          "min_m": 0.1386777657982447,
+          "time": 0.04000000000000002
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.04030678744843891,
+          "time": 68.32000000002218
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_shoe-1",
+          "b": 643,
+          "min_m": 0.37909134659854976,
+          "time": 62.440000000030345
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.15227853777234235,
+          "time": 65.72000000002824
+        }
+      },
+      "source_samples": 318,
+      "states": 5581,
+      "steps": 55800,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "04a676d511899292865a40b8251c6bb5a1c2c4c5593b2855895c0e0be4fd1a1b",
+    "seed": 8518,
+    "side": "right",
+    "source": "37086036a034aca8432a5e63776006f61d7a764059fc0849b19f91c8bd8fe15a",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 58,
+        "seat": 114,
+        "violet": 55
+      },
+      "final_feet_x_m": 2.773055808164877,
+      "final_seat_y_m": -1.1123664126941353,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0034255893679599964,
+        "seat": 0.0048048112048685605,
+        "violet": 0.0029741017787422636
+      },
+      "observations": 131,
+      "second_pause_cues": 3,
+      "second_pause_s": 1.6874980012869536,
+      "smallest_seat_y_m": 1.7726140344453967e-06,
+      "stop_frames": {
+        "jade": 3,
+        "seat": 34,
+        "violet": 8
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4300997877677494e-08,
+          "during_blockage_s": 3.76,
+          "lateral_at_release_m": [
+            -1.075,
+            0.819568873013619
+          ],
+          "released": true,
+          "seconds": 7.92
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.428355083397378e-08,
+          "during_blockage_s": 6.46,
+          "lateral_at_release_m": [
+            -0.8659501854612617
+          ],
+          "released": true,
+          "seconds": 7.92
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25217337411220075,
+      "max_tcp_error_mm": 0.8888246867267774,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.443552902340317,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 114.2,
+    "fall": false,
+    "key": "case_04",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15730,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17678559338548605,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.158968570973667,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5374589886692724,
+          "time": 95.35999999995916
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5576024738737999,
+          "time": 63.9600000000322
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.4402607289606755,
+          "time": 95.35999999995916
+        },
+        "robot_visitors": {
+          "a": 795,
+          "b": "jade_visitor_shirt",
+          "min_m": 0.5303202148726259,
+          "time": 90.67999999997006
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.31603102527240395,
+          "time": 83.51999999998675
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.08209702812466727,
+          "time": 67.80000000002339
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.17984941854842368,
+          "time": 69.6400000000191
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.12618291788687114,
+          "time": 70.68000000001668
+        }
+      },
+      "source_samples": 318,
+      "states": 5711,
+      "steps": 57100,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "50a66dce4c45d068aa82ba66eeb574735138c395beb29f1750f392d416e83143",
+    "seed": 8519,
+    "side": "right",
+    "source": "c712be2fb181fd1b15a16d7d453068910578285191de71aaab125788b8145a39",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 54,
+        "seat": 117,
+        "violet": 45
+      },
+      "final_feet_x_m": 2.6487305914453367,
+      "final_seat_y_m": -1.0470943562969184,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0033212007531215645,
+        "seat": 0.00441483802280756,
+        "violet": 0.002951506124996759
+      },
+      "observations": 132,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.0,
+      "smallest_seat_y_m": 7.822392462664141e-07,
+      "stop_frames": {
+        "jade": 5,
+        "seat": 37,
+        "violet": 9
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4299880335184395e-08,
+          "during_blockage_s": 3.56,
+          "lateral_at_release_m": [
+            1.075,
+            -0.7439950402056155
+          ],
+          "released": true,
+          "seconds": 5.76
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.4282076767590435e-08,
+          "during_blockage_s": 8.54,
+          "lateral_at_release_m": [
+            -0.8821017171755827
+          ],
+          "released": true,
+          "seconds": 10.32
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25626686359154954,
+      "max_tcp_error_mm": 0.9893351389824409,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.141215885358237,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 107.94,
+    "fall": false,
+    "key": "case_05",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 17130,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.1767647526573516,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.10995703958599,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.6061105035929588,
+          "time": 90.11999999997137
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5075956445280705,
+          "time": 59.880000000027216
+        },
+        "robot_seat": {
+          "a": 773,
+          "b": "office_back",
+          "min_m": 0.5088494291691571,
+          "time": 90.11999999997137
+        },
+        "robot_visitors": {
+          "a": 720,
+          "b": "jade_visitor_sleeve1",
+          "min_m": 0.4981699408434704,
+          "time": 93.71999999996298
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_armchair",
+          "min_m": 0.18758521483270651,
+          "time": 105.39999999993576
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.11703280629839888,
+          "time": 59.560000000026825
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.31020243525822283,
+          "time": 55.16000000002145
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.12672985177765383,
+          "time": 57.0000000000237
+        }
+      },
+      "source_samples": 318,
+      "states": 5398,
+      "steps": 53970,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "c5d4c002eefd1244616d59709301332e1c14686fea60d174df4617ab4e1239bd",
+    "seed": 8510,
+    "side": "right",
+    "source": "c7b7a40656d1246bd9f3c074c16500b3907de43a4ae55c9d043cd18b148cf461",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 59,
+        "seat": 127,
+        "violet": 55
+      },
+      "final_feet_x_m": 2.815934054925452,
+      "final_seat_y_m": -1.1159613829951853,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003364208600317286,
+        "seat": 0.005412265883672019,
+        "violet": 0.0027887360541950274
+      },
+      "observations": 144,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.39784861084852063,
+      "smallest_seat_y_m": 1.0642560788198807e-07,
+      "stop_frames": {
+        "jade": 9,
+        "seat": 42,
+        "violet": 9
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.42958073987172e-08,
+          "during_blockage_s": 4.06,
+          "lateral_at_release_m": [
+            -1.075,
+            0.7045807017191337
+          ],
+          "released": true,
+          "seconds": 7.2
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.427234230179467e-08,
+          "during_blockage_s": 9.64,
+          "lateral_at_release_m": [
+            -0.8526640646652591
+          ],
+          "released": true,
+          "seconds": 11.04
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.40860778238580897,
+      "max_tcp_error_mm": 1.0514077582093946,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.842729314078769,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 108.16,
+    "fall": false,
+    "key": "case_06",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15210,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17681368956803734,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0634907951649453,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5427140047364557,
+          "time": 91.31999999996857
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5138963041104332,
+          "time": 65.76000000002814
+        },
+        "robot_seat": {
+          "a": 806,
+          "b": "office_back",
+          "min_m": 0.4454994909251076,
+          "time": 91.31999999996857
+        },
+        "robot_visitors": {
+          "a": 753,
+          "b": "jade_visitor_sleeve1",
+          "min_m": 0.4133345111954635,
+          "time": 94.95999999996009
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.20665429671871877,
+          "time": 70.16000000001789
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.05275834978337601,
+          "time": 64.64000000003075
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_shoe-1",
+          "b": 656,
+          "min_m": 0.32838844485196905,
+          "time": 58.800000000025896
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.12812206281209204,
+          "time": 61.64000000002937
+        }
+      },
+      "source_samples": 318,
+      "states": 5409,
+      "steps": 54080,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "027aa8b3cfda5f221aa786bdc4bff998da9c0b54dd608cfc60b0cd0a0c0df6a4",
+    "seed": 8512,
+    "side": "right",
+    "source": "9bbd6b688ac7cb1b47566d435c248b8dee2d795d7aac4eabb2a0a32ae91ab43f",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 57,
+        "seat": 112,
+        "violet": 58
+      },
+      "final_feet_x_m": 2.602400266161238,
+      "final_seat_y_m": -1.0519643000073278,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0035747989866570474,
+        "seat": 0.004811677110346047,
+        "violet": 0.0031408927384060474
+      },
+      "observations": 128,
+      "second_pause_cues": 4,
+      "second_pause_s": 1.8131028984723374,
+      "smallest_seat_y_m": 8.799272068538144e-06,
+      "stop_frames": {
+        "jade": 2,
+        "seat": 29,
+        "violet": 10
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.430014509521814e-08,
+          "during_blockage_s": 3.92,
+          "lateral_at_release_m": [
+            -1.075,
+            0.7024347482239317
+          ],
+          "released": true,
+          "seconds": 7.92
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.422802400322983e-08,
+          "during_blockage_s": 4.72,
+          "lateral_at_release_m": [
+            -0.882426401439294
+          ],
+          "released": true,
+          "seconds": 6.48
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.4667479596073133,
+      "max_tcp_error_mm": 0.6582247282534854,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.961032047125848,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 109.48,
+    "fall": false,
+    "key": "case_07",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15690,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17649836468101576,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 0.3873188600087586,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.9143299411649606,
+          "time": 77.76000000000018
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5505410598971345,
+          "time": 66.28000000002693
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.4082946280591021,
+          "time": 95.15999999995962
+        },
+        "robot_visitors": {
+          "a": 795,
+          "b": "violet_visitor_shirt",
+          "min_m": 0.5233883908138112,
+          "time": 88.47999999997519
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.2759455913758763,
+          "time": 72.20000000001313
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.09094697762294188,
+          "time": 67.56000000002395
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.409433408632073,
+          "time": 63.04000000003108
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.13499786578755368,
+          "time": 64.84000000003029
+        }
+      },
+      "source_samples": 318,
+      "states": 5475,
+      "steps": 54740,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "ab47df5305d1037037031bb17d8bb4f7c8068dc360854808e7e8ce388009d255",
+    "seed": 8517,
+    "side": "left",
+    "source": "65589dd14d26448d8876672795148c4a516c7dc380bdd54c322b1525f766bc6f",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 60,
+        "seat": 120,
+        "violet": 55
+      },
+      "final_feet_x_m": 2.679936768349836,
+      "final_seat_y_m": -1.0249001082972016,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0033918172306668785,
+        "seat": 0.004439649748038191,
+        "violet": 0.0025264847688418915
+      },
+      "observations": 132,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.38687641341610846,
+      "smallest_seat_y_m": 7.501652663499669e-07,
+      "stop_frames": {
+        "jade": 7,
+        "seat": 37,
+        "violet": 8
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.443596749516191e-08,
+          "during_blockage_s": 3.68,
+          "lateral_at_release_m": [
+            -1.075,
+            0.7611425693404623
+          ],
+          "released": true,
+          "seconds": 7.2
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.439027579692295e-08,
+          "during_blockage_s": 6.48,
+          "lateral_at_release_m": [
+            -0.8510735922501647
+          ],
+          "released": true,
+          "seconds": 8.16
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.2557277738819935,
+      "max_tcp_error_mm": 0.9763924384052779,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.15369848806263,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 114.24,
+    "fall": false,
+    "key": "case_08",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 16930,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17676317292226862,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0432305684387657,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5844035725006677,
+          "time": 98.39999999995207
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5245900424869814,
+          "time": 65.40000000002898
+        },
+        "robot_seat": {
+          "a": 793,
+          "b": "office_back",
+          "min_m": 0.4868538673361933,
+          "time": 98.39999999995207
+        },
+        "robot_visitors": {
+          "a": "right_pad_1",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5207635519090901,
+          "time": 65.36000000002907
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_sofa",
+          "min_m": 0.15655504027337847,
+          "time": 113.879999999916
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.06550511231592104,
+          "time": 68.12000000002264
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 645,
+          "min_m": 0.3953474010817841,
+          "time": 71.16000000001556
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.16719916944676538,
+          "time": 71.56000000001463
+        }
+      },
+      "source_samples": 318,
+      "states": 5713,
+      "steps": 57120,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "3f11b7fa0b4c9768cfc15ba14ae1c48bea251d4226056055b8b038f4e11b992e",
+    "seed": 8518,
+    "side": "right",
+    "source": "b16f4c20d47ddf5104211018bf2690f578bb7364829692d11a8fd3a693bc00b1",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 50,
+        "seat": 127,
+        "violet": 45
+      },
+      "final_feet_x_m": 2.7727588471743037,
+      "final_seat_y_m": -1.0944573351202243,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003323399734127646,
+        "seat": 0.004694273288611961,
+        "violet": 0.0028028622540291425
+      },
+      "observations": 142,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.39194344184494256,
+      "smallest_seat_y_m": 1.1103417030255969e-07,
+      "stop_frames": {
+        "jade": 0,
+        "seat": 43,
+        "violet": 7
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4300997877677494e-08,
+          "during_blockage_s": 2.68,
+          "lateral_at_release_m": [
+            1.0749183159695337,
+            -0.7711241973782339
+          ],
+          "released": true,
+          "seconds": 6.0
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.428355527303959e-08,
+          "during_blockage_s": 10.82,
+          "lateral_at_release_m": [
+            -0.8967750810746559
+          ],
+          "released": true,
+          "seconds": 12.48
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25217337411220075,
+      "max_tcp_error_mm": 0.8888246867267774,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.443464766398696,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 116.84,
+    "fall": false,
+    "key": "case_09",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 17050,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.1767532348248746,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.1829342355957848,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5273217932192148,
+          "time": 97.999999999953
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5474597277622377,
+          "time": 64.04000000003215
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.43017369351202556,
+          "time": 97.999999999953
+        },
+        "robot_visitors": {
+          "a": 742,
+          "b": "violet_visitor_shirt",
+          "min_m": 0.5312365333558569,
+          "time": 90.8799999999696
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.3191760008126488,
+          "time": 86.35999999998013
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.0297760672494842,
+          "time": 67.2400000000247
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.1701154102932756,
+          "time": 69.12000000002031
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.16232343801798194,
+          "time": 72.16000000001323
+        }
+      },
+      "source_samples": 318,
+      "states": 5843,
+      "steps": 58420,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "6cc3efcf5875a66a81e5849b765046c687c240dfff125d39e75d31ae91ccca85",
+    "seed": 8519,
+    "side": "right",
+    "source": "668e6913e724501ba32dfe978269bee82281bde88afe9326eefab230735f44a5",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 58,
+        "seat": 131,
+        "violet": 52
+      },
+      "final_feet_x_m": 2.6486541599774265,
+      "final_seat_y_m": -1.0369550988315095,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0032878151730641354,
+        "seat": 0.0044537106399692005,
+        "violet": 0.0029561250729761824
+      },
+      "observations": 143,
+      "second_pause_cues": 2,
+      "second_pause_s": 1.3027009499596924,
+      "smallest_seat_y_m": 4.06873434943833e-08,
+      "stop_frames": {
+        "jade": 5,
+        "seat": 46,
+        "violet": 7
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4299880335184395e-08,
+          "during_blockage_s": 3.72,
+          "lateral_at_release_m": [
+            1.075,
+            -0.7506137598555072
+          ],
+          "released": true,
+          "seconds": 7.44
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.428207126869543e-08,
+          "during_blockage_s": 9.7,
+          "lateral_at_release_m": [
+            -0.8399650477728112
+          ],
+          "released": true,
+          "seconds": 11.28
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25626686359154954,
+      "max_tcp_error_mm": 0.9893351389824409,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.141234457071571,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 105.54,
+    "fall": false,
+    "key": "case_10",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15930,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.1767942773611576,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.105352969978839,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.48305364225191755,
+          "time": 87.71999999997696
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.563241163468839,
+          "time": 56.360000000022914
+        },
+        "robot_seat": {
+          "a": 773,
+          "b": "office_back",
+          "min_m": 0.38637277322663643,
+          "time": 87.71999999997696
+        },
+        "robot_visitors": {
+          "a": 720,
+          "b": "violet_visitor_shirt",
+          "min_m": 0.530273678266567,
+          "time": 80.59999999999356
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_armchair",
+          "min_m": 0.2696309355783421,
+          "time": 0.04000000000000002
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.02557296725898109,
+          "time": 59.76000000002707
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.3028740397392938,
+          "time": 61.96000000002976
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.1575044502927445,
+          "time": 62.88000000003088
+        }
+      },
+      "source_samples": 318,
+      "states": 5278,
+      "steps": 52770,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "daf51d975fc75258e8b50bff55ed645f9e0cbd19e78e5b73e30ba351b400bd13",
+    "seed": 8510,
+    "side": "right",
+    "source": "dffa7037004c636b85d8a4a1094482817937f9bcdb18f6c04e88fa904712bd24",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 53,
+        "seat": 124,
+        "violet": 46
+      },
+      "final_feet_x_m": 2.815948850986725,
+      "final_seat_y_m": -0.992859542607252,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0032880199912350603,
+        "seat": 0.004569239860765934,
+        "violet": 0.002649262886901629
+      },
+      "observations": 134,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.0,
+      "smallest_seat_y_m": 1.5621582692970648e-06,
+      "stop_frames": {
+        "jade": 4,
+        "seat": 34,
+        "violet": 9
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.42958073987172e-08,
+          "during_blockage_s": 2.94,
+          "lateral_at_release_m": [
+            1.075,
+            -0.6961551574396294
+          ],
+          "released": true,
+          "seconds": 5.28
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.428223065674182e-08,
+          "during_blockage_s": 8.84,
+          "lateral_at_release_m": [
+            -0.8328468574364074
+          ],
+          "released": true,
+          "seconds": 10.56
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.40860778238580897,
+      "max_tcp_error_mm": 1.0514077582093946,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.8428256364301334,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 108.64,
+    "fall": false,
+    "key": "case_11",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15450,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.1768078033336996,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0604172123822193,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5465625997664142,
+          "time": 91.79999999996745
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5141833748114495,
+          "time": 64.40000000003131
+        },
+        "robot_seat": {
+          "a": 806,
+          "b": "office_back",
+          "min_m": 0.4493197193027339,
+          "time": 91.79999999996745
+        },
+        "robot_visitors": {
+          "a": 753,
+          "b": "jade_visitor_sleeve1",
+          "min_m": 0.41175124579722017,
+          "time": 95.43999999995897
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.207026932458719,
+          "time": 81.11999999999234
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.047701998957012964,
+          "time": 64.48000000003113
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_shoe-1",
+          "b": 656,
+          "min_m": 0.34367517047313195,
+          "time": 0.04000000000000002
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.127085977342712,
+          "time": 61.96000000002976
+        }
+      },
+      "source_samples": 318,
+      "states": 5433,
+      "steps": 54320,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "a89f1a6e08c33b83fdcae34c6adeeeed02d7b15c79fb0fee6b9eb3fe433e41d8",
+    "seed": 8512,
+    "side": "right",
+    "source": "1d48f62a327bcafc9cd0833c6e20919d68b418b7bd361f1cd8fafc56a6a5683b",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 52,
+        "seat": 113,
+        "violet": 46
+      },
+      "final_feet_x_m": 2.6023776069732776,
+      "final_seat_y_m": -1.0558017456730697,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003678528222829388,
+        "seat": 0.004816869657817274,
+        "violet": 0.003140008068917317
+      },
+      "observations": 130,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.0,
+      "smallest_seat_y_m": 1.1802201957067382e-05,
+      "stop_frames": {
+        "jade": 5,
+        "seat": 28,
+        "violet": 5
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.430014509521814e-08,
+          "during_blockage_s": 2.5,
+          "lateral_at_release_m": [
+            -1.075,
+            0.7301092196747165
+          ],
+          "released": true,
+          "seconds": 5.28
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.42268644398826e-08,
+          "during_blockage_s": 7.88,
+          "lateral_at_release_m": [
+            -0.8781881945077795
+          ],
+          "released": true,
+          "seconds": 9.6
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.4667479596073133,
+      "max_tcp_error_mm": 0.6582247282534854,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.9609497707839734,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 108.76,
+    "fall": false,
+    "key": "case_12",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15330,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17650723667925527,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 0.3806296833864897,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.9145402221874867,
+          "time": 82.75999999998852
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5388743916152916,
+          "time": 64.9200000000301
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.4956493004818783,
+          "time": 94.4399999999613
+        },
+        "robot_visitors": {
+          "a": "right_pad_1",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5203139932798693,
+          "time": 68.64000000002143
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_tv_wall",
+          "min_m": 0.2582677681521396,
+          "time": 107.9999999999297
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.08607047710510404,
+          "time": 68.08000000002274
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.397312659060801,
+          "time": 62.480000000030394
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.14152596112225901,
+          "time": 64.80000000003038
+        }
+      },
+      "source_samples": 318,
+      "states": 5439,
+      "steps": 54380,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "3d115c38c488427fb51ea2bb875cbd5ef740a2b0f775ed4f46857ed1a183d2f8",
+    "seed": 8517,
+    "side": "left",
+    "source": "236f7826c71f61bb28a7466e7e6cf2dcc62040d8131a112f75afd386145eca26",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 53,
+        "seat": 117,
+        "violet": 52
+      },
+      "final_feet_x_m": 2.679904707869932,
+      "final_seat_y_m": -1.1126974401883902,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0031639098501408053,
+        "seat": 0.004517875756690081,
+        "violet": 0.0027234976138444905
+      },
+      "observations": 129,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.0,
+      "smallest_seat_y_m": 8.498755995622886e-06,
+      "stop_frames": {
+        "jade": 6,
+        "seat": 28,
+        "violet": 10
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.443596749516191e-08,
+          "during_blockage_s": 4.82,
+          "lateral_at_release_m": [
+            -1.075,
+            0.8197814482517478
+          ],
+          "released": true,
+          "seconds": 6.48
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.4391080096086695e-08,
+          "during_blockage_s": 6.54,
+          "lateral_at_release_m": [
+            -0.9013190925264025
+          ],
+          "released": true,
+          "seconds": 8.16
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.2557277738819935,
+      "max_tcp_error_mm": 0.9763924384052779,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.153676849111025,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 114.0,
+    "fall": false,
+    "key": "case_13",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 16810,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17676603889824538,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0434492378750129,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5696941611937812,
+          "time": 98.15999999995263
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5285676939271968,
+          "time": 64.76000000003047
+        },
+        "robot_seat": {
+          "a": 793,
+          "b": "office_back",
+          "min_m": 0.4721639035245581,
+          "time": 98.15999999995263
+        },
+        "robot_visitors": {
+          "a": "left_pad_2",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5244667103247178,
+          "time": 68.4800000000218
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_sofa",
+          "min_m": 0.17234235647202,
+          "time": 0.04000000000000002
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.0750688842573497,
+          "time": 68.56000000002162
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 645,
+          "min_m": 0.39379292003345706,
+          "time": 70.48000000001714
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.14127423757674262,
+          "time": 72.92000000001146
+        }
+      },
+      "source_samples": 318,
+      "states": 5701,
+      "steps": 57000,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "4442b16b4f28974cb8eb130ea9efd0601d7b975d1851a32a8c3aa0905b1c095f",
+    "seed": 8518,
+    "side": "right",
+    "source": "f8d4e3f43d45ae127b2713858b4a683999e9c637ded3201a7d105bc82c798687",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 113,
+        "seat": 126,
+        "violet": 55
+      },
+      "final_feet_x_m": 2.7727802988631813,
+      "final_seat_y_m": -1.0797046989431378,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003367728005198202,
+        "seat": 0.004624480304823157,
+        "violet": 0.003061436424509397
+      },
+      "observations": 141,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.3138689881480915,
+      "smallest_seat_y_m": 7.874650020944785e-08,
+      "stop_frames": {
+        "jade": 6,
+        "seat": 44,
+        "violet": 8
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4300997877677494e-08,
+          "during_blockage_s": 4.12,
+          "lateral_at_release_m": [
+            1.075,
+            -0.8860068429697214
+          ],
+          "released": true,
+          "seconds": 8.16
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.427427746977522e-08,
+          "during_blockage_s": 8.56,
+          "lateral_at_release_m": [
+            -0.8547986519878374
+          ],
+          "released": true,
+          "seconds": 10.08
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25217337411220075,
+      "max_tcp_error_mm": 0.8888246867267774,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.443394710705413,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 113.72,
+    "fall": false,
+    "key": "case_14",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15490,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.1767914664899809,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.1512338009169962,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5046157923852513,
+          "time": 94.87999999996028
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5397721577352779,
+          "time": 67.40000000002432
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.4075893749984031,
+          "time": 94.87999999996028
+        },
+        "robot_visitors": {
+          "a": 742,
+          "b": "jade_visitor_sleeve1",
+          "min_m": 0.347206007722377,
+          "time": 99.51999999994946
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.321986428829002,
+          "time": 83.03999999998787
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.053618335085453106,
+          "time": 67.44000000002423
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.171306520653775,
+          "time": 62.800000000030785
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.14619987076300966,
+          "time": 65.08000000002973
+        }
+      },
+      "source_samples": 318,
+      "states": 5687,
+      "steps": 56860,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "5165fd16401b81532dfcccd0d0533f1eaa3bee1e03e0773c0a29cfd10f8a58d1",
+    "seed": 8519,
+    "side": "right",
+    "source": "bee949d19a2eeacc88b7cb98af271d66f594afe20f3312f8c82cea013d5b8766",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 56,
+        "seat": 116,
+        "violet": 51
+      },
+      "final_feet_x_m": 2.648978140617616,
+      "final_seat_y_m": -1.0142386950205131,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0033309889773040628,
+        "seat": 0.004482854502301725,
+        "violet": 0.003082841399154308
+      },
+      "observations": 130,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.0,
+      "smallest_seat_y_m": 8.419722212993364e-06,
+      "stop_frames": {
+        "jade": 10,
+        "seat": 29,
+        "violet": 4
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4299880335184395e-08,
+          "during_blockage_s": 3.96,
+          "lateral_at_release_m": [
+            -1.075,
+            0.7101306210077227
+          ],
+          "released": true,
+          "seconds": 6.96
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.4280791555625023e-08,
+          "during_blockage_s": 6.88,
+          "lateral_at_release_m": [
+            -0.8560548210402694
+          ],
+          "released": true,
+          "seconds": 8.64
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25626686359154954,
+      "max_tcp_error_mm": 0.9893351389824409,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.141197680131897,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 108.18,
+    "fall": false,
+    "key": "case_15",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 17250,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17676172065027562,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.1134673033353333,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5381525960289688,
+          "time": 90.35999999997081
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5426631101054753,
+          "time": 56.64000000002326
+        },
+        "robot_seat": {
+          "a": 773,
+          "b": "office_back",
+          "min_m": 0.4410353567138236,
+          "time": 90.35999999997081
+        },
+        "robot_visitors": {
+          "a": 773,
+          "b": "jade_visitor_shirt",
+          "min_m": 0.5301798723152236,
+          "time": 85.67999999998172
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_armchair",
+          "min_m": 0.2395640048465434,
+          "time": 0.04000000000000002
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.07066498208197636,
+          "time": 59.44000000002668
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.3083381819444969,
+          "time": 62.60000000003054
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.11435860972789257,
+          "time": 61.92000000002971
+        }
+      },
+      "source_samples": 318,
+      "states": 5410,
+      "steps": 54090,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "3907033265541e2954dbe7dcb6172575424306180f9fdb6200c55e138e9e2e81",
+    "seed": 8510,
+    "side": "right",
+    "source": "e750153decc41a0f386b6de200fa52c21f5a1d1f431081105afe8a53b95391e2",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 113,
+        "seat": 129,
+        "violet": 43
+      },
+      "final_feet_x_m": 2.815864333680145,
+      "final_seat_y_m": -1.0478404493078084,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0031936387298059626,
+        "seat": 0.004525590920020921,
+        "violet": 0.002775874566958537
+      },
+      "observations": 145,
+      "second_pause_cues": 0,
+      "second_pause_s": 0.0,
+      "smallest_seat_y_m": 1.5008648990288975e-08,
+      "stop_frames": {
+        "jade": 0,
+        "seat": 49,
+        "violet": 9
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.42958073987172e-08,
+          "during_blockage_s": 2.84,
+          "lateral_at_release_m": [
+            0.6532805283768284,
+            -0.8380556735469569
+          ],
+          "released": true,
+          "seconds": 4.56
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.425019072570967e-08,
+          "during_blockage_s": 12.2,
+          "lateral_at_release_m": [
+            -0.8729975952272256
+          ],
+          "released": true,
+          "seconds": 13.92
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.40860778238580897,
+      "max_tcp_error_mm": 1.0514077582093946,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.8428275130110765,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 112.48,
+    "fall": false,
+    "key": "case_16",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 17370,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17676097779967992,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0691024559310227,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.6033367358780551,
+          "time": 95.6399999999585
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5687265068685119,
+          "time": 62.52000000003044
+        },
+        "robot_seat": {
+          "a": 806,
+          "b": "office_back",
+          "min_m": 0.5062196471954717,
+          "time": 95.6399999999585
+        },
+        "robot_visitors": {
+          "a": 806,
+          "b": "jade_visitor_shirt",
+          "min_m": 0.5311711425075617,
+          "time": 90.95999999996941
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.19281217969871897,
+          "time": 85.03999999998321
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.05170897138627223,
+          "time": 64.20000000003178
+        },
+        "visitors_fixed": {
+          "a": "jade_visitor_shoe1",
+          "b": "home_tv_wall",
+          "min_m": 0.22304228326745704,
+          "time": 69.84000000001863
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.14755696729797213,
+          "time": 112.27999999991972
+        }
+      },
+      "source_samples": 318,
+      "states": 5625,
+      "steps": 56240,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "cff89794c170f843e2b4a8e9f10e9188a789a7a12bd8bad6fd445093b3e47980",
+    "seed": 8512,
+    "side": "right",
+    "source": "06ac3282b60e1002f3edf468f0153105115675c1bed60ff7f1e235b30b3bacaa",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 60,
+        "seat": 132,
+        "violet": 51
+      },
+      "final_feet_x_m": 2.6024226298837254,
+      "final_seat_y_m": -1.112955358876286,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003676513697141738,
+        "seat": 0.004875512873216596,
+        "violet": 0.003235014395504579
+      },
+      "observations": 146,
+      "second_pause_cues": 2,
+      "second_pause_s": 1.2892895935630542,
+      "smallest_seat_y_m": 7.406537383403133e-09,
+      "stop_frames": {
+        "jade": 6,
+        "seat": 52,
+        "violet": 6
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.430014509521814e-08,
+          "during_blockage_s": 2.84,
+          "lateral_at_release_m": [
+            1.075,
+            -0.8108730912968667
+          ],
+          "released": true,
+          "seconds": 6.72
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.4258330195109573e-08,
+          "during_blockage_s": 10.44,
+          "lateral_at_release_m": [
+            -0.8888587734932915
+          ],
+          "released": true,
+          "seconds": 12.0
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.4667479596073133,
+      "max_tcp_error_mm": 0.6582247282534854,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 3.960861853551715,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 112.84,
+    "fall": false,
+    "key": "case_17",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 17370,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17645648999709795,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 0.3713126004427788,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.9143056021144271,
+          "time": 86.7199999999793
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5754026410074156,
+          "time": 64.60000000003085
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.38442432856494124,
+          "time": 98.51999999995179
+        },
+        "robot_visitors": {
+          "a": 795,
+          "b": "violet_visitor_shirt",
+          "min_m": 0.5226436408664605,
+          "time": 91.83999999996736
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.28732401354587633,
+          "time": 72.0400000000135
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.02996875560364154,
+          "time": 67.72000000002357
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.4205133697219482,
+          "time": 63.04000000003108
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.11114052517349572,
+          "time": 64.68000000003066
+        }
+      },
+      "source_samples": 318,
+      "states": 5643,
+      "steps": 56420,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "a980d3dbca22917262bdfbcb22213f5b92516e74e61fb15b873f157c260e1549",
+    "seed": 8517,
+    "side": "left",
+    "source": "a71d2961044fdbb344a38c5885cee0b3acf3cc9aa9b8b265a968b89d51309d1a",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 111,
+        "seat": 134,
+        "violet": 55
+      },
+      "final_feet_x_m": 2.6798899518923993,
+      "final_seat_y_m": -1.000897152845761,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0033876174601850323,
+        "seat": 0.004490604774434209,
+        "violet": 0.0027836510321315464
+      },
+      "observations": 146,
+      "second_pause_cues": 2,
+      "second_pause_s": 1.4421847264836898,
+      "smallest_seat_y_m": 8.68422023181381e-09,
+      "stop_frames": {
+        "jade": 2,
+        "seat": 51,
+        "violet": 9
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.443596749516191e-08,
+          "during_blockage_s": 3.68,
+          "lateral_at_release_m": [
+            -1.075,
+            0.8786954357080805
+          ],
+          "released": true,
+          "seconds": 7.2
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.4381209391429746e-08,
+          "during_blockage_s": 9.82,
+          "lateral_at_release_m": [
+            -0.8355828845479008
+          ],
+          "released": true,
+          "seconds": 11.52
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.2557277738819935,
+      "max_tcp_error_mm": 0.9763924384052779,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.153863248760617,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 110.88,
+    "fall": false,
+    "key": "case_18",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 15250,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17680434848474058,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.0445986181179743,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.530807604029427,
+          "time": 95.0399999999599
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5363592046124941,
+          "time": 67.36000000002441
+        },
+        "robot_seat": {
+          "a": 793,
+          "b": "office_back",
+          "min_m": 0.4334842989057882,
+          "time": 95.0399999999599
+        },
+        "robot_visitors": {
+          "a": 740,
+          "b": "jade_visitor_shirt",
+          "min_m": 0.5298701668282582,
+          "time": 89.91999999997184
+        },
+        "seat_fixed": {
+          "a": "office_seat",
+          "b": "home_sofa",
+          "min_m": 0.21006813355667084,
+          "time": 0.04000000000000002
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.025090022225571107,
+          "time": 67.52000000002404
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_shoe-1",
+          "b": 643,
+          "min_m": 0.3903303005663602,
+          "time": 62.440000000030345
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.13763629994641657,
+          "time": 65.40000000002898
+        }
+      },
+      "source_samples": 318,
+      "states": 5545,
+      "steps": 55440,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "f4cd6230ceb294755579d8cd1cde6bf317bbfcd0ec75980133c2031dc08b0c76",
+    "seed": 8518,
+    "side": "right",
+    "source": "671244d7b0a27a2a0fe7e0e45143ebbd433909c59e34dcf603f7a563229e82e6",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 65,
+        "seat": 114,
+        "violet": 59
+      },
+      "final_feet_x_m": 2.7730738621136712,
+      "final_seat_y_m": -1.040834822889939,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.0034319684522563735,
+        "seat": 0.004640172594780681,
+        "violet": 0.0029055117600316326
+      },
+      "observations": 128,
+      "second_pause_cues": 5,
+      "second_pause_s": 1.8082740376024786,
+      "smallest_seat_y_m": 2.3924167553701636e-06,
+      "stop_frames": {
+        "jade": 8,
+        "seat": 33,
+        "violet": 5
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4300997877677494e-08,
+          "during_blockage_s": 3.56,
+          "lateral_at_release_m": [
+            -1.075,
+            0.7860463731193732
+          ],
+          "released": true,
+          "seconds": 9.12
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.428354597303264e-08,
+          "during_blockage_s": 4.28,
+          "lateral_at_release_m": [
+            -0.8689243107738418
+          ],
+          "released": true,
+          "seconds": 6.0
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25217337411220075,
+      "max_tcp_error_mm": 0.8888246867267774,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  },
+  {
+    "carry_m": 4.443443393145894,
+    "collision": [],
+    "contact_safe": true,
+    "drop": false,
+    "duration_s": 115.64,
+    "fall": false,
+    "key": "case_19",
+    "physics": {
+      "chair_contact_steps": 0,
+      "closure_samples": 300,
+      "closure_support_gaps": 0,
+      "final_stand_gaps": 0,
+      "final_stand_samples": 1620,
+      "loaded_lane_samples": 16450,
+      "matching_detection_sets": 0,
+      "matching_rgbd": 0,
+      "minimum_lift_in_lane_m": 0.17676769985825402,
+      "pad_missing_samples": 0,
+      "person_contact_steps": 0,
+      "placement_mm": 1.1831197035800527,
+      "release_samples": 300,
+      "release_table_gaps": 0,
+      "sampled_gap_m": {
+        "can_chair": {
+          "a": "can_collision",
+          "b": "office_back",
+          "min_m": 0.5700019298356287,
+          "time": 96.7999999999558
+        },
+        "can_person": {
+          "a": "can_collision",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5398416498054195,
+          "time": 64.8800000000302
+        },
+        "robot_seat": {
+          "a": 795,
+          "b": "office_back",
+          "min_m": 0.4725486875181153,
+          "time": 96.7999999999558
+        },
+        "robot_visitors": {
+          "a": "left_pad_2",
+          "b": "violet_visitor_sleeve-1",
+          "min_m": 0.5107590309341814,
+          "time": 66.76000000002581
+        },
+        "seat_fixed": {
+          "a": "office_back",
+          "b": "table_B",
+          "min_m": 0.3358470890482195,
+          "time": 85.23999999998274
+        },
+        "violet_jade": {
+          "a": "violet_visitor_sleeve1",
+          "b": "jade_visitor_sleeve-1",
+          "min_m": 0.08829668212245989,
+          "time": 66.92000000002544
+        },
+        "visitors_fixed": {
+          "a": "violet_visitor_thigh-1",
+          "b": 658,
+          "min_m": 0.16151755746253504,
+          "time": 68.16000000002255
+        },
+        "visitors_seat": {
+          "a": "jade_visitor_arm1",
+          "b": "office_back",
+          "min_m": 0.12393380871736003,
+          "time": 72.64000000001211
+        }
+      },
+      "source_samples": 318,
+      "states": 5783,
+      "steps": 57820,
+      "traffic_frames_rerendered": 0,
+      "warnings": 0
+    },
+    "reason": null,
+    "replay": "414da94236b774b47e040432ae0ba988ee175c0f4361c5e4c0cbba13d3703e7a",
+    "seed": 8519,
+    "side": "right",
+    "source": "c4ce9000e234f3c9fc791de9bbf448daf8bc05462e028dd7aa8f3e4783611fdd",
+    "success": true,
+    "verified_delivery": true,
+    "vision": {
+      "clearance_confirmed": true,
+      "detections": {
+        "jade": 73,
+        "seat": 124,
+        "violet": 53
+      },
+      "final_feet_x_m": 2.6487967446989,
+      "final_seat_y_m": -1.0795363144355863,
+      "gate_count": 2,
+      "max_error_m": {
+        "jade": 0.003464089485390496,
+        "seat": 0.004624990019340464,
+        "violet": 0.0029758731956642565
+      },
+      "observations": 138,
+      "second_pause_cues": 1,
+      "second_pause_s": 1.2146534856050726,
+      "smallest_seat_y_m": 4.3640178715165234e-07,
+      "stop_frames": {
+        "jade": 4,
+        "seat": 39,
+        "violet": 5
+      },
+      "waits": [
+        {
+          "agents": [
+            "violet",
+            "jade"
+          ],
+          "drift_m": 3.4299880335184395e-08,
+          "during_blockage_s": 2.84,
+          "lateral_at_release_m": [
+            1.075,
+            -0.69629840750094
+          ],
+          "released": true,
+          "seconds": 7.68
+        },
+        {
+          "agents": [
+            "seat"
+          ],
+          "drift_m": 3.424560182708846e-08,
+          "during_blockage_s": 8.32,
+          "lateral_at_release_m": [
+            -0.8555598446981096
+          ],
+          "released": true,
+          "seconds": 9.84
+        }
+      ]
+    },
+    "wrist": {
+      "attempts": 1,
+      "closures": 1,
+      "max_correction_mm": 0.25626686359154954,
+      "max_tcp_error_mm": 0.9893351389824409,
+      "rejected": 0,
+      "retries": 0,
+      "updates": 10
+    }
+  }
+]

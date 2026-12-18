@@ -1,0 +1,102 @@
+{
+  "num_obs": 145,
+  "num_actions": 12,
+  "name_order": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_roll_joint",
+    "waist_yaw_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "head_pitch_joint",
+    "head_yaw_joint",
+    "left_finger_1",
+    "left_finger_2",
+    "right_finger_1",
+    "right_finger_2"
+  ],
+  "half_open_indices": {
+    "velocity_local": [
+      0,
+      3
+    ],
+    "angular_velocity_local": [
+      3,
+      6
+    ],
+    "projected_gravity": [
+      6,
+      9
+    ],
+    "command_vx_vy_yaw_height": [
+      9,
+      13
+    ],
+    "height_error": [
+      13,
+      14
+    ],
+    "joint_pos": [
+      14,
+      40
+    ],
+    "joint_vel": [
+      40,
+      66
+    ],
+    "joint_reference": [
+      66,
+      92
+    ],
+    "joint_error": [
+      92,
+      118
+    ],
+    "finger_widths": [
+      118,
+      122
+    ],
+    "foot_contact": [
+      122,
+      124
+    ],
+    "right_pads": [
+      124,
+      126
+    ],
+    "carry": [
+      126,
+      127
+    ],
+    "can_up_local": [
+      127,
+      130
+    ],
+    "can_to_tcp_local": [
+      130,
+      133
+    ],
+    "previous_filtered_action": [
+      133,
+      145
+    ]
+  }
+}

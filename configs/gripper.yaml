@@ -1,0 +1,8 @@
+max_width: 0.085
+open: 0.084
+rest: 0.038
+kp: 1150.
+kd: 13.
+force: 16.
+max_force: 27.
+contact_threshold: 1.2

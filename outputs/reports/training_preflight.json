@@ -1,0 +1,63 @@
+{
+  "mjlab": "1.6.0",
+  "mujoco": "3.17.0",
+  "torch": "2.8.0+cpu",
+  "gpu_before": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "free_mib": 7275,
+    "total_mib": 8188
+  },
+  "device": "cpu",
+  "physics_step_s": 0.002,
+  "control_hz": 50.0,
+  "geometry_sha256": "54b828115956aba5d8221d5edc21202c82d5c1f9b439b3be50739fcbf950e992",
+  "tests": [
+    {
+      "num_envs": 1,
+      "steps_per_env": 8,
+      "max_abs_qpos_qvel_obs_reward": [
+        0.0,
+        0.0,
+        0.0,
+        1.9664814443487444e-08
+      ],
+      "seconds": 0.12240593897877261
+    },
+    {
+      "num_envs": 16,
+      "steps_per_env": 8,
+      "max_abs_qpos_qvel_obs_reward": [
+        0.0,
+        0.0,
+        0.0,
+        1.1431738722311735e-08
+      ],
+      "seconds": 1.095827590994304
+    },
+    {
+      "num_envs": 64,
+      "steps_per_env": 8,
+      "max_abs_qpos_qvel_obs_reward": [
+        0.0,
+        0.0,
+        0.0,
+        6.95553842300356e-09
+      ],
+      "seconds": 3.951098218007246
+    }
+  ],
+  "discarded_update": {
+    "policy_loss": -0.01768853305839002,
+    "value_loss": 0.2916284753009677,
+    "entropy": 1.7524901032447815,
+    "kl": 0.0211353421327658,
+    "actor_update": 0.1269329935312271,
+    "epochs": 2
+  },
+  "gpu_after": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "free_mib": 7275,
+    "total_mib": 8188
+  },
+  "task": "R1-HomeManipulation"
+}

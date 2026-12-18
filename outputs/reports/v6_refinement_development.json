@@ -1,0 +1,112 @@
+{
+  "case": {
+    "checks": {
+      "area_m2": 24.753600000000002,
+      "cells": 15471,
+      "connected_radius_m": 0.32,
+      "furniture_count": 24,
+      "furniture_sha256": "72885ce8812c0b9f18a3b534754083cdc0cb53d37eb61f2cbfce676589d79b3d",
+      "min_approach_clearance_m": 0.40200000000876024,
+      "min_gap": 0.6280169902057304,
+      "parked_cart_endpoints": 2,
+      "rail_gap_m": 0.2584013634945222,
+      "shape": [
+        255,
+        245
+      ]
+    },
+    "home": {
+      "axis": 1,
+      "d": 4.637000360955327,
+      "desk_turn": false,
+      "dining_yaw": 90,
+      "e": 3.463235630738999,
+      "h": 2.312335505484656,
+      "index": 1,
+      "l": 4.940770147395042,
+      "n": 5.978549534022972,
+      "name": "横厅小筑",
+      "nonce": 202016,
+      "outline": [
+        [
+          -4.637000360955327,
+          -3.5
+        ],
+        [
+          5,
+          -3.5
+        ],
+        [
+          5,
+          2.312335505484656
+        ],
+        [
+          4.940770147395042,
+          2.312335505484656
+        ],
+        [
+          4.940770147395042,
+          5.978549534022972
+        ],
+        [
+          -3.2920871265183247,
+          5.978549534022972
+        ],
+        [
+          -3.2920871265183247,
+          2.74
+        ],
+        [
+          -2.1,
+          2.74
+        ],
+        [
+          -2.1,
+          1.5099999999999998
+        ],
+        [
+          -3.463235630738999,
+          1.5099999999999998
+        ],
+        [
+          -3.463235630738999,
+          -0.62
+        ],
+        [
+          -4.637000360955327,
+          -0.62
+        ]
+      ],
+      "paint": "clay",
+      "s": 3.2920871265183247
+    },
+    "index": 1,
+    "key": 610012,
+    "kind": "visitor",
+    "miss": true,
+    "order": [
+      "cup"
+    ],
+    "phase": -2.5941730852438356,
+    "pose": [
+      1.7800000000000056,
+      2.4800000000000053,
+      2.213457573535348
+    ],
+    "seed": 505941
+  },
+  "trials": [
+    {
+      "method": "multi-step navigation around endpoint",
+      "controller_sha256": "6c232e548ca462e9b1a971299d45d480965bf6cf5908c67012c9364d12f2a03b",
+      "outcome": "RESULT False EXPLORE: rail end gait unavailable 44.42 []",
+      "log": "0.66 EXPLORE explore [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n1.82 EXPLORE explore [] None\n2.98 EXPLORE explore [('goal', array([2.66, 1.01, 0.74, 0.99, 0.6 ]), -2.268)] [1.59720428 2.74831421]\n3.9 EXPLORE explore [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n3.9 EXPLORE walk [0.    0.    2.094]\n12.28 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.2 ]), 0.941), ('source', array([-3.22,  3.65,  0.74,  0.7 ,  1.26]), 0.989)] [1.25953004 2.29982807]\n13.44 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.19]), 0.941), ('source', array([-3.24,  3.65,  0.74,  0.69,  1.17]), 0.989)] None\n14.36 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.19]), 0.941), ('source', array([-3.2 ,  3.64,  0.74,  0.7 ,  1.26]), 0.989)] None\n14.36 EXPLORE walk [0.    0.    4.189]\n22.74 EXPLORE explore [] None\n23.9 EXPLORE explore [] None\n24.82 EXPLORE explore [] None\n24.82 EXPLORE walk [0. 0. 0.]\n32.04 EXPLORE oriented [ 0.79887885 -0.60149196] [-0.60149196 -0.79887885] -0.37711617863097435 -2.052710703842516 -2.4143877078064344\n32.04 EXPLORE walk [ 0.     0.    -0.645]\n36.26 EXPLORE staging [] None\n36.26 EXPLORE walk [ 0.098 -0.074 -0.645]\n38.84 EXPLORE staging [] None\n38.84 EXPLORE walk [ 0.098 -0.074  0.895]\n44.42 EXPLORE staging [('goal', array([2.66, 1.01, 0.74, 0.98, 0.6 ]), -2.268)] [1.57203902 2.71471534]\nRESULT False EXPLORE: rail end gait unavailable 44.42 []\n"
+    },
+    {
+      "method": "short normal move away from measured line, then fresh scan",
+      "controller_sha256": "ef0ae805973b0de13ca1471d1a0600f08b8ffe7cb8b40e6950a2bd7328723124",
+      "outcome": "RESULT True None 217.92 []",
+      "log": "0.66 EXPLORE explore [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n1.82 EXPLORE explore [] None\n2.98 EXPLORE explore [('goal', array([2.66, 1.01, 0.74, 0.99, 0.6 ]), -2.268)] [1.59720428 2.74831421]\n3.9 EXPLORE explore [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n3.9 EXPLORE walk [0.    0.    2.094]\n12.28 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.2 ]), 0.941), ('source', array([-3.22,  3.65,  0.74,  0.7 ,  1.26]), 0.989)] [1.25953004 2.29982807]\n13.44 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.19]), 0.941), ('source', array([-3.24,  3.65,  0.74,  0.69,  1.17]), 0.989)] None\n14.36 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.19]), 0.941), ('source', array([-3.2 ,  3.64,  0.74,  0.7 ,  1.26]), 0.989)] None\n14.36 EXPLORE walk [0.    0.    4.189]\n22.74 EXPLORE explore [] None\n23.9 EXPLORE explore [] None\n24.82 EXPLORE explore [] None\n24.82 EXPLORE walk [0. 0. 0.]\n32.04 EXPLORE oriented [ 0.79887885 -0.60149196] [-0.60149196 -0.79887885] -0.37711617863097435 -2.052710703842516 -2.4143877078064344\n32.04 EXPLORE walk [ 0.     0.    -0.645]\n36.26 EXPLORE staging [] None\n36.26 EXPLORE walk [ 0.282 -0.212 -0.645]\n40.48 EXPLORE staging [] None\n40.48 EXPLORE walk [ 0.282 -0.212  0.752]\n46.2 EXPLORE staging [('goal', array([2.65, 1.  , 0.74, 0.96, 0.6 ]), -2.268)] [1.4280116  2.52253459]\n46.2 EXPLORE walk [1.295 0.735 0.752]\n53.92 EXPLORE staging [('goal', array([2.67, 1.01, 0.74, 1.  , 0.6 ]), -2.268)] None\n53.92 EXPLORE walk [1.785 1.575 1.043]\n60.14 EXPLORE staging [] None\n60.14 EXPLORE walk [1.806 1.662 1.335]\n63.86 EXPLORE staging [] None\n63.86 EXPLORE walk [1.806 1.662 2.496]\n68.44 EXPLORE look_across [] [1.01501828 1.97448329]\n68.44 EXPLORE traffic [] [1.01503089 1.97449585]\n69.24 EXPLORE traffic [('source', array([-1.55,  2.43,  0.74,  0.7 ,  1.17]), -2.201)] [1.11292037 2.10742164]\n70.04 EXPLORE traffic [('source', array([-1.55,  2.43,  0.74,  0.7 ,  1.17]), -2.201), ('source', array([-3.17,  3.62,  0.74,  0.7 ,  1.21]), -2.153)] [1.20835516 2.2348129 ]\n70.84 EXPLORE traffic [('source', array([-1.55,  2.43,  0.74,  0.7 ,  1.17]), -2.201), ('source', array([-3.17,  3.62,  0.74,  0.7 ,  1.21]), -2.153)] [1.29972497 2.35543404]\n71.64 EXPLORE traffic [('source', array([-1.55,  2.43,  0.74,  0.7 ,  1.17]), -2.201), ('source', array([-3.17,  3.62,  0.74,  0.7 ,  1.21]), -2.153)] [1.38355656 2.46683637]\n71.64 EXPLORE walk [0.119 2.48  2.496]\n73.06 EXPLORE crossing [('source', array([-1.55,  2.43,  0.74,  0.7 ,  1.18]), -2.201), ('source', array([-3.17,  3.62,  0.74,  0.69,  1.21]), -2.153)] [1.50970026 2.63556852]\n74.46 EXPLORE crossing [('source', array([-1.53,  2.41,  0.74,  0.7 ,  1.12]), -2.201), ('source', array([-3.23,  3.66,  0.74,  0.69,  1.17]), -2.153)] [1.60180901 2.75600328]\n75.86 EXPLORE crossing [('source', array([-1.55,  2.42,  0.74,  0.7 ,  1.17]), -2.201), ('source', array([-3.18,  3.62,  0.74,  0.7 ,  1.07]), -2.153)] None\n77.26 EXPLORE crossing [('source', array([-1.55,  2.43,  0.74,  0.7 ,  1.18]), -2.201), ('source', array([-3.2 ,  3.64,  0.74,  0.7 ,  1.22]), -2.153)] None\n78.66 EXPLORE crossing [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.19]), -2.201), ('source', array([-3.23,  3.66,  0.74,  0.7 ,  1.16]), -2.153)] None\n80.06 EXPLORE crossing [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.18]), -2.201), ('source', array([-3.24,  3.67,  0.74,  0.7 ,  1.19]), -2.153)] None\n80.86 EXPLORE return_scan [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.2 ]), -2.201), ('source', array([-3.22,  3.65,  0.74,  0.7 ,  1.14]), -2.153)] None\n80.86 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.2 ]), -2.201), ('source', array([-3.22,  3.65,  0.74,  0.7 ,  1.14]), -2.153)] None\n82.02 EXPLORE explore [('source', array([-3.24,  3.67,  0.74,  0.7 ,  1.19]), -2.153)] None\n83.18 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.2 ]), -2.201), ('source', array([-3.24,  3.67,  0.74,  0.7 ,  1.19]), -2.153)] None\n84.1 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.2 ]), -2.201), ('source', array([-3.22,  3.65,  0.74,  0.7 ,  1.14]), -2.153)] None\n84.1 EXPLORE walk [0.119 2.48  4.591]\n92.48 EXPLORE explore [('source', array([-1.56,  2.43,  0.74,  0.7 ,  1.2 ]), -2.201)] [0.31506861 1.03665509]\n93.64 EXPLORE explore [('goal', array([2.66, 1.01, 0.74, 1.  , 0.6 ]), -2.268)] [0.27587439 0.98285573]\n94.56 EXPLORE explore [] [0.26522578 0.96846372]\n94.56 EXPLORE walk [0.119 2.48  6.685]\n102.94 EXPLORE explore [] [0.88926545 1.80025014]\n104.1 EXPLORE explore [] None\n105.02 EXPLORE explore [] [1.14272866 2.14075331]\n105.02 EXPLORE walk [0.119 2.48  2.496]\n112.24 NAV_SOURCE walk [-0.863  3.178  2.524]\n118.96 NAV_SOURCE local_map [('source', array([-3.24,  3.66,  0.74,  0.7 ,  1.2 ]), -2.153)] None\n118.96 NAV_SOURCE walk [-1.118  3.04  -2.201]\n124.54 NAV_SOURCE walk [-1.118  3.04  -2.201]\n125.78 SEARCH survey [('source', array([-1.56,  2.44,  0.74,  0.69,  1.2 ]), -2.2)] None\n125.78 SEARCH objects [('cup', 'yolo+rgbd'), ('box', 'yolo+rgbd'), ('bottle', 'yolo+rgbd')]\n127.0 REPOSITION walk [-1.396  2.97  -2.01 ]\n140.22 RETRY_GRASP walk [-1.119  3.039 -2.2  ]\n146.18 RETRY_GRASP retry_search [('source', array([-1.56,  2.43,  0.74,  0.69,  1.2 ]), -2.2)] None\n146.18 RETRY_GRASP objects [('cup', 'yolo+rgbd'), ('box', 'yolo+rgbd'), ('bottle', 'yolo+rgbd')]\n147.4 RETRY_GRASP walk [-1.331  2.937 -2.2  ]\n164.96 NAV_GOAL walk [-1.168  3.161 -2.2  ]\n168.68 NAV_GOAL walk [-1.168  3.161 -0.606]\n174.9 NAV_GOAL hall [] [0.99580009 1.93996832]\n174.9 NAV_GOAL walk [-0.105  2.625 -0.467]\n181.62 NAV_GOAL local_map [('goal', array([2.66, 1.01, 0.74, 1.  , 0.59]), -2.268)] [1.60339998 2.75545783]\n181.62 NAV_GOAL walk [ 0.076  2.526 -0.606]\n185.34 NAV_GOAL walk [ 0.076  2.526 -0.606]\n185.34 NAV_GOAL lounge [('goal', array([2.66, 1.01, 0.74, 1.  , 0.6 ]), -2.268)] [1.6064069  2.76011603]\n185.34 YIELD traffic [('goal', array([2.66, 1.01, 0.74, 1.  , 0.6 ]), -2.268)] [1.60647323 2.75991503]\n186.14 YIELD traffic [('goal', array([2.66, 1.01, 0.74, 1.  , 0.6 ]), -2.268)] [1.56987081 2.7114853 ]\n186.94 YIELD traffic [('goal', array([2.66, 1.01, 0.74, 1.  , 0.6 ]), -2.268)] [1.52138929 2.6464941 ]\n187.74 YIELD traffic [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] [1.46171696 2.56666724]\n188.54 YIELD traffic [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] [1.39221448 2.4735433 ]\n189.34 YIELD traffic [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] [1.31402983 2.36925683]\n190.14 YIELD traffic [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] [1.22907715 2.25576309]\n190.94 YIELD traffic [] [1.1388717  2.13502827]\n191.74 YIELD traffic [] [1.04559394 2.00840299]\n191.74 YIELD walk [ 1.927  1.72  -0.606]\n193.14 YIELD crossing [] [0.87763684 1.78564637]\n194.54 YIELD crossing [('goal', array([2.66, 1.01, 0.74, 0.99, 0.6 ]), -2.268)] [0.71538208 1.57020279]\n195.94 YIELD crossing [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n197.34 YIELD crossing [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n198.74 YIELD crossing [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n200.14 YIELD crossing [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n202.02 SURVEY_B place_scan [('goal', array([2.67, 1.02, 0.74, 1.  , 0.6 ]), -2.268)] None\n202.02 ALIGN_TABLE_B walk [ 2.213  1.422 -0.697]\nRESULT True None 217.92 []\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "label": "can",
+  "frame": 76,
+  "xyz": [
+    0.15166432429538557,
+    3.8765228641723275,
+    0.7975151917608703
+  ],
+  "origin": "after_release",
+  "coordinates": "first survey",
+  "reference": "map_8510",
+  "detector": "yolo+rgbd"
+}

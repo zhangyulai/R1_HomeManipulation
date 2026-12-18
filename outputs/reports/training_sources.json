@@ -1,0 +1,808 @@
+{
+  "repositories": {
+    "mjlab": {
+      "repo": "unitreerobotics/unitree_rl_mjlab",
+      "commit": "9a8e1313c762e7f21ca9543950c8323a7d24e230",
+      "sha256": {
+        "LICENSE": "df11085d1bfd5dc0eaa9d2a96ec7ddf6898a420ba421973f70381974092ea990",
+        "README.md": "baee7f676499f9f998f0a5df0a9adba50f4ad6a7cb0e23fa561979e4c6048981",
+        "deploy/robots/r1/config/policy/velocity/v0/params/deploy.yaml": "7df2e8fa7899a8f9a2a6a3cd3433c069fd883dbced7b6beab404a8654467edbb",
+        "pyproject.toml": "42c713947970a13f1cba83984731dd43faf64651c7ff908c3df48fff636c1210",
+        "requirements/runtime.txt": "6e7f9ae595e3fb00183da64a66df7ddbfed220053170b343759bcbedd3ea4c03",
+        "setup.py": "fb2ac3935a8acd7487280c68120fd963e29ad4a22f728311e11da01533597e01",
+        "src/assets/robots/unitree_r1/r1_constants.py": "2f588891e6ab86ac25473084b9139c2d136b6d440518f598770afe82d589e110",
+        "src/assets/robots/unitree_r1/xmls/r1.xml": "3f8f392192f134f31ad8905c0481b8efd6ec188808c0092ea07904274e7985f9",
+        "src/tasks/velocity/config/r1/__init__.py": "1661339b28fd419fe370b246d29a5095c8e15416865a89857f0c01351ea7987b",
+        "src/tasks/velocity/config/r1/env_cfgs.py": "9bfe46989b4184fb23298986c2921bacb80c55589df8beb2bf4751e1814027cf",
+        "src/tasks/velocity/config/r1/rl_cfg.py": "7f337147591305d68fd4fa40f466274fc14e07e85a44c62ae0127f569714ad4d",
+        "src/tasks/velocity/mdp/rewards.py": "07e2b11f8e7bed035dadde7184e49061843388b7021e1ba612d777f69f19f8a7",
+        "src/tasks/velocity/velocity_env_cfg.py": "6dfb2863dfa3eed7c56fedc3efb7516a3ef0da9dddaf2f973a4a53af0d2a0ede"
+      }
+    },
+    "handoff": {
+      "repo": "lzyang2000/HANDOFF",
+      "commit": "6454ae8811f31ed722e561cb0ca7c1e432ac7ca8",
+      "sha256": {
+        "README.md": "3489c4fe4dfc6dec715ac21be99ed40c24bce4e31afea6ef777b42c3010749a9",
+        "pyproject.toml": "d41bfb4efc886a97e62fb43c83fca68ea7cd00a4882cd6dc084b37c7cb4ee03c",
+        "src/wbc_mjlab/commands.py": "1d01da8f7f32aa090c465022a089aea5abef163b17f645f0f17cf0f17067fc24",
+        "src/wbc_mjlab/dagger_ppo_config.py": "35740a411c5e2021f66531e8a6cf3c75ae3b38704c18b706e23bff20b47c8dd8",
+        "src/wbc_mjlab/rewards.py": "69d280d090f7cd3f6aff1b0d68ad095803ee2088d9890cbef235a8aae0fbd5f2",
+        "src/wbc_mjlab/rl/teacher_slot.py": "eeafba17c2883dc56c3ef1b901c4c88d642f64ca9a39c381a51a2f6d5d0d913a"
+      }
+    },
+    "mugs": {
+      "repo": "Renforce-Dynamics/MuGS",
+      "commit": "df1203176cf34c55aa2bb7269411f83484ce3905",
+      "sha256": {
+        "LICENSE": "5c38d4759b5aea6311720613028d3fe2f73d4c9e62b0d65a22887fe5e08c7f51",
+        "README.md": "52f31e6eff02bec3ea26c6a9db34120a75f0b8381f1deafed4b1612417b8b201",
+        "examples/phase1/hybrid_rendering_real_gs.py": "54e1bebf4e1e9bce3443e0bdcd92e2711cc23a350aec122924318b5f3660c628",
+        "pyproject.toml": "0d114e6cc1942fe9f916723983978ad44217bd816be22bbea67d8826909af3d5",
+        "src/mugs/sensors/gaussian_sensor.py": "793c01e4d95062b45dc9beed1e1f4973b8c65e51b2593927c2bf917a0a1756b0",
+        "src/mugs/utils/rendering.py": "96c8815c94c891fe5e651856acb4813916b6eea9dcafa7907d77c14688e78a05"
+      }
+    },
+    "discoverse": {
+      "repo": "discoverse-dev/DISCOVERSE",
+      "commit": "d67f47c084aba0e0cf422a8725235f8b9238655a",
+      "sha256": {
+        "LICENSE": "1ea6b7eb8deddd0e2b175d7e6b8f16a667b7065c4bce2e16d04014ac3aef0bff",
+        "README.md": "4f3c1b90471b1d5bf75f738b8e5c45b4cb4cc9ea40350832d0f0674dd8b40f02",
+        "discoverse/envs/simulator.py": "06c0fe022d5126366b0ba0e10e76ed882bfa1a29ea1f9721e8bebeaf3e8db5f0",
+        "pyproject.toml": "1997c335cd657193115425c643c88bb71b6f02acbc520fd651be51487b534422"
+      }
+    },
+    "walk": {
+      "repo": "Syszhao/Unitree_R1_WALK",
+      "commit": "7577ea61a88cddd7e7a05f2ef217e24de2760dd1",
+      "sha256": {
+        "LICENCE": "ff28cacaef7b9919a0fb905136cf4ccffba5191522bf5d024c4339932c0edc28",
+        "README.md": "2e63512cf17e36485e936d2fe7476cba7803114c874434f8a468604677cb79bb",
+        "logs/rsl_rl/unitree_r1_26dof_velocity/2026-02-09_15-06-57/exported/policy.onnx": "6363384aaca6ee74734143abe47f6c20b59460527e983f05af8b7e80bf744fbb",
+        "logs/rsl_rl/unitree_r1_26dof_velocity/2026-02-09_15-06-57/params/agent.yaml": "a76c4d686088ea4b2728af6a332c5b3426cdeec6302f45dd80c061c9b879c259",
+        "logs/rsl_rl/unitree_r1_26dof_velocity/2026-02-09_15-06-57/params/deploy.yaml": "f50049ad1a80a0f7a1f1c0fb9081b5a264d939877587b775c5cb41cd4a0e0683",
+        "logs/rsl_rl/unitree_r1_26dof_velocity/2026-02-09_15-06-57/params/env.yaml": "3052d866fb8d9169191511b2adac00bc4d3292d69723db79ba1c170c656c991d",
+        "pyproject.toml": "d62ca084016c7ba3e315de9f55267894e64f6df9c45f65b23f9355177e0d2c9d",
+        "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/r1/26dof/velocity_env_cfg.py": "42c00e03925e452f2824066935452093f9e639fdf2cb11435aafe3eb6b280db8"
+      }
+    }
+  },
+  "unitree_r1_joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_roll_joint",
+    "waist_yaw_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint"
+  ],
+  "xml_actuators": 0,
+  "home_motor_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_roll_joint",
+    "waist_yaw_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "head_pitch_joint",
+    "head_yaw_joint",
+    "left_finger_1",
+    "left_finger_2",
+    "right_finger_1",
+    "right_finger_2"
+  ],
+  "original": {
+    "input_dim": 83,
+    "output_dim": 24,
+    "joint_ids_map": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "step_dt": 0.02,
+    "stiffness": [
+      100,
+      100,
+      100,
+      100,
+      40,
+      40,
+      100,
+      100,
+      100,
+      100,
+      40,
+      40,
+      100,
+      100,
+      40,
+      40,
+      20,
+      20,
+      20,
+      40,
+      40,
+      20,
+      20,
+      20
+    ],
+    "damping": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "default_joint_pos": [
+      -0.1,
+      0,
+      0,
+      0.3,
+      -0.2,
+      0,
+      -0.1,
+      0,
+      0,
+      0.3,
+      -0.2,
+      0,
+      0,
+      0,
+      0.35,
+      0.18,
+      0,
+      0.87,
+      0,
+      0.35,
+      -0.18,
+      0,
+      0.87,
+      0
+    ],
+    "commands": {
+      "base_velocity": {
+        "ranges": {
+          "lin_vel_x": [
+            -0.5,
+            1.0
+          ],
+          "lin_vel_y": [
+            -0.5,
+            0.5
+          ],
+          "ang_vel_z": [
+            -1.0,
+            1.0
+          ],
+          "heading": null
+        }
+      }
+    },
+    "actions": {
+      "JointPositionAction": {
+        "clip": null,
+        "joint_names": [
+          ".*"
+        ],
+        "scale": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.3125,
+          0.3125,
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.3125,
+          0.3125,
+          0.15,
+          0.15,
+          0.375,
+          0.375,
+          0.4125,
+          0.4125,
+          0.4125,
+          0.375,
+          0.375,
+          0.4125,
+          0.4125,
+          0.4125
+        ],
+        "offset": [
+          -0.1,
+          0,
+          0,
+          0.3,
+          -0.2,
+          0,
+          -0.1,
+          0,
+          0,
+          0.3,
+          -0.2,
+          0,
+          0,
+          0,
+          0.35,
+          0.18,
+          0,
+          0.87,
+          0,
+          0.35,
+          -0.18,
+          0,
+          0.87,
+          0
+        ],
+        "joint_ids": null
+      }
+    },
+    "observations": {
+      "base_ang_vel": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 1
+      },
+      "projected_gravity": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 1
+      },
+      "velocity_commands": {
+        "params": {
+          "command_name": "base_velocity"
+        },
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 1
+      },
+      "gait_phase": {
+        "params": {
+          "period": 0.6
+        },
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "history_length": 1
+      },
+      "joint_pos_rel": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 1
+      },
+      "joint_vel_rel": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 1
+      },
+      "last_action": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 1
+      }
+    }
+  },
+  "published_onnx": {
+    "input_dim": 435,
+    "output_dim": 26,
+    "joint_ids_map": [
+      0,
+      6,
+      13,
+      1,
+      7,
+      12,
+      2,
+      8,
+      24,
+      14,
+      19,
+      3,
+      9,
+      25,
+      15,
+      20,
+      4,
+      10,
+      16,
+      21,
+      5,
+      11,
+      17,
+      22,
+      18,
+      23
+    ],
+    "step_dt": 0.02,
+    "stiffness": [
+      80.0,
+      80.0,
+      60.0,
+      80.0,
+      20.0,
+      20.0,
+      80.0,
+      80.0,
+      60.0,
+      80.0,
+      20.0,
+      20.0,
+      35.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      20.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      20.0,
+      15.0,
+      15.0
+    ],
+    "damping": [
+      3.0,
+      3.0,
+      2.0,
+      4.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      2.0,
+      4.0,
+      3.0,
+      3.0,
+      2.0,
+      3.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      1.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "default_joint_pos": [
+      -0.38,
+      -0.38,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.45,
+      0.45,
+      0.0,
+      0.12,
+      -0.12,
+      -0.1,
+      -0.1,
+      0.0,
+      0.0,
+      0.2,
+      -0.2,
+      0.77,
+      0.77,
+      0.0,
+      0.0
+    ],
+    "commands": {
+      "base_velocity": {
+        "ranges": {
+          "lin_vel_x": [
+            -0.5,
+            1.0
+          ],
+          "lin_vel_y": [
+            -0.3,
+            0.3
+          ],
+          "ang_vel_z": [
+            -0.2,
+            0.2
+          ],
+          "heading": null
+        }
+      }
+    },
+    "actions": {
+      "JointPositionAction": {
+        "clip": null,
+        "joint_names": [
+          ".*"
+        ],
+        "scale": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "offset": [
+          -0.38,
+          -0.38,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.45,
+          0.45,
+          0.0,
+          0.12,
+          -0.12,
+          -0.1,
+          -0.1,
+          0.0,
+          0.0,
+          0.2,
+          -0.2,
+          0.77,
+          0.77,
+          0.0,
+          0.0
+        ],
+        "joint_ids": null
+      }
+    },
+    "observations": {
+      "base_ang_vel": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "history_length": 5
+      },
+      "projected_gravity": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 5
+      },
+      "velocity_commands": {
+        "params": {
+          "command_name": "base_velocity"
+        },
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 5
+      },
+      "joint_pos_rel": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 5
+      },
+      "joint_vel_rel": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "history_length": 5
+      },
+      "last_action": {
+        "params": {},
+        "clip": null,
+        "scale": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "history_length": 5
+      }
+    }
+  },
+  "onnx_input": [
+    1,
+    435
+  ],
+  "onnx_output": [
+    1,
+    26
+  ],
+  "onnx_ops": [
+    "Gemm",
+    "Elu",
+    "Gemm",
+    "Elu",
+    "Gemm",
+    "Elu",
+    "Gemm"
+  ]
+}

@@ -1,0 +1,6 @@
+# world eye, look-at and vertical field of view in degrees
+third_person_camera: [[0.60, -1.96, 1.25], [0.02, 0, 0.70], 44]
+front_camera: [[2.06, -0.95, 1.25], [0, 0, .69], 44]
+overview_camera: [[0.1, 1.58, 11.0], [0.1, 1.6, 0], 56]
+grasp_camera: [[0.65,-0.82,1.015], [0.363,-0.199,.848], 32]
+place_camera: [[0.32,4.14,1.048], [-0.345,3.89,.837], 34]

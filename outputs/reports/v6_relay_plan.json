@@ -1,0 +1,87 @@
+{
+  "seed": 8510,
+  "random": 160653,
+  "initial_items": [
+    "can",
+    "bottle",
+    "apple",
+    "cup",
+    "box"
+  ],
+  "pose": [
+    0.6600000000000046,
+    4.920000000000007,
+    -0.4169263196262736
+  ],
+  "permutations": [
+    [
+      "box",
+      "bottle",
+      "apple",
+      "can",
+      "cup"
+    ],
+    [
+      "bottle",
+      "box",
+      "cup",
+      "can",
+      "apple"
+    ]
+  ],
+  "transfers": [
+    "box",
+    "bottle",
+    "bottle",
+    "box",
+    "apple",
+    "can",
+    "can",
+    "apple",
+    "cup",
+    "cup",
+    "bottle",
+    "box",
+    "box",
+    "bottle",
+    "cup",
+    "can",
+    "can",
+    "cup",
+    "apple",
+    "apple"
+  ],
+  "reverse": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true
+  ],
+  "scope": "Two seeded random permutations. Send two distinct items then retrieve them last-in first-out. The odd fifth goes alone. No reset. Familiar physical apartment 8510, stored RGB-D map, passive moving chair.",
+  "thresholds": {
+    "lift_m": 0.08,
+    "hold_s": 5,
+    "loaded_m": 3,
+    "standing_s": 3,
+    "placement_mm": 30,
+    "closure_gaps": 0,
+    "release_gaps": 0
+  },
+  "code": "09af4100dd76dd4ecfee096464357d435ddce98740195bc204b4492421bac297"
+}

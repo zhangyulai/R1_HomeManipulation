@@ -1,0 +1,9 @@
+{
+  "original": "3e7faa15f50eede2c0542000ec77893d06dadca64b46ccc80c2777da483b7902",
+  "new": "1a528b0387a2cba96541747b51b13633c6288039fe4c1801ee40a0556f4519ed",
+  "prefix_sha256": "32066915e343f5f7e96b6cc063a1b536a476ebf1643c117247a431626bd20f53",
+  "equal": true,
+  "steps": 1183897,
+  "seconds": 2367.794,
+  "total_steps": 1188800
+}

@@ -1,0 +1,121 @@
+{
+  "seed": 913346,
+  "weight_sha256": "8291ff1b510a1e54498af0e9a7eb85e95e99cc7ea3daa4e19d0569165ea6b6ff",
+  "detector": "YOLO 5-class head RGB, tabletop crop",
+  "score_threshold": 0.2,
+  "assignment": "Greedy, same class, IoU >= 0.50, visible geom bounding boxes with >=90 pixels, width >=7 and height >=8",
+  "counts_order": [
+    "true_positive",
+    "visible",
+    "predicted"
+  ],
+  "detection_ms_excluding_render_cpu": {
+    "median": 2.4285450053866953,
+    "p95": 2.916979862493463
+  },
+  "total": {
+    "frames": 300,
+    "recall50": 0.99768875192604,
+    "precision50": 0.9992283950617284,
+    "tp": 1295,
+    "visible": 1298,
+    "predicted": 1296,
+    "counts": {
+      "can": [
+        260,
+        260,
+        260
+      ],
+      "bottle": [
+        262,
+        262,
+        263
+      ],
+      "cup": [
+        258,
+        259,
+        258
+      ],
+      "apple": [
+        256,
+        258,
+        256
+      ],
+      "box": [
+        259,
+        259,
+        259
+      ]
+    }
+  },
+  "table_A": {
+    "frames": 250,
+    "recall50": 0.9975961538461539,
+    "precision50": 0.9991974317817014,
+    "tp": 1245,
+    "visible": 1248,
+    "predicted": 1246,
+    "counts": {
+      "can": [
+        250,
+        250,
+        250
+      ],
+      "bottle": [
+        250,
+        250,
+        251
+      ],
+      "cup": [
+        249,
+        250,
+        249
+      ],
+      "apple": [
+        246,
+        248,
+        246
+      ],
+      "box": [
+        250,
+        250,
+        250
+      ]
+    }
+  },
+  "table_B": {
+    "frames": 50,
+    "recall50": 1.0,
+    "precision50": 1.0,
+    "tp": 50,
+    "visible": 50,
+    "predicted": 50,
+    "counts": {
+      "can": [
+        10,
+        10,
+        10
+      ],
+      "bottle": [
+        12,
+        12,
+        12
+      ],
+      "cup": [
+        9,
+        9,
+        9
+      ],
+      "apple": [
+        10,
+        10,
+        10
+      ],
+      "box": [
+        9,
+        9,
+        9
+      ]
+    }
+  }
+}

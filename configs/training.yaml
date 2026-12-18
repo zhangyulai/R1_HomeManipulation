@@ -1,0 +1,39 @@
+task: R1-HomeManipulation
+seed: 70619
+# Small residual policy over model-based footstep tracking, CPU MuJoCo.
+num_envs: 4
+horizon: 72
+iterations: 84
+epochs: 4
+mini_batches: 4
+hidden: [96,64]
+learning_rate: 0.0003
+gamma: 0.99
+gae_lambda: 0.95
+clip: 0.2
+entropy: 0.002
+value_coef: 0.5
+grad_norm: 0.7
+target_kl: 0.02
+action_scale: 0.006
+command_filter: 0.42
+initial_std: 0.28
+validation_interval: 12
+weights:
+  track_linear: 2.5
+  track_yaw: 0.8
+  balance: 1.4
+  height: 0.65
+  slip: -0.5
+  collision: -2.5
+  smooth: -0.16
+  torque: -0.12
+  energy: -0.06
+  joint_limit: -0.60
+  stable_stop: 0.6
+  arm_tracking: 0.65
+  hand_stability: -0.55
+  wrist_rotation: -0.30
+  can_tilt: -0.65
+  dropped: -12.0
+  falling: -12.0

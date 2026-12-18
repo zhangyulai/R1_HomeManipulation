@@ -1,0 +1,3 @@
+# Unitree R1 EDU + two Dex1-1 grippers
+
+Run `python -m scripts.build_robot` from the verified project root after the project environment is active. The two MJCF files contain a free robot and no floor. The body-only diagnostic model is `r1/bare.xml`. The simulation uses `r1/r1.xml`. The latter includes two clipped wrist shells and both grippers. All files under `r1/meshes` except `*_socket.STL` and the three files under `dex1` come from Unitree ROS. The generated sockets retain the proximal part of Unitree's stock palm. See `../../third_party/unitree_ros/LICENSE`, `../../third_party/sonic/LICENSE` and `../../outputs/reports/robot_sources.md` for upstream attribution, changes and model caveats.

@@ -1,0 +1,5 @@
+盆栽
+来源：polyhaven / potted_plant_01
+作者：Rico Cilliers
+许可：CC0-1.0
+加工：Y-up→Z-up、按材质拆成单网格 OBJ、减面到 14000 面/组、居中

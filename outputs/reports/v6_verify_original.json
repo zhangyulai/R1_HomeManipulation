@@ -1,0 +1,527 @@
+{
+  "all_primary_thresholds": true,
+  "arrival": {
+    "cameras": {
+      "head": 60,
+      "right_wrist": 11
+    },
+    "frames": 71,
+    "ok": true
+  },
+  "clutter": "10815b539773bae348f8ad00de3fcaf7965e6aaf3052035cdd9c35c56f9f2a3b",
+  "continuous_runs": {
+    "newrelay_main": {
+      "after_settling": 0,
+      "checked": 117469,
+      "continuous": true,
+      "physical_steps": 1174680,
+      "settling": 2,
+      "strict": true,
+      "verify": "0362dbea915559c83d22c0f739bd03f1cd31de6426f8f2b3d289906f00e35c78"
+    },
+    "relay_repeat": {
+      "after_settling": 0,
+      "checked": 118881,
+      "continuous": true,
+      "physical_steps": 1188800,
+      "settling": 2,
+      "strict": true,
+      "verify": "d5478e7a957ed52c82b9d66ba9230a7f30559f9a02ab10d656e184aaf809e2f8"
+    }
+  },
+  "crowd": "e38ec651139936cec23d121571aa1371eed363416cc04c9f37327f7711932e3c",
+  "files": {
+    "PROGRESS.md": "4c4a893ef352a94f9c1dbc668e54517b08ebe38ff8ac3b3580b86699235c9d93",
+    "README.md": "0277f305b9d21f5428e83155744354cd6a7855c118aefab54220112f21dbb34f",
+    "outputs/reports/v6_clutter.html": "6471b363bd907818be8fe979e17e151f6eec21a488e8bf30b6f59f5e45d34722",
+    "outputs/reports/v6_crowd_timeline.html": "a28c470a8ac63dd37c4a54857e677b41a2f8815c3e0c6d8a63df685af11d5361",
+    "requirements.txt": "d86da2d764111dc6d4db7b26d8a3eb70d25fd627dd758a1404e05f7bf1d854d6",
+    "runtime.env": "5950bf9e06f6e6cc1a59b40e4aa537c1629c7f286b9bd0e45189e8c58b665a5a",
+    "scripts/package_v6.py": "68da8c48855d58003143fec18837d283f27c8e5e57470ccecfc3fb87e154a041",
+    "scripts/run_v6.sh": "1fcee6d8f61064bcd0fa74fe059c4206f4f81e2fb45c74942869c1cb10a2a5dc",
+    "v6/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v6/audit.py": "322e4c8a1aec8b1ffd4c015b75842bec66499671eb340cf95c277fa4ebbdd446",
+    "v6/campaign.py": "5ea8b6a1ec47075e406e551efa19c4b29fd44f417988cd7c9740239e82d3c27d",
+    "v6/capture.py": "9e554228290c764a805390b5bddf8d86b13c18b2d4b9db96590fcbed196e6e66",
+    "v6/cli.py": "6ed549e55ee3d0155bea30bcbfdbb60e1728cec28e74e690c2334bed591987aa",
+    "v6/clutter.py": "59990f14eddf5896568a61149994cf9a9566cf4d4b211d115ec9d6a98ff2c382",
+    "v6/clutter_eval.py": "1ec4dcbd2842b06f64d4782956564ac46c522986f77b0f27dccb63726e4fc942",
+    "v6/clutter_page.py": "2006089cb3f3cc9afd6219db152b2bb21d14dc73759ce15c72f7c665cab9e01d",
+    "v6/clutter_run.py": "b389542d743128780c5071102a3c5e4fd3db68021ac78947bbf76ee00c3bd9da",
+    "v6/clutter_test.py": "730b0f91109dceff73aec2ae892468dd7d3c96383948125dd79243555d0115b8",
+    "v6/clutter_verify.py": "fd7125ed02c76dc7cd484c78ce98639056debcb9932413df5fb0b47efcd57980",
+    "v6/coverage.py": "678270fdf60e729bbe67973942a59939140827f4f5a3cf9aeb29cf8169c0bfec",
+    "v6/crowd.py": "0e03f6cf49fb34bc830357e89ee5aea5708bc49c3c75a7a415b134c7cb349a43",
+    "v6/crowd_blocked.py": "b9a224a41a1ec032c2421413d22c32a2c5cdbade2b0acebe038543e5aef91ecf",
+    "v6/crowd_campaign.py": "d4ccf0df0e0b2955ddf69b32028dd866052c2d32fcd1f2464fadbd4551b4e4a5",
+    "v6/crowd_page.py": "293c7aa1e11844509dbd7f5f68c6a2bb75f3561b8a0346d1e96a25fd0243a47d",
+    "v6/crowd_replay.py": "41300c4b74442f318c8876558f8003bb11ba0b9e49ddd786a8dbd489ac7308b0",
+    "v6/crowd_scene.py": "f85c587be32445a209f1891008ce26650447dc525b781db7877c5e25478e52a7",
+    "v6/crowd_trials.py": "e6f55a40b02cf70630687c3b572f12b068d94b631badb908d72469df481e90b9",
+    "v6/crowd_verify.py": "8854bb9fa9e8535e545d8179cfa5df5287f98520e55d62beb5a3fecf8ae0c4f2",
+    "v6/film.py": "85e719a61ec8f0ee656aa4b016a0a9c66a9eaac81b5459879483408b9f8513d6",
+    "v6/house.py": "480d46be95b4647d59becfe6758a8366a319d1faa7c114ec786d0b7f833fd220",
+    "v6/inspect.py": "0185d93bab0b093f47522ea97f49b0b2734c13d14c95a6436c15b5bece2ed262",
+    "v6/marathon.py": "0758efcfc87301a07cc8f6031efa368026ea268b1e8d7e8bfc36ba0c04ab0bf2",
+    "v6/navigator.py": "86e04163f0d8e01db6d860c21a0a453f0aa1a37478475e5a3951ee00f3957f2b",
+    "v6/newrelay.py": "695740e39b3e34d0809a54d5b70e3962c60a0270c6f91e5b2047194350767069",
+    "v6/newrelay_verify.py": "4fa6d82df85a01b3d3ae1957e02050099bdf0d0cf58f2757e4fd3cfc5a5af3ba",
+    "v6/page.py": "2fd6f39643f3b82c788ddec975c605e0da82216534d47a728fdf1ff30f85216f",
+    "v6/pinch.py": "d7bbcd28f601f790fbfa67129ec02ec55f12d8d5444716bf6c267c98e1d8536e",
+    "v6/pinch_install.py": "63ebf40de54b26970c73b72cab3efb19f4ce79f15a17c54b0fb96accdeb83c7a",
+    "v6/pinch_scan.py": "c4f8fbdda26ab7900d982683c452a7b589c0cda2cac62151a60f6e962cc6a1e3",
+    "v6/probe.py": "e6621f41f6b26ae2f55a14de404cc998ab8eb74f81ae760836a5a3d2916ed195",
+    "v6/relay.py": "be3926e5b1435cd8f7325986c8c1a2bdbb4ab41fe57f9e4f8f6a70abd6627e77",
+    "v6/relay_interrupt.py": "c24e9239a0684cad31ffc3515a0783194af76bbd8c65e53c34ed4c12dee3efaf",
+    "v6/relay_plan.py": "09af4100dd76dd4ecfee096464357d435ddce98740195bc204b4492421bac297",
+    "v6/relay_verify.py": "2e092e282408db02c6c2063d3bd57cf54b048c965e1feee69b885de0da271532",
+    "v6/report.py": "01de8c685d4aa7ecf1f53182095141d0680f612b5ddef27f5c812a82a40c82f3",
+    "v6/reset.py": "bfdc56ca25c4d8d18bde02a502d9e81cfd187938efe671c20069682fbc97e49e",
+    "v6/retest.py": "ef0ae805973b0de13ca1471d1a0600f08b8ffe7cb8b40e6950a2bd7328723124",
+    "v6/test_page.py": "37c5f541e9acf895d8763b2c45dd72935c482d27b7628b38f474b2756ed9aa1d",
+    "v6/trial.py": "8228d770135748d380bb0653d0caa80dea2f493edd4a28ffb150b63115ad304b",
+    "v6/verify.py": "58427cc02808f70ed53eabdd99205bbb7152aee29ef9364ee55ec333a5980cf6",
+    "v6/viewer.html": "6b1ee029dbfd710acef0399bb943d79d33b6b68d40f1031d64d5a06c948ec87e"
+  },
+  "interrupted_prefix": {
+    "equal": true,
+    "new": "1a528b0387a2cba96541747b51b13633c6288039fe4c1801ee40a0556f4519ed",
+    "original": "3e7faa15f50eede2c0542000ec77893d06dadca64b46ccc80c2777da483b7902",
+    "prefix_sha256": "32066915e343f5f7e96b6cc063a1b536a476ebf1643c117247a431626bd20f53",
+    "seconds": 2367.794,
+    "steps": 1183897,
+    "total_steps": 1188800
+  },
+  "meaning": "Evidence and archived summaries agree. Thresholds below are separate.",
+  "page": "8dd231730b1b15feb2fe8b1151756a1385633b3c77bbff603563a643a9e7d050",
+  "retests": [
+    {
+      "collision": [],
+      "contacts": 0,
+      "gaps": 0,
+      "key": 600015,
+      "original": "EXPLORE: no swept staging path",
+      "reason": null,
+      "seconds": 226.84,
+      "sha256": "99c4dcca208a93825d17cca01bbc09e7b3fb69c4c75a1ec4a5396f32068016d6",
+      "success": true
+    },
+    {
+      "collision": [],
+      "contacts": 0,
+      "gaps": 0,
+      "key": 600044,
+      "original": "RETRACT_ARM: unexpected environment contact",
+      "reason": null,
+      "seconds": 200.48,
+      "sha256": "9669912d059ffe6bb3d0e44e9fc09c33d3bf1cdc3b2c28b4e454047d1b73d344",
+      "success": true
+    },
+    {
+      "collision": [],
+      "contacts": 0,
+      "gaps": 0,
+      "key": 600079,
+      "original": "EXPLORE: no swept staging path",
+      "reason": null,
+      "seconds": 188.14,
+      "sha256": "110e7bd13532b151f1a0a9de26959c9721b945031d10632ae3c5a4bd93744aaf",
+      "success": true
+    },
+    {
+      "collision": [],
+      "contacts": 0,
+      "gaps": 3,
+      "key": 600089,
+      "original": "APPROACH_CAN: Retry limit: TCP/vision disagreement before closing",
+      "reason": null,
+      "seconds": 196.54,
+      "sha256": "f408b56ec3f390ffcfaa6066a6cdedc37ff9ac54264919fa1e64d3bc88caa492",
+      "success": true
+    }
+  ],
+  "review": {
+    "base": {
+      "coverage": {
+        "complete": 10,
+        "marked": 85807,
+        "over98": 10,
+        "rates": [
+          1.0,
+          1.0,
+          1.0,
+          0.999635435654393,
+          1.0,
+          0.9993641103904363,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total": 85815
+      },
+      "protocol": "e5caf03c90954ce5eb2fbb5dd19551553222575d925c0100c5cef392d77fc446",
+      "rows_digest": "0908f88ef2beebd47bfa0b113edc13f87dbb0e4d73d40745be96baa7f4ad7960",
+      "summary": {
+        "arms": {
+          "left": 51,
+          "right": 45
+        },
+        "by_layout": [
+          [
+            10,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "by_object": {
+          "apple": [
+            20,
+            20
+          ],
+          "bottle": [
+            20,
+            20
+          ],
+          "box": [
+            20,
+            20
+          ],
+          "can": [
+            17,
+            20
+          ],
+          "cup": [
+            19,
+            20
+          ]
+        },
+        "carry_m": 496.13327968874944,
+        "closing": {
+          "affected": [],
+          "gaps": 0,
+          "samples": 36900,
+          "windows": 117
+        },
+        "collision": 1,
+        "crossings": 128,
+        "dropped": 0,
+        "empty_returns": 31,
+        "exception": 0,
+        "failures": [
+          [
+            600015,
+            "EXPLORE: no swept staging path"
+          ],
+          [
+            600044,
+            "RETRACT_ARM: unexpected environment contact"
+          ],
+          [
+            600079,
+            "EXPLORE: no swept staging path"
+          ],
+          [
+            600089,
+            "APPROACH_CAN: Retry limit: TCP/vision disagreement before closing"
+          ]
+        ],
+        "fall": 0,
+        "found": 98,
+        "guest_contacts": 0,
+        "monitor": 9278030,
+        "n": 100,
+        "passed": 96,
+        "placement_mm": 1.0939853055535578,
+        "recovery": [
+          20,
+          20
+        ],
+        "release": {
+          "affected": [],
+          "gaps": 0,
+          "samples": 29100,
+          "windows": 97
+        },
+        "steps": 9278030,
+        "warnings": 0
+      },
+      "survey_digest": "6ddea4728a16ae6060117393bd0ccc5582e57800074c93deb64b0f7f16dbf27d"
+    },
+    "checked_traffic": {
+      "above_50mm": 0,
+      "cases": 96,
+      "committed": 126,
+      "completed": 126,
+      "detected_xy_mm": {
+        "maximum": 17.346354168038214,
+        "mean": 2.5661641010783462,
+        "median": 2.3861593620116825,
+        "n": 2139,
+        "p95": 4.508841891849534
+      },
+      "loaded": 96,
+      "minimum_predicted_center_m": 0.7151410433981851,
+      "speed_error_mm_s": {
+        "maximum": 3.198019352356918,
+        "mean": 0.7635669084953979,
+        "median": 0.6096301884356229,
+        "n": 126,
+        "p95": 1.9655080539554421
+      },
+      "with_log": 96
+    },
+    "evidence": "3e1a379a8be798af66bfd392c4eacfb8ec891e5cbc8565f175b7e6289662630f",
+    "maps": [
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 40.229000000000006,
+          "free_recall": 1.0,
+          "known": 8210,
+          "marked_free": 8210,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8210
+        },
+        "key": 620000,
+        "seconds": 381.96,
+        "steps": 190980,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 41.605900000000005,
+          "free_recall": 1.0,
+          "known": 8491,
+          "marked_free": 8491,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8491
+        },
+        "key": 620001,
+        "seconds": 354.92,
+        "steps": 177460,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 43.97260000000001,
+          "free_recall": 1.0,
+          "known": 8974,
+          "marked_free": 8974,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8974
+        },
+        "key": 620002,
+        "seconds": 337.82,
+        "steps": 168910,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 40.322100000000006,
+          "free_recall": 0.999635435654393,
+          "known": 8229,
+          "marked_free": 8226,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8229
+        },
+        "key": 620003,
+        "seconds": 341.86,
+        "steps": 170930,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 43.428700000000006,
+          "free_recall": 1.0,
+          "known": 8863,
+          "marked_free": 8863,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8863
+        },
+        "key": 620004,
+        "seconds": 339.92,
+        "steps": 169960,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 38.52870000000001,
+          "free_recall": 0.9993641103904363,
+          "known": 7863,
+          "marked_free": 7858,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 7863
+        },
+        "key": 620005,
+        "seconds": 318.38,
+        "steps": 159190,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 48.686400000000006,
+          "free_recall": 1.0,
+          "known": 9936,
+          "marked_free": 9936,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 9936
+        },
+        "key": 620006,
+        "seconds": 371.52,
+        "steps": 185760,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 39.53810000000001,
+          "free_recall": 1.0,
+          "known": 8069,
+          "marked_free": 8069,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8069
+        },
+        "key": 620007,
+        "seconds": 342.64,
+        "steps": 171320,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 41.72350000000001,
+          "free_recall": 1.0,
+          "known": 8515,
+          "marked_free": 8515,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8515
+        },
+        "key": 620008,
+        "seconds": 363.04,
+        "steps": 181520,
+        "success": true
+      },
+      {
+        "collision": [],
+        "coverage": {
+          "area_m2": 42.45850000000001,
+          "free_recall": 1.0,
+          "known": 8665,
+          "marked_free": 8665,
+          "radius_m": 0.34,
+          "recall": 1.0,
+          "total": 8665
+        },
+        "key": 620009,
+        "seconds": 354.12,
+        "steps": 177060,
+        "success": true
+      }
+    ],
+    "verified": 96,
+    "wrist_updates": 1160
+  },
+  "spreadsheet": "2bf7cac61bfa7f433998fb8404fb4f31bc12ba30592edf0a79b556c281a8db22",
+  "thresholds": {
+    "delivery": true,
+    "each_floor": true,
+    "falls": true,
+    "found": true,
+    "person_steps": true,
+    "recovery": true
+  },
+  "verified": true,
+  "videos": {
+    "arrival": {
+      "frames": 6131,
+      "probe": {
+        "codec": "h264",
+        "continuous": true,
+        "first_pts": 0,
+        "fps": 30,
+        "frames": 6131,
+        "height": 1080,
+        "last_pts": 3138560,
+        "pix_fmt": "yuv420p",
+        "pts_sha256_le_i64": "a5ce6d985b61a17c2badb32ebc1053ea8c410b51f904f6470924770686162c8a",
+        "pts_step": 512,
+        "seconds": 204.36666666666667,
+        "time_base": "1/15360",
+        "width": 1920
+      },
+      "proof": "1528a71dff9d6784c62ceec7b7bdff864e90c14af4c81b452b431844a4a735af",
+      "sha256": "a91c6923299df8a3fc644906a34c322552163260314b9b95672d253e364c15ad"
+    },
+    "relay": {
+      "frames": 71329,
+      "probe": {
+        "codec": "h264",
+        "continuous": true,
+        "first_pts": 0,
+        "fps": 30,
+        "frames": 71329,
+        "height": 1080,
+        "last_pts": 36519936,
+        "pix_fmt": "yuv420p",
+        "pts_sha256_le_i64": "2426af598fdb173e3e1ae48bcea3b68349215775ad17395023d24da6b576cb33",
+        "pts_step": 512,
+        "seconds": 2377.633333333333,
+        "time_base": "1/15360",
+        "width": 1920
+      },
+      "proof": "fcf281ef6b02ec00a439e50e7c9a4616a06404be883ce6e2e2c2bfcc4e1dff02",
+      "sha256": "a701a3be883157d26da9b0d139b25c1ee4e329cc6afed83f9bb5325877bde7b6"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# SI units, angles in radians. dt is matched to ten MuJoCo substeps.
+dt: 0.02
+pelvis_height: 0.698
+half_stance: 0.085
+step_length: 0.155
+yaw_step: 0.255
+step_duration: 0.50
+step_height: 0.038
+double_support_frames: 8
+settle_frames: 36

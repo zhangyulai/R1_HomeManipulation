@@ -1,0 +1,7051 @@
+{
+  "protocol": "e5caf03c90954ce5eb2fbb5dd19551553222575d925c0100c5cef392d77fc446",
+  "row": {
+    "actions": [
+      {
+        "at": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kind": "panorama",
+        "t": 32.03999999999319
+      },
+      {
+        "cells": [
+          50,
+          -22
+        ],
+        "kind": "recenter",
+        "t": 32.03999999999319
+      },
+      {
+        "at": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "band": {
+          "line": 3.433396653523837,
+          "normal": [
+            0.31925899768947874,
+            -0.9476675009697807
+          ],
+          "samples": 4,
+          "span": [
+            -3.1524880360205163,
+            -1.6514310051301084
+          ]
+        },
+        "kind": "oriented",
+        "landing": -2.8593678885482787,
+        "t": 32.03999999999319,
+        "x": -2.8593678885482787
+      },
+      {
+        "at": [
+          3.588806000852527,
+          -1.2110134046121186,
+          0.5064357948016847
+        ],
+        "kind": "panorama",
+        "t": 98.45999999995193
+      },
+      {
+        "direction": [
+          0.41970547488978155,
+          -0.9076603518649159
+        ],
+        "goal_seen": true,
+        "kind": "traffic",
+        "t": 152.52000000000015
+      }
+    ],
+    "apartment_start": [
+      2.500000000000006,
+      -1.319999999999998,
+      2.8163983517014124
+    ],
+    "band": {
+      "line": 3.4327378771527095,
+      "normal": [
+        0.31880505748923665,
+        -0.9478203075052172
+      ],
+      "samples": 11,
+      "span": [
+        -3.974905290422607,
+        -1.6530754509298877
+      ]
+    },
+    "carry_m": 4.030784535857898,
+    "case": {
+      "checks": {
+        "area_m2": 22.3264,
+        "cells": 13954,
+        "connected_radius_m": 0.32,
+        "furniture_count": 24,
+        "furniture_sha256": "fa0335b6087db79a17e87106e3fe1864643476b4b08f85d4f7a15b91473e624f",
+        "min_approach_clearance_m": 0.40199999998674674,
+        "min_gap": 0.7342254800000018,
+        "parked_cart_endpoints": 2,
+        "rail_gap_m": 0.09098296708726245,
+        "shape": [
+          255,
+          245
+        ]
+      },
+      "home": {
+        "axis": 1,
+        "d": 3.813828957665338,
+        "desk_turn": false,
+        "dining_yaw": 4,
+        "e": 2.2307897722266006,
+        "h": 2.4278920712321255,
+        "index": 7,
+        "l": 4.3229844542614675,
+        "n": 6.4742661726618635,
+        "name": "东南转厅",
+        "nonce": 332982958978,
+        "outline": [
+          [
+            -3.813828957665338,
+            -3.5
+          ],
+          [
+            5,
+            -3.5
+          ],
+          [
+            5,
+            2.4278920712321255
+          ],
+          [
+            4.3229844542614675,
+            2.4278920712321255
+          ],
+          [
+            4.3229844542614675,
+            6.4742661726618635
+          ],
+          [
+            -3.594225478329597,
+            6.4742661726618635
+          ],
+          [
+            -3.594225478329597,
+            2.81
+          ],
+          [
+            -2.2307897722266006,
+            2.81
+          ],
+          [
+            -2.2307897722266006,
+            2.05
+          ],
+          [
+            -2.2307897722266006,
+            2.05
+          ],
+          [
+            -2.2307897722266006,
+            -0.62
+          ],
+          [
+            -3.813828957665338,
+            -0.62
+          ]
+        ],
+        "paint": "ocean",
+        "s": 3.594225478329597
+      },
+      "index": 7,
+      "key": 600071,
+      "kind": "visitor",
+      "miss": false,
+      "order": [
+        "apple"
+      ],
+      "phase": 2.5914522134006663,
+      "pose": [
+        2.500000000000006,
+        -1.319999999999998,
+        2.8163983517014124
+      ],
+      "seed": 736946
+    },
+    "changes": [],
+    "collision": [],
+    "completed": 1,
+    "design": "东南转厅",
+    "design_id": 6,
+    "dropped": false,
+    "duration_s": 180.66,
+    "events": [
+      {
+        "check": "single reset",
+        "end": 0.0,
+        "ok": true,
+        "start": 0.0,
+        "state": "INIT"
+      },
+      {
+        "check": "free standing",
+        "end": 0.6600000000000005,
+        "ok": true,
+        "start": 0.0,
+        "state": "STAND"
+      },
+      {
+        "check": "live survey of preparation counters and traffic",
+        "end": 98.45999999995193,
+        "ok": true,
+        "start": 0.6600000000000005,
+        "state": "EXPLORE"
+      },
+      {
+        "check": "arrived at observed surface",
+        "end": 116.97999999990877,
+        "ok": true,
+        "start": 98.45999999995193,
+        "state": "NAV_SOURCE"
+      },
+      {
+        "check": "multi-view survey",
+        "end": 118.21999999990588,
+        "ok": true,
+        "start": 116.97999999990877,
+        "state": "SEARCH"
+      },
+      {
+        "check": "aligned to observed grasp",
+        "end": 124.15999999989204,
+        "ok": true,
+        "start": 118.21999999990588,
+        "state": "REPOSITION"
+      },
+      {
+        "check": "RGB-D reach pose",
+        "end": 126.47999999988663,
+        "ok": true,
+        "start": 124.15999999989204,
+        "state": "PRE_GRASP"
+      },
+      {
+        "check": "gripper ready",
+        "end": 126.93999999988556,
+        "ok": true,
+        "start": 126.47999999988663,
+        "state": "OPEN_GRIPPER"
+      },
+      {
+        "check": "online tracking converged",
+        "end": 127.93999999988323,
+        "ok": true,
+        "start": 126.93999999988556,
+        "state": "APPROACH_CAN"
+      },
+      {
+        "check": "both pads in contact",
+        "end": 128.53999999988565,
+        "ok": true,
+        "start": 127.93999999988323,
+        "state": "CLOSE_GRIPPER"
+      },
+      {
+        "check": "sustained grasp",
+        "end": 128.7799999998868,
+        "ok": true,
+        "start": 128.53999999988565,
+        "state": "VERIFY_GRASP"
+      },
+      {
+        "check": "physical lift and hold",
+        "end": 135.0199999999166,
+        "hold_s": 5.0,
+        "lift_m": 0.10592984905005032,
+        "ok": true,
+        "start": 128.7799999998868,
+        "state": "LIFT_CAN"
+      },
+      {
+        "check": "ready for transport",
+        "end": 136.99999999992605,
+        "ok": true,
+        "start": 135.0199999999166,
+        "state": "CARRY_POSE"
+      },
+      {
+        "check": "reached visible crossing",
+        "end": 152.52000000000015,
+        "ok": true,
+        "start": 136.99999999992605,
+        "state": "NAV_GOAL"
+      },
+      {
+        "check": "passed visually measured moving obstacle",
+        "end": 163.20000000005115,
+        "ok": true,
+        "start": 152.52000000000015,
+        "state": "YIELD"
+      },
+      {
+        "check": "measured support and future workspace",
+        "end": 163.76000000005382,
+        "ok": true,
+        "start": 163.20000000005115,
+        "state": "SURVEY_B"
+      },
+      {
+        "check": "dock aligned with measured edge",
+        "end": 170.0600000000839,
+        "ok": true,
+        "start": 163.76000000005382,
+        "state": "ALIGN_TABLE_B"
+      },
+      {
+        "check": "hover above destination",
+        "end": 171.92000000009278,
+        "ok": true,
+        "start": 170.0600000000839,
+        "state": "PRE_PLACE"
+      },
+      {
+        "check": "table B contact",
+        "end": 173.52000000010042,
+        "ok": true,
+        "start": 171.92000000009278,
+        "state": "LOWER_CAN"
+      },
+      {
+        "check": "persistent table support",
+        "end": 173.6800000001012,
+        "ok": true,
+        "start": 173.52000000010042,
+        "state": "VERIFY_TABLE_CONTACT"
+      },
+      {
+        "check": "unloaded",
+        "end": 174.28000000010405,
+        "ok": true,
+        "start": 173.6800000001012,
+        "state": "RELEASE_CAN"
+      },
+      {
+        "check": "clear of table",
+        "end": 177.42000000011905,
+        "ok": true,
+        "start": 174.28000000010405,
+        "state": "RETRACT_ARM"
+      },
+      {
+        "check": "three stable seconds",
+        "end": 180.66000000013452,
+        "ok": true,
+        "start": 177.42000000011905,
+        "state": "FINAL_STAND"
+      },
+      {
+        "check": "verified all payloads",
+        "end": 180.66000000013452,
+        "ok": true,
+        "start": 180.66000000013452,
+        "state": "VERIFY_DELIVERY"
+      },
+      {
+        "check": "complete",
+        "end": 180.66000000013452,
+        "ok": true,
+        "start": 180.66000000013452,
+        "state": "SUCCESS"
+      }
+    ],
+    "fall": false,
+    "finger_tests": [
+      {
+        "count": 300,
+        "label": "apple",
+        "missing": [],
+        "open_fault": false,
+        "phase": "CLOSE_GRIPPER",
+        "side": "right",
+        "start": 127.93999999988323
+      },
+      {
+        "count": 300,
+        "label": "apple",
+        "missing": [],
+        "open_fault": false,
+        "phase": "RELEASE_CAN",
+        "side": "right",
+        "start": 173.6800000001012
+      }
+    ],
+    "frame": "current_session",
+    "friction": {
+      "floor": 0.8905296502739255,
+      "pad": 1.515063913160873,
+      "table": 0.7751828227001066
+    },
+    "furniture": [
+      {
+        "evidence": {
+          "method": "rim",
+          "radial_mad_mm": 1.1874721022786527,
+          "rim_cells": 118,
+          "rim_sectors": 21
+        },
+        "first_seen": 1.8200000000000014,
+        "id": "coffee_table",
+        "kind": "furniture",
+        "label": "coffee_table",
+        "size": [
+          1.06,
+          1.06
+        ],
+        "t": 152.52000000000015,
+        "views": 12,
+        "xyz": [
+          1.9955596163689553,
+          -5.480244619210467,
+          0.48200669477258956
+        ],
+        "yaw": 0.0
+      },
+      {
+        "evidence": {
+          "method": "backrest",
+          "raised_arms": 1,
+          "ridge_cells": 118,
+          "seat_cells": 1434
+        },
+        "first_seen": 79.85999999999528,
+        "id": "sofa",
+        "kind": "furniture",
+        "label": "sofa",
+        "size": [
+          2.95,
+          1.04
+        ],
+        "t": 152.52000000000015,
+        "views": 5,
+        "xyz": [
+          0.7322997010198797,
+          -5.870194963401032,
+          0.4923757007241582
+        ],
+        "yaw": 1.8954070014043238
+      },
+      {
+        "evidence": {
+          "chair_cells": 319,
+          "edge_cells": 20,
+          "method": "place_settings",
+          "oak_cells": 133,
+          "plate_matches": 2
+        },
+        "first_seen": 0.6600000262260437,
+        "id": "dining_table",
+        "kind": "furniture",
+        "label": "dining_table",
+        "last_seen": 111.4000015258789,
+        "size": [
+          2.24,
+          1.04
+        ],
+        "source": "running_cloud",
+        "t": 163.76000000005382,
+        "views": 12,
+        "xyz": [
+          4.572644055248379,
+          2.257665446708649,
+          0.7571081519126892
+        ],
+        "yaw": 3.4473243879670328
+      }
+    ],
+    "guarded_crossings": [
+      {
+        "end": 163.20000000005115,
+        "loaded": true,
+        "start": 152.52000000000015,
+        "success": true
+      }
+    ],
+    "hazards": [],
+    "home": {
+      "axis": 1,
+      "d": 3.813828957665338,
+      "desk_turn": false,
+      "dining_yaw": 4,
+      "e": 2.2307897722266006,
+      "h": 2.4278920712321255,
+      "index": 7,
+      "l": 4.3229844542614675,
+      "n": 6.4742661726618635,
+      "name": "东南转厅",
+      "nonce": 332982958978,
+      "outline": [
+        [
+          -3.813828957665338,
+          -3.5
+        ],
+        [
+          5,
+          -3.5
+        ],
+        [
+          5,
+          2.4278920712321255
+        ],
+        [
+          4.3229844542614675,
+          2.4278920712321255
+        ],
+        [
+          4.3229844542614675,
+          6.4742661726618635
+        ],
+        [
+          -3.594225478329597,
+          6.4742661726618635
+        ],
+        [
+          -3.594225478329597,
+          2.81
+        ],
+        [
+          -2.2307897722266006,
+          2.81
+        ],
+        [
+          -2.2307897722266006,
+          2.05
+        ],
+        [
+          -2.2307897722266006,
+          2.05
+        ],
+        [
+          -2.2307897722266006,
+          -0.62
+        ],
+        [
+          -3.813828957665338,
+          -0.62
+        ]
+      ],
+      "paint": "ocean",
+      "s": 3.594225478329597
+    },
+    "incremental_furniture": [
+      {
+        "evidence": {
+          "method": "rim",
+          "radial_mad_mm": 1.1874721022786527,
+          "rim_cells": 118,
+          "rim_sectors": 21
+        },
+        "first_seen": 1.8200000000000014,
+        "id": "coffee_table",
+        "kind": "furniture",
+        "label": "coffee_table",
+        "size": [
+          1.06,
+          1.06
+        ],
+        "t": 152.52000000000015,
+        "views": 12,
+        "xyz": [
+          1.9955596163689553,
+          -5.480244619210467,
+          0.48200669477258956
+        ],
+        "yaw": 0.0
+      },
+      {
+        "evidence": {
+          "method": "backrest",
+          "raised_arms": 1,
+          "ridge_cells": 118,
+          "seat_cells": 1434
+        },
+        "first_seen": 79.85999999999528,
+        "id": "sofa",
+        "kind": "furniture",
+        "label": "sofa",
+        "size": [
+          2.95,
+          1.04
+        ],
+        "t": 152.52000000000015,
+        "views": 5,
+        "xyz": [
+          0.7322997010198797,
+          -5.870194963401032,
+          0.4923757007241582
+        ],
+        "yaw": 1.8954070014043238
+      }
+    ],
+    "initial_cells": 0,
+    "initial_stance": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inventory_frames": [
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.005737546960761,
+              "rim_cells": 71,
+              "rim_sectors": 16
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 1.8200000000000014,
+            "views": 1,
+            "xyz": [
+              1.9957752415409968,
+              -5.479701226007268,
+              0.4821315856251954
+            ],
+            "yaw": 0.0
+          }
+        ],
+        "latest_sample": 22.739999771118164,
+        "points": 39217,
+        "raw": [
+          "coffee_table"
+        ],
+        "t": 22.739999999998275,
+        "views": 8
+      },
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.1772949362341967,
+              "rim_cells": 99,
+              "rim_sectors": 18
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 51.06000000001644,
+            "views": 6,
+            "xyz": [
+              1.9955548915571504,
+              -5.47985547274296,
+              0.48200772565007954
+            ],
+            "yaw": 0.0
+          },
+          {
+            "evidence": {
+              "arm_cells": 14,
+              "method": "upholstery_faces",
+              "observed_span_m": [
+                2.789018334347004,
+                1.0436306083244764
+              ],
+              "seat_cells": 51,
+              "voxels": 476
+            },
+            "first_seen": 1.8200000524520874,
+            "id": "sofa",
+            "kind": "furniture",
+            "label": "sofa",
+            "last_seen": 51.060001373291016,
+            "size": [
+              2.95,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 67.08000000002507,
+            "views": 6,
+            "xyz": [
+              0.6896174070564642,
+              -5.829983271359505,
+              0.4984476566314697
+            ],
+            "yaw": 1.8675022996339325
+          },
+          {
+            "evidence": {
+              "chair_cells": 128,
+              "edge_cells": 17,
+              "method": "place_settings",
+              "oak_cells": 55,
+              "plate_matches": 1
+            },
+            "first_seen": 0.6600000262260437,
+            "id": "dining_table",
+            "kind": "furniture",
+            "label": "dining_table",
+            "last_seen": 67.08000183105469,
+            "size": [
+              2.24,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 67.08000000002507,
+            "views": 6,
+            "xyz": [
+              4.619066817040501,
+              2.1961222929760753,
+              0.7575058341026306
+            ],
+            "yaw": 3.342440595952025
+          }
+        ],
+        "latest_sample": 67.08000183105469,
+        "points": 78334,
+        "raw": [
+          "coffee_table"
+        ],
+        "t": 67.08000000002507,
+        "views": 16
+      },
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.1772949362341967,
+              "rim_cells": 99,
+              "rim_sectors": 18
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 89.1599999999736,
+            "views": 7,
+            "xyz": [
+              1.9955548915571504,
+              -5.47985547274296,
+              0.48201155433811016
+            ],
+            "yaw": 0.0
+          },
+          {
+            "evidence": {
+              "method": "backrest",
+              "raised_arms": 1,
+              "ridge_cells": 42,
+              "seat_cells": 1185
+            },
+            "first_seen": 79.85999999999528,
+            "id": "sofa",
+            "kind": "furniture",
+            "label": "sofa",
+            "size": [
+              2.95,
+              1.04
+            ],
+            "t": 79.85999999999528,
+            "views": 1,
+            "xyz": [
+              0.7285359931059785,
+              -5.87347686032045,
+              0.4929872249638945
+            ],
+            "yaw": 1.8739207841771326
+          },
+          {
+            "evidence": {
+              "chair_cells": 168,
+              "edge_cells": 22,
+              "method": "place_settings",
+              "oak_cells": 74,
+              "plate_matches": 1
+            },
+            "first_seen": 0.6600000262260437,
+            "id": "dining_table",
+            "kind": "furniture",
+            "label": "dining_table",
+            "last_seen": 80.77999877929688,
+            "size": [
+              2.24,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 89.1599999999736,
+            "views": 10,
+            "xyz": [
+              4.619066817040501,
+              2.1961222929760753,
+              0.7575126588344574
+            ],
+            "yaw": 3.342440595952025
+          }
+        ],
+        "latest_sample": 89.16000366210938,
+        "points": 118900,
+        "raw": [
+          "coffee_table",
+          "sofa"
+        ],
+        "t": 89.1599999999736,
+        "views": 24
+      },
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.2516650437334187,
+              "rim_cells": 114,
+              "rim_sectors": 21
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 91.23999999996876,
+            "views": 9,
+            "xyz": [
+              1.9956270319468525,
+              -5.479953515836288,
+              0.4820172011380546
+            ],
+            "yaw": 0.0
+          },
+          {
+            "evidence": {
+              "method": "backrest",
+              "raised_arms": 1,
+              "ridge_cells": 57,
+              "seat_cells": 1255
+            },
+            "first_seen": 79.85999999999528,
+            "id": "sofa",
+            "kind": "furniture",
+            "label": "sofa",
+            "size": [
+              2.95,
+              1.04
+            ],
+            "t": 91.23999999996876,
+            "views": 2,
+            "xyz": [
+              0.7286735685945644,
+              -5.874168020725275,
+              0.49276259507409
+            ],
+            "yaw": 1.8739207841771326
+          },
+          {
+            "evidence": {
+              "chair_cells": 168,
+              "edge_cells": 22,
+              "method": "place_settings",
+              "oak_cells": 74,
+              "plate_matches": 1
+            },
+            "first_seen": 0.6600000262260437,
+            "id": "dining_table",
+            "kind": "furniture",
+            "label": "dining_table",
+            "last_seen": 80.77999877929688,
+            "size": [
+              2.24,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 98.45999999995193,
+            "views": 10,
+            "xyz": [
+              4.619066817040501,
+              2.1961222929760753,
+              0.7575126588344574
+            ],
+            "yaw": 3.342440595952025
+          }
+        ],
+        "latest_sample": 91.23999786376953,
+        "points": 128528,
+        "raw": [
+          "coffee_table",
+          "sofa"
+        ],
+        "t": 98.45999999995193,
+        "views": 26
+      },
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.2516650437334187,
+              "rim_cells": 114,
+              "rim_sectors": 21
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 91.23999999996876,
+            "views": 9,
+            "xyz": [
+              1.9956270319468525,
+              -5.479953515836288,
+              0.4820172011380546
+            ],
+            "yaw": 0.0
+          },
+          {
+            "evidence": {
+              "method": "backrest",
+              "raised_arms": 1,
+              "ridge_cells": 57,
+              "seat_cells": 1255
+            },
+            "first_seen": 79.85999999999528,
+            "id": "sofa",
+            "kind": "furniture",
+            "label": "sofa",
+            "size": [
+              2.95,
+              1.04
+            ],
+            "t": 91.23999999996876,
+            "views": 2,
+            "xyz": [
+              0.7286735685945644,
+              -5.874168020725275,
+              0.49276259507409
+            ],
+            "yaw": 1.8739207841771326
+          },
+          {
+            "evidence": {
+              "chair_cells": 319,
+              "edge_cells": 20,
+              "method": "place_settings",
+              "oak_cells": 133,
+              "plate_matches": 2
+            },
+            "first_seen": 0.6600000262260437,
+            "id": "dining_table",
+            "kind": "furniture",
+            "label": "dining_table",
+            "last_seen": 111.4000015258789,
+            "size": [
+              2.24,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 116.97999999990877,
+            "views": 12,
+            "xyz": [
+              4.572644055248379,
+              2.257665446708649,
+              0.7571081519126892
+            ],
+            "yaw": 3.4473243879670328
+          }
+        ],
+        "latest_sample": 111.4000015258789,
+        "points": 138680,
+        "raw": [
+          "coffee_table",
+          "sofa"
+        ],
+        "t": 116.97999999990877,
+        "views": 28
+      },
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.215143535373775,
+              "rim_cells": 115,
+              "rim_sectors": 21
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 118.21999999990588,
+            "views": 10,
+            "xyz": [
+              1.9956023888206214,
+              -5.480036108165108,
+              0.48200631847471576
+            ],
+            "yaw": 0.0
+          },
+          {
+            "evidence": {
+              "method": "backrest",
+              "raised_arms": 1,
+              "ridge_cells": 77,
+              "seat_cells": 1306
+            },
+            "first_seen": 79.85999999999528,
+            "id": "sofa",
+            "kind": "furniture",
+            "label": "sofa",
+            "size": [
+              2.95,
+              1.04
+            ],
+            "t": 118.21999999990588,
+            "views": 3,
+            "xyz": [
+              0.7300356871492227,
+              -5.8737420055985865,
+              0.49202737829342696
+            ],
+            "yaw": 1.873920750887619
+          },
+          {
+            "evidence": {
+              "chair_cells": 319,
+              "edge_cells": 20,
+              "method": "place_settings",
+              "oak_cells": 133,
+              "plate_matches": 2
+            },
+            "first_seen": 0.6600000262260437,
+            "id": "dining_table",
+            "kind": "furniture",
+            "label": "dining_table",
+            "last_seen": 111.4000015258789,
+            "size": [
+              2.24,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 118.21999999990588,
+            "views": 12,
+            "xyz": [
+              4.572644055248379,
+              2.257665446708649,
+              0.7571081519126892
+            ],
+            "yaw": 3.4473243879670328
+          }
+        ],
+        "latest_sample": 118.22000122070312,
+        "points": 143523,
+        "raw": [
+          "coffee_table",
+          "sofa"
+        ],
+        "t": 118.21999999990588,
+        "views": 29
+      },
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.1874721022786527,
+              "rim_cells": 118,
+              "rim_sectors": 21
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 152.52000000000015,
+            "views": 12,
+            "xyz": [
+              1.9955596163689553,
+              -5.480244619210467,
+              0.48200669477258956
+            ],
+            "yaw": 0.0
+          },
+          {
+            "evidence": {
+              "method": "backrest",
+              "raised_arms": 1,
+              "ridge_cells": 118,
+              "seat_cells": 1434
+            },
+            "first_seen": 79.85999999999528,
+            "id": "sofa",
+            "kind": "furniture",
+            "label": "sofa",
+            "size": [
+              2.95,
+              1.04
+            ],
+            "t": 152.52000000000015,
+            "views": 5,
+            "xyz": [
+              0.7322997010198797,
+              -5.870194963401032,
+              0.4923757007241582
+            ],
+            "yaw": 1.8954070014043238
+          },
+          {
+            "evidence": {
+              "chair_cells": 319,
+              "edge_cells": 20,
+              "method": "place_settings",
+              "oak_cells": 133,
+              "plate_matches": 2
+            },
+            "first_seen": 0.6600000262260437,
+            "id": "dining_table",
+            "kind": "furniture",
+            "label": "dining_table",
+            "last_seen": 111.4000015258789,
+            "size": [
+              2.24,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 152.52000000000015,
+            "views": 12,
+            "xyz": [
+              4.572644055248379,
+              2.257665446708649,
+              0.7571081519126892
+            ],
+            "yaw": 3.4473243879670328
+          }
+        ],
+        "latest_sample": 152.52000427246094,
+        "points": 152471,
+        "raw": [
+          "coffee_table",
+          "sofa"
+        ],
+        "t": 152.52000000000015,
+        "views": 31
+      },
+      {
+        "current": [
+          {
+            "evidence": {
+              "method": "rim",
+              "radial_mad_mm": 1.1874721022786527,
+              "rim_cells": 118,
+              "rim_sectors": 21
+            },
+            "first_seen": 1.8200000000000014,
+            "id": "coffee_table",
+            "kind": "furniture",
+            "label": "coffee_table",
+            "size": [
+              1.06,
+              1.06
+            ],
+            "t": 152.52000000000015,
+            "views": 12,
+            "xyz": [
+              1.9955596163689553,
+              -5.480244619210467,
+              0.48200669477258956
+            ],
+            "yaw": 0.0
+          },
+          {
+            "evidence": {
+              "method": "backrest",
+              "raised_arms": 1,
+              "ridge_cells": 118,
+              "seat_cells": 1434
+            },
+            "first_seen": 79.85999999999528,
+            "id": "sofa",
+            "kind": "furniture",
+            "label": "sofa",
+            "size": [
+              2.95,
+              1.04
+            ],
+            "t": 152.52000000000015,
+            "views": 5,
+            "xyz": [
+              0.7322997010198797,
+              -5.870194963401032,
+              0.4923757007241582
+            ],
+            "yaw": 1.8954070014043238
+          },
+          {
+            "evidence": {
+              "chair_cells": 319,
+              "edge_cells": 20,
+              "method": "place_settings",
+              "oak_cells": 133,
+              "plate_matches": 2
+            },
+            "first_seen": 0.6600000262260437,
+            "id": "dining_table",
+            "kind": "furniture",
+            "label": "dining_table",
+            "last_seen": 111.4000015258789,
+            "size": [
+              2.24,
+              1.04
+            ],
+            "source": "running_cloud",
+            "t": 163.76000000005382,
+            "views": 12,
+            "xyz": [
+              4.572644055248379,
+              2.257665446708649,
+              0.7571081519126892
+            ],
+            "yaw": 3.4473243879670328
+          }
+        ],
+        "latest_sample": 163.75999450683594,
+        "points": 156445,
+        "raw": [
+          "coffee_table",
+          "sofa"
+        ],
+        "t": 163.76000000005382,
+        "views": 32
+      }
+    ],
+    "key": 600071,
+    "layout": {
+      "apple": [
+        2.281531811866922,
+        -0.5991719349662649,
+        -2.8163983517014124
+      ],
+      "bottle": [
+        0.6414738660250189,
+        1.1261699798656768,
+        -2.8163983517014124
+      ],
+      "box": [
+        1.198889608884951,
+        0.9479633621628205,
+        -2.574088201221305
+      ],
+      "can": [
+        1.9655476045678737,
+        -0.4941934712879272,
+        -2.8163983517014124
+      ],
+      "cup": [
+        2.0843438121700006,
+        -1.0583177503727406,
+        -2.8163983517014124
+      ]
+    },
+    "legs": [
+      {
+        "aligned_s": 124.15999999989204,
+        "carry_m": 4.030784535857898,
+        "destination": [
+          4.3338548385364355,
+          -4.176396540727023,
+          0.7690171200009236
+        ],
+        "end_s": 180.66000000013452,
+        "goal": {
+          "confidence": 0.9322916666666667,
+          "desk": [
+            4.612461765130595,
+            -4.297610828546593,
+            0.7400171200009236,
+            0.9999771891966229,
+            0.597448240210186
+          ],
+          "faces": 1,
+          "kind": "goal",
+          "pixels": 9137,
+          "quality": 1.1027772033407721,
+          "yaw": -2.6996667417354243
+        },
+        "index": 0,
+        "inset_m": 0.07,
+        "label": "apple",
+        "max_slip_mm": 0.5604031257696206,
+        "max_tilt_deg": 11.090976671373234,
+        "open_slots": 22,
+        "place": [
+          4.351266573548882,
+          -3.7455591799006243,
+          -1.1288704149405278
+        ],
+        "placement_mm": 1.3792218792451232,
+        "plan": {
+          "alternatives": 28,
+          "approach_clearance": 0.3228225973823561,
+          "arm_yaw": 0.179757592065635,
+          "depth": 0.2000354695996327,
+          "edge": "west",
+          "gap": 0.23737432332816172,
+          "grasp_yaw": -2.306095688066972,
+          "posture": 0,
+          "score": 0.061081913236003677,
+          "side": "right",
+          "station": [
+            2.7280592643308768,
+            -0.5156120142040352,
+            -2.485853280132607
+          ],
+          "table_yaw": -2.675853280132607
+        },
+        "receiver_edge": "visible",
+        "reservations": [
+          -0.40000000000000036,
+          -0.17999999999999972,
+          0.40000000000000036
+        ],
+        "retries": [],
+        "side": "right",
+        "source": {
+          "confidence": 1.0,
+          "desk": [
+            2.153136671184318,
+            -0.6684592856636828,
+            0.7400295662613322,
+            0.6899086532553356,
+            1.2001406375343844
+          ],
+          "faces": 1,
+          "kind": "source",
+          "pixels": 67849,
+          "quality": 1.24643230503403,
+          "yaw": -2.675853280132607
+        },
+        "stance_path_m": 4.164487910447243,
+        "start_s": 0.6600000000000005,
+        "survey": {
+          "box": [
+            467,
+            220,
+            30,
+            35
+          ],
+          "height": 0.058,
+          "label": "apple",
+          "name": "apple",
+          "score": 0.6803646087646484,
+          "source": "yolo+rgbd",
+          "xyz": [
+            2.2812669401119297,
+            -0.6006862113441279,
+            0.7690295662613322
+          ],
+          "yaw": 0.0,
+          "yaw_observable": false
+        },
+        "target": "apple",
+        "updates": [
+          {
+            "before": [
+              2.2812669401119297,
+              -0.6006862113441279,
+              0.7690295662613322
+            ],
+            "command": [
+              2.2816771907976943,
+              -0.6008415408631402,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.2818067436458307,
+              -0.6008905922901967,
+              0.7690295662613322
+            ],
+            "t": 126.94
+          },
+          {
+            "before": [
+              2.2816771907976943,
+              -0.6008415408631402,
+              0.7690295662613322
+            ],
+            "command": [
+              2.281778759972526,
+              -0.6008726746131989,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.2818108344487884,
+              -0.6008825063237438,
+              0.7690295662613322
+            ],
+            "t": 127.04
+          },
+          {
+            "before": [
+              2.281778759972526,
+              -0.6008726746131989,
+              0.7690295662613322
+            ],
+            "command": [
+              2.281801455017358,
+              -0.6008810177332129,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.2818086218736213,
+              -0.600883652402691,
+              0.7690295662613322
+            ],
+            "t": 127.14
+          },
+          {
+            "before": [
+              2.281801455017358,
+              -0.6008810177332129,
+              0.7690295662613322
+            ],
+            "command": [
+              2.2818064252678067,
+              -0.6008738681417132,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.28180799482058,
+              -0.6008716103759764,
+              0.7690295662613322
+            ],
+            "t": 127.24
+          },
+          {
+            "before": [
+              2.2818064252678067,
+              -0.6008738681417132,
+              0.7690295662613322
+            ],
+            "command": [
+              2.281826661743364,
+              -0.6008729997641777,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.281833052209329,
+              -0.6008727255396928,
+              0.7690295662613322
+            ],
+            "t": 127.34
+          },
+          {
+            "before": [
+              2.281826661743364,
+              -0.6008729997641777,
+              0.7690295662613322
+            ],
+            "command": [
+              2.2818491355951496,
+              -0.6008577725359464,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.2818562326009766,
+              -0.6008529639375576,
+              0.7690295662613322
+            ],
+            "t": 127.44
+          },
+          {
+            "before": [
+              2.2818491355951496,
+              -0.6008577725359464,
+              0.7690295662613322
+            ],
+            "command": [
+              2.2818623165014413,
+              -0.6008453753687129,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.281866478892902,
+              -0.600841460473797,
+              0.7690295662613322
+            ],
+            "t": 127.54
+          },
+          {
+            "before": [
+              2.2818623165014413,
+              -0.6008453753687129,
+              0.7690295662613322
+            ],
+            "command": [
+              2.281884372240097,
+              -0.6008365613276573,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.281891337210199,
+              -0.6008337779462712,
+              0.7690295662613322
+            ],
+            "t": 127.64
+          },
+          {
+            "before": [
+              2.281884372240097,
+              -0.6008365613276573,
+              0.7690295662613322
+            ],
+            "command": [
+              2.2818965225078,
+              -0.6008288817812674,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.281900359434443,
+              -0.6008264566613548,
+              0.7690295662613322
+            ],
+            "t": 127.74
+          },
+          {
+            "before": [
+              2.2818965225078,
+              -0.6008288817812674,
+              0.7690295662613322
+            ],
+            "command": [
+              2.281900414437418,
+              -0.6008242792068366,
+              0.7690295662613322
+            ],
+            "measured": [
+              2.2819016434678234,
+              -0.6008228257622795,
+              0.7690295662613322
+            ],
+            "t": 127.84
+          }
+        ],
+        "visited": [
+          [
+            2.153136671184318,
+            -0.6684592856636828
+          ]
+        ]
+      }
+    ],
+    "localization_max_mm": 2.1288034777231437,
+    "localization_rms_mm": 1.354898586705161,
+    "map_loaded": false,
+    "map_views": 31,
+    "mapped_m2": 74.8328,
+    "mode": "empty",
+    "new_furniture": [
+      {
+        "evidence": {
+          "method": "rim",
+          "radial_mad_mm": 1.1874721022786527,
+          "rim_cells": 118,
+          "rim_sectors": 21
+        },
+        "first_seen": 1.8200000000000014,
+        "id": "coffee_table",
+        "kind": "furniture",
+        "label": "coffee_table",
+        "size": [
+          1.06,
+          1.06
+        ],
+        "t": 152.52000000000015,
+        "views": 12,
+        "xyz": [
+          1.9955596163689553,
+          -5.480244619210467,
+          0.48200669477258956
+        ],
+        "yaw": 0.0
+      },
+      {
+        "evidence": {
+          "method": "backrest",
+          "raised_arms": 1,
+          "ridge_cells": 118,
+          "seat_cells": 1434
+        },
+        "first_seen": 79.85999999999528,
+        "id": "sofa",
+        "kind": "furniture",
+        "label": "sofa",
+        "size": [
+          2.95,
+          1.04
+        ],
+        "t": 152.52000000000015,
+        "views": 5,
+        "xyz": [
+          0.7322997010198797,
+          -5.870194963401032,
+          0.4923757007241582
+        ],
+        "yaw": 1.8954070014043238
+      },
+      {
+        "evidence": {
+          "chair_cells": 319,
+          "edge_cells": 20,
+          "method": "place_settings",
+          "oak_cells": 133,
+          "plate_matches": 2
+        },
+        "first_seen": 0.6600000262260437,
+        "id": "dining_table",
+        "kind": "furniture",
+        "label": "dining_table",
+        "last_seen": 111.4000015258789,
+        "size": [
+          2.24,
+          1.04
+        ],
+        "source": "running_cloud",
+        "t": 163.76000000005382,
+        "views": 12,
+        "xyz": [
+          4.572644055248379,
+          2.257665446708649,
+          0.7571081519126892
+        ],
+        "yaw": 3.4473243879670328
+      }
+    ],
+    "observations": [
+      {
+        "camera": "head",
+        "cart": [
+          3.3185021888343633,
+          -2.5043061564088496
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          0.10344611809972422,
+          1.2572750250819015e-08,
+          1.1016489389037314
+        ],
+        "rotation": [
+          [
+            5.644553544225275e-09,
+            -0.627371178181314,
+            0.7787203636655392
+          ],
+          [
+            -0.9999999999999999,
+            -1.2325729923609866e-08,
+            -2.6816482648244786e-09
+          ],
+          [
+            1.1280685712331777e-08,
+            -0.7787203636655391,
+            -0.627371178181314
+          ]
+        ],
+        "stage": "explore",
+        "t": 0.66,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          3.5858111431083115,
+          -2.417191523722682
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9954861111111111,
+            "desk": [
+              2.1471147695956865,
+              -0.6672643466552926,
+              0.7401598872634605,
+              0.6996575588649686,
+              1.1966340849232848
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 3485,
+            "quality": 0.9814329024333779,
+            "yaw": 0.46553690127705716
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              430,
+              133,
+              10,
+              16
+            ],
+            "height": 0.1,
+            "label": "cup",
+            "name": "cup",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              2.085040606796249,
+              -1.0598809778855576,
+              0.7901598872634605
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              354,
+              138,
+              15,
+              21
+            ],
+            "height": 0.115,
+            "label": "can",
+            "name": "can",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              1.9660975869502741,
+              -0.4954587849687555,
+              0.7976598872634605
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          }
+        ],
+        "origin": [
+          0.07579378184260524,
+          -0.05878747429192681,
+          1.1122128476030946
+        ],
+        "rotation": [
+          [
+            -0.5719836436850914,
+            -0.4630128988265048,
+            0.6770921406108648
+          ],
+          [
+            -0.820037333493971,
+            0.3033285264586054,
+            -0.4853149252934101
+          ],
+          [
+            0.019325709115673925,
+            -0.8328330328203414,
+            -0.5531868187244238
+          ]
+        ],
+        "stage": "explore",
+        "t": 1.82,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 1.0,
+            "desk": [
+              0.924781425157828,
+              1.0820327974857378,
+              0.7400814983306712,
+              0.6975668260532978,
+              1.203078385422678
+            ],
+            "faces": 1,
+            "kind": "source",
+            "pixels": 11612,
+            "quality": 1.2159480351241847,
+            "yaw": 0.40045579257207464
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              457,
+              153,
+              14,
+              25
+            ],
+            "height": 0.112,
+            "label": "box",
+            "name": "box",
+            "score": 0.3853191137313843,
+            "source": "yolo+rgbd",
+            "xyz": [
+              1.2000843243476924,
+              0.9480622660571465,
+              0.7960814983306712
+            ],
+            "yaw": 0.5698531010680221,
+            "yaw_observable": true
+          },
+          {
+            "box": [
+              330,
+              164,
+              25,
+              40
+            ],
+            "height": 0.148,
+            "label": "bottle",
+            "name": "bottle",
+            "score": 0.7260510921478271,
+            "source": "yolo+rgbd",
+            "xyz": [
+              0.6424039987600245,
+              1.1262171404859247,
+              0.8140814983306711
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          }
+        ],
+        "origin": [
+          0.07579168087720542,
+          0.05879340008941017,
+          1.112212853084849
+        ],
+        "rotation": [
+          [
+            0.5719834393386015,
+            -0.4630130323497756,
+            0.6770922219289259
+          ],
+          [
+            -0.8200374825332726,
+            -0.30332873297148055,
+            0.48531454438787286
+          ],
+          [
+            -0.019325433057933255,
+            -0.8328328833734785,
+            -0.5531870533634545
+          ]
+        ],
+        "stage": "explore",
+        "t": 2.98,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.083557346228951,
+          -2.2469736312484345
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9864583333333333,
+            "desk": [
+              2.1463698469428443,
+              -0.6678559681323442,
+              0.7401731559930596,
+              0.6977799178935602,
+              1.1970240725509216
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 3657,
+            "quality": 0.9767290325265209,
+            "yaw": 0.4655314252202849
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              636,
+              105,
+              17,
+              19
+            ],
+            "height": 0.1,
+            "label": "cup",
+            "name": "cup",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              2.085839021352864,
+              -1.0591394779052603,
+              0.7901731559930596
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              554,
+              105,
+              15,
+              23
+            ],
+            "height": 0.115,
+            "label": "can",
+            "name": "can",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              1.9669220644265804,
+              -0.4949222372305284,
+              0.7976731559930595
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          }
+        ],
+        "origin": [
+          0.10344766911383438,
+          -2.1168468186262606e-06,
+          1.1016483125409904
+        ],
+        "rotation": [
+          [
+            -3.519400061985385e-05,
+            -0.6273753220728128,
+            0.7787170243518601
+          ],
+          [
+            -0.9999999993805416,
+            2.1654599180071312e-05,
+            -2.774876981922272e-05
+          ],
+          [
+            5.460883654142485e-07,
+            -0.7787170248460681,
+            -0.6273753224462923
+          ]
+        ],
+        "stage": "explore",
+        "t": 3.9,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 1.0,
+            "desk": [
+              0.9254344789106982,
+              1.0822823671376762,
+              0.7400565571610856,
+              0.6987655479605407,
+              1.200543087524499
+            ],
+            "faces": 1,
+            "kind": "source",
+            "pixels": 23046,
+            "quality": 1.215915251565457,
+            "yaw": 0.40050224149592073
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              754,
+              181,
+              44,
+              36
+            ],
+            "height": 0.112,
+            "label": "box",
+            "name": "box",
+            "score": 0.7253739833831787,
+            "source": "yolo+rgbd",
+            "xyz": [
+              1.1994032258985454,
+              0.9486516310470479,
+              0.7960565571610857
+            ],
+            "yaw": 0.5701169498535961,
+            "yaw_observable": true
+          },
+          {
+            "box": [
+              596,
+              162,
+              24,
+              39
+            ],
+            "height": 0.148,
+            "label": "bottle",
+            "name": "bottle",
+            "score": 0.32473111152648926,
+            "source": "yolo+rgbd",
+            "xyz": [
+              0.6421128237985487,
+              1.126942428070361,
+              0.8140565571610856
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          }
+        ],
+        "origin": [
+          0.023078667889481957,
+          0.07151262332930491,
+          1.1122254325994971
+        ],
+        "rotation": [
+          [
+            0.9961055220018741,
+            -0.03202182932022584,
+            0.08214859392808342
+          ],
+          [
+            -0.08612563922608685,
+            -0.5528181881529043,
+            0.8288392034135686
+          ],
+          [
+            0.018872289349010495,
+            -0.8326864075354704,
+            -0.5534231504015719
+          ]
+        ],
+        "stage": "explore",
+        "t": 12.28,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          -0.07888215721954632,
+          0.012750428287049899,
+          1.1122792235333168
+        ],
+        "rotation": [
+          [
+            0.42493665552722876,
+            0.49370844261986485,
+            -0.758736326054843
+          ],
+          [
+            0.9050107948477227,
+            -0.2498575880424374,
+            0.3442769915441761
+          ],
+          [
+            -0.019603571063115867,
+            -0.8329604788844925,
+            -0.5529851178992886
+          ]
+        ],
+        "stage": "explore",
+        "t": 13.44,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          -0.04172972269700939,
+          0.06607958995906577,
+          1.101690903355134
+        ],
+        "rotation": [
+          [
+            0.866453275867523,
+            0.31292078242136784,
+            -0.38902352713844524
+          ],
+          [
+            0.49925797805709143,
+            -0.5437520179028899,
+            0.6745926284602282
+          ],
+          [
+            -0.0004382747797675439,
+            -0.7787260923812259,
+            -0.6273639142952702
+          ]
+        ],
+        "stage": "explore",
+        "t": 14.36,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          -0.07339002413522422,
+          -0.016063659937642853,
+          1.112225523421028
+        ],
+        "rotation": [
+          [
+            -0.42345921375932355,
+            0.4947727707249957,
+            -0.7588690266649748
+          ],
+          [
+            0.9057187821886815,
+            0.24866697244970698,
+            -0.3432757264989015
+          ],
+          [
+            0.01886218102413787,
+            -0.8326851999175966,
+            -0.5534253120026272
+          ]
+        ],
+        "stage": "explore",
+        "t": 22.74,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          2.661246154908268,
+          -2.726768843658301
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          0.028448492230059113,
+          -0.07601394852402421,
+          1.1122802153865474
+        ],
+        "rotation": [
+          [
+            -0.996241952255517,
+            -0.030392470302131522,
+            0.08110653682071875
+          ],
+          [
+            -0.08436525021408622,
+            0.5524915694510758,
+            -0.8292379454907993
+          ],
+          [
+            -0.019608088189090694,
+            -0.8329642029729857,
+            -0.5529793481163178
+          ]
+        ],
+        "stage": "explore",
+        "t": 23.9,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          -0.03628346291463483,
+          -0.07045527628968093,
+          1.1016915732010126
+        ],
+        "rotation": [
+          [
+            -0.865530147703916,
+            0.3145196916140956,
+            -0.38978831050021345
+          ],
+          [
+            0.5008566294993103,
+            0.5428258554237371,
+            -0.674153341139891
+          ],
+          [
+            -0.00044732787447911257,
+            -0.7787281003472661,
+            -0.6273614154754102
+          ]
+        ],
+        "stage": "explore",
+        "t": 24.82,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.700643920954368,
+          -2.0416805557117303
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 1.0,
+            "desk": [
+              2.1474304698869813,
+              -0.6684331426771363,
+              0.7400158712864247,
+              0.6998053527847664,
+              1.1966112319751714
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 4503,
+            "quality": 1.011428907379079,
+            "yaw": -2.676014169022357
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              294,
+              110,
+              20,
+              24
+            ],
+            "height": 0.115,
+            "label": "can",
+            "name": "can",
+            "score": 0.2060488760471344,
+            "source": "yolo+rgbd",
+            "xyz": [
+              1.9662195050398414,
+              -0.4967539568766892,
+              0.7975158712864246
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              307,
+              111,
+              7,
+              12
+            ],
+            "height": 0.058,
+            "label": "apple",
+            "name": "apple",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              2.2823733765359777,
+              -0.6024158457217349,
+              0.7690158712864247
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              380,
+              101,
+              12,
+              17
+            ],
+            "height": 0.1,
+            "label": "cup",
+            "name": "cup",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              2.085190600907268,
+              -1.061211278613989,
+              0.7900158712864247
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          }
+        ],
+        "origin": [
+          0.05507841846022973,
+          -0.05742344390471879,
+          1.1016679184191747
+        ],
+        "rotation": [
+          [
+            -0.6826815222286244,
+            -0.45830106811897076,
+            0.5691274639029634
+          ],
+          [
+            -0.7307160056059511,
+            0.42843155019342444,
+            -0.5315077854087773
+          ],
+          [
+            -0.0002415758512075408,
+            -0.7787210911230475,
+            -0.6273702287176514
+          ]
+        ],
+        "stage": "staging",
+        "t": 36.76,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.459684713176397,
+          -2.1227414710076316
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          1.0693354718213532,
+          -1.0016255144457396,
+          1.101680426303427
+        ],
+        "rotation": [
+          [
+            -0.6822779146545316,
+            -0.45858666649355484,
+            0.5693813453995419
+          ],
+          [
+            -0.7310929049649402,
+            0.42808103809439413,
+            -0.5312718599116187
+          ],
+          [
+            -0.00010716617151861417,
+            -0.7787457185361308,
+            -0.6273396961591516
+          ]
+        ],
+        "stage": "staging",
+        "t": 43.84,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          2.9153960512119093,
+          -2.6411070237893424
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          1.9772361831155152,
+          -1.9136244892340148,
+          1.10168060540569
+        ],
+        "rotation": [
+          [
+            -0.707938411662674,
+            -0.4430157298849195,
+            0.5500547866958919
+          ],
+          [
+            -0.7062741636992808,
+            0.44417519747064815,
+            -0.5512578340874558
+          ],
+          [
+            -0.00010480177728900835,
+            -0.7787460799429062,
+            -0.6273392479274229
+          ]
+        ],
+        "stage": "staging",
+        "t": 51.06,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          1.9982720985666595,
+          -1.82819318435917,
+          1.1016743298197196
+        ],
+        "rotation": [
+          [
+            0.3154501072715964,
+            -0.5953674041200481,
+            0.7389376725635886
+          ],
+          [
+            -0.9489421545908409,
+            -0.19780656809686364,
+            0.245726166409346
+          ],
+          [
+            -0.00013062477221586905,
+            -0.7787234526640995,
+            -0.6273673303640163
+          ]
+        ],
+        "stage": "staging",
+        "t": 55.64,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.2571364182468976,
+          -1.4085884192650997,
+          1.1016768168316913
+        ],
+        "rotation": [
+          [
+            0.31538065204983606,
+            -0.5953745900557197,
+            0.7389615293292365
+          ],
+          [
+            -0.948965242197656,
+            -0.19777272024696582,
+            0.24566424287400776
+          ],
+          [
+            -0.00011581607916002366,
+            -0.7787265557576029,
+            -0.6273634815197141
+          ]
+        ],
+        "stage": "staging",
+        "t": 62.86,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.654486427775255,
+          -1.1717004838553384,
+          1.101677274823016
+        ],
+        "rotation": [
+          [
+            0.4843865754073731,
+            -0.5488894018799076,
+            0.681241565136064
+          ],
+          [
+            -0.8748540652035116,
+            -0.30381770777381684,
+            0.3772600761277996
+          ],
+          [
+            -0.0001008067790700873,
+            -0.7787266689583582,
+            -0.6273633435984385
+          ]
+        ],
+        "stage": "staging",
+        "t": 67.08,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.654486427775255,
+          -1.1717004838553384,
+          1.101677274823016
+        ],
+        "rotation": [
+          [
+            0.4843865754073731,
+            -0.5488894018799076,
+            0.681241565136064
+          ],
+          [
+            -0.8748540652035116,
+            -0.30381770777381684,
+            0.3772600761277996
+          ],
+          [
+            -0.0001008067790700873,
+            -0.7787266689583582,
+            -0.6273633435984385
+          ]
+        ],
+        "stage": "explore",
+        "t": 67.08,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.8612990252652715,
+          -1.9847007809796025
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.6588750718400207,
+          -1.237041742310261,
+          1.1122286538979251
+        ],
+        "rotation": [
+          [
+            -0.10337057217927385,
+            -0.5521747377205207,
+            0.8272953425655222
+          ],
+          [
+            -0.994463888991661,
+            0.041595561158431014,
+            -0.09649550654562825
+          ],
+          [
+            0.018870567000271725,
+            -0.8326901394367477,
+            -0.5534175940335642
+          ]
+        ],
+        "stage": "explore",
+        "t": 68.24,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.601887168756277,
+          -1.1340484729194735,
+          1.1122812388958359
+        ],
+        "rotation": [
+          [
+            0.8975143337044733,
+            -0.25836089688026664,
+            0.35737608727814985
+          ],
+          [
+            -0.4405501186984829,
+            -0.48931603783178995,
+            0.7526522490734687
+          ],
+          [
+            -0.019586059066799003,
+            -0.8329582595087359,
+            -0.5529890814531598
+          ]
+        ],
+        "stage": "explore",
+        "t": 69.4,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.654566072511098,
+          -1.172115811594006,
+          1.101693915089133
+        ],
+        "rotation": [
+          [
+            0.4841712084209412,
+            -0.5490849211054838,
+            0.681237102887673
+          ],
+          [
+            -0.8749731752512306,
+            -0.3034578765831832,
+            0.3772734548446332
+          ],
+          [
+            -0.00042840049658594517,
+            -0.7787291355498457,
+            -0.627360143712369
+          ]
+        ],
+        "stage": "explore",
+        "t": 70.32,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9548611111111112,
+            "desk": [
+              2.149642829953107,
+              -0.6706200181325261,
+              0.7400111000982863,
+              0.6981677437338356,
+              1.1970045281565298
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 24009,
+            "quality": 1.165691854628955,
+            "yaw": -2.6761034846150626
+          },
+          {
+            "confidence": 0.8752486111111112,
+            "desk": [
+              0.927494461582218,
+              1.081362336396494,
+              0.7400111238287794,
+              0.697734851804996,
+              1.1928244384518771
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 1021,
+            "quality": 0.7426989820380973,
+            "yaw": -2.7412398889230194
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              190,
+              155,
+              32,
+              29
+            ],
+            "height": 0.115,
+            "label": "can",
+            "name": "can",
+            "score": 0.5458503365516663,
+            "source": "yolo+rgbd",
+            "xyz": [
+              1.965825050672039,
+              -0.49419441553917653,
+              0.7975111000982863
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              213,
+              182,
+              25,
+              19
+            ],
+            "height": 0.058,
+            "label": "apple",
+            "name": "apple",
+            "score": 0.5581489205360413,
+            "source": "yolo+rgbd",
+            "xyz": [
+              2.2818155689495088,
+              -0.5993548033061998,
+              0.7690111000982863
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              0,
+              210,
+              23,
+              31
+            ],
+            "height": 0.1,
+            "label": "cup",
+            "name": "cup",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              2.084454845431201,
+              -1.0585751274346251,
+              0.7900111000982863
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              310,
+              112,
+              9,
+              16
+            ],
+            "height": 0.148,
+            "label": "bottle",
+            "name": "bottle",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              0.6420207558221851,
+              1.1276114412875669,
+              0.8140111238287794
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              334,
+              120,
+              11,
+              14
+            ],
+            "height": 0.112,
+            "label": "box",
+            "name": "box",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              1.1993920228975,
+              0.9492340674841855,
+              0.7960111238287795
+            ],
+            "yaw": -2.5720349524587762,
+            "yaw_observable": true
+          }
+        ],
+        "origin": [
+          3.5740601695290954,
+          -1.1384108434230298,
+          1.1122255236570728
+        ],
+        "rotation": [
+          [
+            0.9129513206931932,
+            0.24001849749699677,
+            -0.33001667670564594
+          ],
+          [
+            0.40763231403080735,
+            -0.4990255240915029,
+            0.7647283327189401
+          ],
+          [
+            0.01886220036061242,
+            -0.8326852029215394,
+            -0.5534253068238488
+          ]
+        ],
+        "stage": "explore",
+        "t": 78.7,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9954861111111111,
+            "desk": [
+              2.1498463653750726,
+              -0.6701513873796261,
+              0.7400150083595093,
+              0.6973566465826975,
+              1.1977063525670704
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 11325,
+            "quality": 1.2063187997396778,
+            "yaw": -2.6761118817617415
+          },
+          {
+            "confidence": 0.9774305555555556,
+            "desk": [
+              0.9271954427068934,
+              1.0835239974560742,
+              0.7400247571058435,
+              0.6965993995737667,
+              1.1968892420252084
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 2030,
+            "quality": 0.8700330270549238,
+            "yaw": -2.7412303382097702
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              633,
+              146,
+              21,
+              25
+            ],
+            "height": 0.115,
+            "label": "can",
+            "name": "can",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              1.964503379526115,
+              -0.4945938751416695,
+              0.7975150083595093
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              638,
+              171,
+              19,
+              18
+            ],
+            "height": 0.058,
+            "label": "apple",
+            "name": "apple",
+            "score": 0.7156944870948792,
+            "source": "yolo+rgbd",
+            "xyz": [
+              2.2806674642183653,
+              -0.5996494267142055,
+              0.7690150083595093
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              529,
+              155,
+              15,
+              23
+            ],
+            "height": 0.1,
+            "label": "cup",
+            "name": "cup",
+            "score": 0.3295258581638336,
+            "source": "yolo+rgbd",
+            "xyz": [
+              2.0833446373291578,
+              -1.0587409826909384,
+              0.7900150083595093
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              760,
+              115,
+              16,
+              19
+            ],
+            "height": 0.148,
+            "label": "bottle",
+            "name": "bottle",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              0.6398264121718267,
+              1.12628008114491,
+              0.8140247571058434
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              793,
+              126,
+              24,
+              18
+            ],
+            "height": 0.112,
+            "label": "box",
+            "name": "box",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              1.1975958626731438,
+              0.9478509032500281,
+              0.7960247571058435
+            ],
+            "yaw": -2.5729596511392785,
+            "yaw_observable": true
+          }
+        ],
+        "origin": [
+          3.513356510808289,
+          -1.23922498837182,
+          1.1122802137942667
+        ],
+        "rotation": [
+          [
+            -0.06714793248650892,
+            0.5529340526568683,
+            -0.8305149538540763
+          ],
+          [
+            0.997550338797523,
+            0.02084661855890461,
+            -0.06677379770243985
+          ],
+          [
+            -0.019608078124437777,
+            -0.8329641960535343,
+            -0.5529793588961118
+          ]
+        ],
+        "stage": "explore",
+        "t": 79.86,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 1.0,
+            "desk": [
+              2.1492371443807388,
+              -0.6710469708239577,
+              0.7400181967476476,
+              0.6992083445600876,
+              1.1966483911373214
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 10788,
+            "quality": 1.2005217785830349,
+            "yaw": -2.6760968351778547
+          },
+          {
+            "confidence": 0.8371180555555556,
+            "desk": [
+              0.9273373929042651,
+              1.0819891651078437,
+              0.7400415418251777,
+              0.6974648592783417,
+              1.1940141943853648
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 875,
+            "quality": 0.7008958857886423,
+            "yaw": -2.7412478686523163
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              434,
+              110,
+              13,
+              25
+            ],
+            "height": 0.115,
+            "label": "can",
+            "name": "can",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              1.9648951282581053,
+              -0.4939343504413458,
+              0.7975181967476476
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              441,
+              134,
+              15,
+              17
+            ],
+            "height": 0.058,
+            "label": "apple",
+            "name": "apple",
+            "score": 0.3662775158882141,
+            "source": "yolo+rgbd",
+            "xyz": [
+              2.2809829211518555,
+              -0.5991658081766196,
+              0.7690181967476476
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              323,
+              129,
+              24,
+              26
+            ],
+            "height": 0.1,
+            "label": "cup",
+            "name": "cup",
+            "score": 0.20940983295440674,
+            "source": "yolo+rgbd",
+            "xyz": [
+              2.0838627408461434,
+              -1.0583483194209689,
+              0.7900181967476476
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              520,
+              77,
+              7,
+              16
+            ],
+            "height": 0.148,
+            "label": "bottle",
+            "name": "bottle",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              0.640054292217942,
+              1.1277114527603298,
+              0.8140415418251776
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              540,
+              86,
+              9,
+              14
+            ],
+            "height": 0.112,
+            "label": "box",
+            "name": "box",
+            "score": 0.49,
+            "source": "rgbd",
+            "xyz": [
+              1.197744771296211,
+              0.9492000052228908,
+              0.7960415418251777
+            ],
+            "yaw": -2.572235071008749,
+            "yaw_observable": true
+          }
+        ],
+        "origin": [
+          3.5199844809051886,
+          -1.1745664209840427,
+          1.1016915723051153
+        ],
+        "rotation": [
+          [
+            0.515730770141124,
+            0.5373127276544717,
+            -0.6673206166679962
+          ],
+          [
+            0.8567505895204908,
+            -0.32384808698823214,
+            0.40137369608676854
+          ],
+          [
+            -0.0004473096625994261,
+            -0.7787280971267019,
+            -0.6273614194860023
+          ]
+        ],
+        "stage": "explore",
+        "t": 80.78,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          3.27777930306819,
+          -2.5181295836347464
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.5323468155722253,
+          -1.261865890987651,
+          1.1122253067404457
+        ],
+        "rotation": [
+          [
+            -0.8095052837259777,
+            0.3121524926904882,
+            -0.49725447904150594
+          ],
+          [
+            0.5868095270477346,
+            0.4573804112310635,
+            -0.6681749309784958
+          ],
+          [
+            0.0188619878522598,
+            -0.8326848027490464,
+            -0.5534259161667832
+          ]
+        ],
+        "stage": "explore",
+        "t": 89.16,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          3.5344260272348635,
+          -2.4320139487607726
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.6416416666666668,
+            "desk": [
+              4.617952320394463,
+              -4.294363813982141,
+              0.7399849123455617,
+              1.0021685125491118,
+              0.5967729500139611
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 668,
+            "quality": 0.5121506869102401,
+            "yaw": -2.699491190499231
+          }
+        ],
+        "origin": [
+          3.649961996448045,
+          -1.2639456109725185,
+          1.11228007304559
+        ],
+        "rotation": [
+          [
+            -0.8303462427473267,
+            -0.29450644725090436,
+            0.4730656082226309
+          ],
+          [
+            -0.5569026905482931,
+            0.46844065995327444,
+            -0.6858737065689372
+          ],
+          [
+            -0.0196089371325795,
+            -0.8329641652737475,
+            -0.5529793748001273
+          ]
+        ],
+        "stage": "explore",
+        "t": 90.32,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          3.7491940976524436,
+          -2.360833548091759
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.590639443071007,
+          -1.2905365262389688,
+          1.1016913810522997
+        ],
+        "rotation": [
+          [
+            -0.9998326956204779,
+            0.011820773856827903,
+            -0.013958870789381973
+          ],
+          [
+            0.018286062556879576,
+            0.6272505677276483,
+            -0.77860281607602
+          ],
+          [
+            -0.0004479781856472805,
+            -0.7787278051994602,
+            -0.6273617813708263
+          ]
+        ],
+        "stage": "explore",
+        "t": 91.24,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 1.0,
+            "desk": [
+              2.1489529258349087,
+              -0.671160811335136,
+              0.7400239914852962,
+              0.6996759259719564,
+              1.196794314894602
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 15869,
+            "quality": 1.2108159399485323,
+            "yaw": -2.676029669425333
+          },
+          {
+            "confidence": 0.8565486111111111,
+            "desk": [
+              0.9268597361940337,
+              1.0808075394492112,
+              0.7400183808614756,
+              0.6988822388855217,
+              1.1923209968962745
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 885,
+            "quality": 0.7206024684152144,
+            "yaw": -2.741237272323782
+          }
+        ],
+        "origin": [
+          3.5397721178283,
+          -1.1504065949663895,
+          1.1016741025094219
+        ],
+        "rotation": [
+          [
+            0.7530814189139861,
+            0.4126659764157389,
+            -0.5124208898896904
+          ],
+          [
+            0.6579273181600779,
+            -0.47251813830668415,
+            0.5863942811708452
+          ],
+          [
+            -0.0001431963161587324,
+            -0.7787383391615116,
+            -0.6273488492177098
+          ]
+        ],
+        "stage": "local_map",
+        "t": 105.18,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9819444444444444,
+            "desk": [
+              0.9256673013589943,
+              1.0820349174700956,
+              0.7400162451444013,
+              0.7002150830832866,
+              1.1955472961739027
+            ],
+            "faces": 2,
+            "kind": "source",
+            "pixels": 3148,
+            "quality": 0.9448967041985566,
+            "yaw": -2.7410944642409394
+          }
+        ],
+        "origin": [
+          3.0529737318668078,
+          -0.24429834239957166,
+          1.101680471269743
+        ],
+        "rotation": [
+          [
+            0.8737871338744891,
+            0.3050015557241422,
+            -0.37877446545571003
+          ],
+          [
+            0.4863085757450917,
+            -0.5482075308828313,
+            0.6804208052669543
+          ],
+          [
+            -0.00011761031544438325,
+            -0.7787442160871583,
+            -0.6273415593427643
+          ]
+        ],
+        "stage": "local_map",
+        "t": 111.4,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 1.0,
+            "desk": [
+              2.153136671184318,
+              -0.6684592856636828,
+              0.7400295662613322,
+              0.6899086532553356,
+              1.2001406375343844
+            ],
+            "faces": 1,
+            "kind": "source",
+            "pixels": 67849,
+            "quality": 1.24643230503403,
+            "yaw": -2.675853280132607
+          }
+        ],
+        "objects": [
+          {
+            "box": [
+              549,
+              164,
+              30,
+              45
+            ],
+            "height": 0.115,
+            "label": "can",
+            "name": "can",
+            "score": 0.8385209441184998,
+            "source": "yolo+rgbd",
+            "xyz": [
+              1.9651278426088492,
+              -0.4957793514091558,
+              0.7975295662613322
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              467,
+              220,
+              30,
+              35
+            ],
+            "height": 0.058,
+            "label": "apple",
+            "name": "apple",
+            "score": 0.6803646087646484,
+            "source": "yolo+rgbd",
+            "xyz": [
+              2.2812669401119297,
+              -0.6006862113441279,
+              0.7690295662613322
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          },
+          {
+            "box": [
+              370,
+              154,
+              27,
+              36
+            ],
+            "height": 0.1,
+            "label": "cup",
+            "name": "cup",
+            "score": 0.697982132434845,
+            "source": "yolo+rgbd",
+            "xyz": [
+              2.0839186053348,
+              -1.0598930183979056,
+              0.7900295662613323
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          }
+        ],
+        "origin": [
+          2.74909354236062,
+          -0.3707849457802756,
+          1.1016933397479003
+        ],
+        "rotation": [
+          [
+            -0.4482625742627727,
+            0.5609525866058506,
+            -0.6959833763068751
+          ],
+          [
+            0.8939018155546887,
+            0.28090146249060816,
+            -0.34933352618760843
+          ],
+          [
+            -0.0004567968293291598,
+            -0.7787339494017471,
+            -0.6273541482972865
+          ]
+        ],
+        "stage": "survey",
+        "t": 118.22,
+        "target": "apple"
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.3843580615987388,
+          -0.47165219739308384,
+          0.8583307621033158
+        ],
+        "rotation": [
+          [
+            -0.7841985183566476,
+            0.4814674744707632,
+            -0.3914355053313181
+          ],
+          [
+            0.6205098029394123,
+            0.6079502420095485,
+            -0.49534239440676164
+          ],
+          [
+            -0.0005179414360194889,
+            -0.6313363400496419,
+            -0.7755089667240428
+          ]
+        ],
+        "stage": "approach",
+        "t": 126.94,
+        "target": "apple",
+        "xyz": [
+          2.2818067436458307,
+          -0.6008905922901967,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.3840560963987305,
+          -0.47237634081638336,
+          0.8582703983374128
+        ],
+        "rotation": [
+          [
+            -0.7850190498165558,
+            0.48062056871386,
+            -0.39083111487479993
+          ],
+          [
+            0.6194714756222749,
+            0.6086264647484715,
+            -0.49581137269947756
+          ],
+          [
+            -0.0004269841616692936,
+            -0.6313301001353767,
+            -0.7755141019656457
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.04,
+        "target": "apple",
+        "xyz": [
+          2.2818108344487884,
+          -0.6008825063237438,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.3807222223660505,
+          -0.47627443392648644,
+          0.8579309255601156
+        ],
+        "rotation": [
+          [
+            -0.7861789064676679,
+            0.4794706860401735,
+            -0.38991100042633886
+          ],
+          [
+            0.6179988350408204,
+            0.6095348225310868,
+            -0.49653271796547976
+          ],
+          [
+            -0.00040855047651360395,
+            -0.6313280932685976,
+            -0.7755157456405035
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.14,
+        "target": "apple",
+        "xyz": [
+          2.2818086218736213,
+          -0.600883652402691,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.3736639473157983,
+          -0.48473022350677736,
+          0.8571919620779931
+        ],
+        "rotation": [
+          [
+            -0.7876123100779899,
+            0.478061126771216,
+            -0.38874722903687403
+          ],
+          [
+            0.6161709743076332,
+            0.6106412270935194,
+            -0.49744408951610103
+          ],
+          [
+            -0.0004235969714666657,
+            -0.631327847353462,
+            -0.7755159377612104
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.24,
+        "target": "apple",
+        "xyz": [
+          2.28180799482058,
+          -0.6008716103759764,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.363698477549428,
+          -0.49745962993805704,
+          0.8561164233931691
+        ],
+        "rotation": [
+          [
+            -0.7876624114852891,
+            0.47800849258935635,
+            -0.3887104404896149
+          ],
+          [
+            0.6161069316189434,
+            0.6106824880179152,
+            -0.49747276070086444
+          ],
+          [
+            -0.00041754553014797843,
+            -0.6313277911201917,
+            -0.7755159868210522
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.34,
+        "target": "apple",
+        "xyz": [
+          2.281833052209329,
+          -0.6008727255396928,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.3524435890064304,
+          -0.5129317046249127,
+          0.8548436119251767
+        ],
+        "rotation": [
+          [
+            -0.7841651686520118,
+            0.48145438168533816,
+            -0.3915184116091491
+          ],
+          [
+            0.6205520259523769,
+            0.6079722569081768,
+            -0.49526247376151844
+          ],
+          [
+            -0.00041395574968399574,
+            -0.6313251247859277,
+            -0.7755181593326302
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.44,
+        "target": "apple",
+        "xyz": [
+          2.2818562326009766,
+          -0.6008529639375576,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.341590634407771,
+          -0.5287204880013887,
+          0.8535688383565139
+        ],
+        "rotation": [
+          [
+            -0.7757461734076309,
+            0.4895940471049545,
+            -0.3981401053433462
+          ],
+          [
+            0.6310449284818225,
+            0.6014442839169735,
+            -0.48994598843236986
+          ],
+          [
+            -0.0004155487825839009,
+            -0.6313180200049671,
+            -0.7755239422069564
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.54,
+        "target": "apple",
+        "xyz": [
+          2.281866478892902,
+          -0.600841460473797,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.3325612728721916,
+          -0.5422256038409989,
+          0.8524886698570715
+        ],
+        "rotation": [
+          [
+            -0.763406671367516,
+            0.5011316759396003,
+            -0.407525824312444
+          ],
+          [
+            0.6459180124098876,
+            0.5918752742696958,
+            -0.48215514199543
+          ],
+          [
+            -0.0004187553341541501,
+            -0.6313087224790581,
+            -0.7755315090735064
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.64,
+        "target": "apple",
+        "xyz": [
+          2.281891337210199,
+          -0.6008337779462712,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.326411243446557,
+          -0.5514455219828885,
+          0.8517513953623935
+        ],
+        "rotation": [
+          [
+            -0.7512416281390383,
+            0.5120722572683909,
+            -0.41643489225455405
+          ],
+          [
+            0.6600271529077428,
+            0.5824411592283594,
+            -0.474474923954074
+          ],
+          [
+            -0.0004166239385314158,
+            -0.6313036506886208,
+            -0.7755356388017987
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.74,
+        "target": "apple",
+        "xyz": [
+          2.281900359434443,
+          -0.6008264566613548,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.323503646269118,
+          -0.55575825831092,
+          0.851405443143037
+        ],
+        "rotation": [
+          [
+            -0.7441651586770015,
+            0.5182530981666519,
+            -0.42146404692678235
+          ],
+          [
+            0.6679955413399004,
+            0.5769545209323386,
+            -0.4700057845662651
+          ],
+          [
+            -0.00041636672286840575,
+            -0.631298033433024,
+            -0.7755402114799398
+          ]
+        ],
+        "stage": "approach",
+        "t": 127.84,
+        "target": "apple",
+        "xyz": [
+          2.2819016434678234,
+          -0.6008228257622795,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "right_wrist",
+        "cycle": 0,
+        "origin": [
+          2.3230041360610745,
+          -0.5564850074951377,
+          0.851343695722832
+        ],
+        "rotation": [
+          [
+            -0.7428502067380599,
+            0.5193895534395746,
+            -0.4223837853505524
+          ],
+          [
+            0.6694575321602377,
+            0.5759268801555463,
+            -0.4691852953239521
+          ],
+          [
+            -0.00042776529348883966,
+            -0.6313024001951357,
+            -0.7755366506650188
+          ]
+        ],
+        "stage": "before_close",
+        "t": 127.94,
+        "target": "apple",
+        "xyz": [
+          2.281896774998419,
+          -0.6008304223615976,
+          0.7690295662613322
+        ]
+      },
+      {
+        "camera": "head",
+        "cart": [
+          2.929143351882686,
+          -2.6372802534516726
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          2.980639569815103,
+          -0.491040822816468,
+          1.0942970007058617
+        ],
+        "rotation": [
+          [
+            -0.9079077121108269,
+            -0.28211672755186606,
+            0.3100221577970032
+          ],
+          [
+            -0.41917011481041033,
+            0.6109953339151238,
+            -0.6715512763622546
+          ],
+          [
+            3.3756646330932405e-05,
+            -0.7396586063647014,
+            -0.6729822768031238
+          ]
+        ],
+        "stage": "hall",
+        "t": 146.3,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.223793180297927,
+          -2.20093651204712
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.535737727492905,
+          -1.2548801689098903,
+          1.094299926644514
+        ],
+        "rotation": [
+          [
+            -0.9082533375592388,
+            -0.2816132121992394,
+            0.3094670798765681
+          ],
+          [
+            -0.41842068935208215,
+            0.6112201678320528,
+            -0.6718139870213223
+          ],
+          [
+            3.9174384801476044e-05,
+            -0.7396647248248246,
+            -0.67297555179604
+          ]
+        ],
+        "stage": "lounge",
+        "t": 152.52,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.223811753628665,
+          -2.200985350478634
+        ],
+        "cycle": 0,
+        "desks": [],
+        "origin": [
+          3.535737727492905,
+          -1.2548801689098903,
+          1.094299926644514
+        ],
+        "rotation": [
+          [
+            -0.9082533375592388,
+            -0.2816132121992394,
+            0.3094670798765681
+          ],
+          [
+            -0.41842068935208215,
+            0.6112201678320528,
+            -0.6718139870213223
+          ],
+          [
+            3.9174384801476044e-05,
+            -0.7396647248248246,
+            -0.67297555179604
+          ]
+        ],
+        "stage": "traffic",
+        "t": 152.52,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.383264153073588,
+          -2.1462922006304277
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.6467055555555556,
+            "desk": [
+              4.607817224311434,
+              -4.278041818446553,
+              0.7400173815418745,
+              0.9986649174360172,
+              0.5583207461462788
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 672,
+            "quality": 0.5152327395906593,
+            "yaw": -2.6999308627034115
+          }
+        ],
+        "origin": [
+          3.535420409596301,
+          -1.2549889126058682,
+          1.0943100843198388
+        ],
+        "rotation": [
+          [
+            -0.9083992145803742,
+            -0.2810958814937475,
+            0.30950924438053956
+          ],
+          [
+            -0.41810370760393695,
+            0.6114273181910912,
+            -0.6718228369574017
+          ],
+          [
+            -0.00039577468477339754,
+            -0.739690300042459,
+            -0.6729473258625044
+          ]
+        ],
+        "stage": "traffic",
+        "t": 153.32,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.524462020141773,
+          -2.098966940329725
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.6510819444444444,
+            "desk": [
+              4.607756683467597,
+              -4.277986281524643,
+              0.7400172480201433,
+              0.9987643387752683,
+              0.5581297686554437
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 671,
+            "quality": 0.5195874012090188,
+            "yaw": -2.699943766287186
+          }
+        ],
+        "origin": [
+          3.5354225248790256,
+          -1.2549881327820256,
+          1.0943100736287854
+        ],
+        "rotation": [
+          [
+            -0.9083996893079983,
+            -0.2810957964463197,
+            0.3095079283077275
+          ],
+          [
+            -0.41810267708405974,
+            0.6114272649458312,
+            -0.6718235267508891
+          ],
+          [
+            -0.0003948167608277284,
+            -0.7396903763745134,
+            -0.6729472425225144
+          ]
+        ],
+        "stage": "traffic",
+        "t": 154.12,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.717105119750996,
+          -2.033808880664706
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.6836222222222222,
+            "desk": [
+              4.615314015862724,
+              -4.295101468126787,
+              0.7401615086953549,
+              0.9994022782612586,
+              0.5955571617837352
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 842,
+            "quality": 0.5589769867390233,
+            "yaw": -2.6998851449983676
+          }
+        ],
+        "origin": [
+          3.5371014123022633,
+          -1.389521602183331,
+          1.0943595022222525
+        ],
+        "rotation": [
+          [
+            -0.9085407346363633,
+            -0.28107459378963306,
+            0.30911293443078386
+          ],
+          [
+            -0.41779627733162966,
+            0.6113395752567361,
+            -0.6720938880638222
+          ],
+          [
+            -6.44534652447971e-05,
+            -0.7397709080863523,
+            -0.672858825753846
+          ]
+        ],
+        "stage": "crossing",
+        "t": 155.52,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": [
+          4.826102836539392,
+          -1.99599455486251
+        ],
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.8269513888888889,
+            "desk": [
+              4.609958490137017,
+              -4.285013952474077,
+              0.7400443797915421,
+              0.9994490146965288,
+              0.5726663069666348
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 1195,
+            "quality": 0.7317466479697798,
+            "yaw": -2.699807316116147
+          }
+        ],
+        "origin": [
+          3.6113760619783846,
+          -1.7881658207243383,
+          1.094313246828958
+        ],
+        "rotation": [
+          [
+            -0.9084204821811142,
+            -0.28166104944103454,
+            0.30893248579844634
+          ],
+          [
+            -0.41805741248514944,
+            0.6111933941497154,
+            -0.672064457335732
+          ],
+          [
+            0.000476885786940468,
+            -0.739668634035218,
+            -0.6729710873465669
+          ]
+        ],
+        "stage": "crossing",
+        "t": 156.92,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.8961805555555555,
+            "desk": [
+              4.6144234522267125,
+              -4.29605899574761,
+              0.7400310769884417,
+              0.9988426196589186,
+              0.5964611241619335
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 1782,
+            "quality": 0.8350485445367833,
+            "yaw": -2.6998362191998395
+          }
+        ],
+        "origin": [
+          3.689155674260819,
+          -2.1974297032147145,
+          1.094352927574451
+        ],
+        "rotation": [
+          [
+            -0.9083182737180849,
+            -0.2813130087210083,
+            0.30954951906622724
+          ],
+          [
+            -0.41827966360622004,
+            0.6112258841899496,
+            -0.6718966003111505
+          ],
+          [
+            -0.00019142430888193944,
+            -0.7397742288161626,
+            -0.6728551506351019
+          ]
+        ],
+        "stage": "crossing",
+        "t": 158.32,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9006944444444445,
+            "desk": [
+              4.6118033598008585,
+              -4.293754350428625,
+              0.7400396129125015,
+              0.998775838922094,
+              0.5899587991980785
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 2946,
+            "quality": 0.8868730200747633,
+            "yaw": -2.699718183804366
+          }
+        ],
+        "origin": [
+          3.7072210652564705,
+          -2.641864416763456,
+          1.09431129012145
+        ],
+        "rotation": [
+          [
+            -0.9083947471517402,
+            -0.2815240138915383,
+            0.3091330020388041
+          ],
+          [
+            -0.4181135831972365,
+            0.6114240135892642,
+            -0.6718196983956061
+          ],
+          [
+            0.00012203726426983228,
+            -0.7395301922225979,
+            -0.6731233764311815
+          ]
+        ],
+        "stage": "crossing",
+        "t": 159.72,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9368055555555556,
+            "desk": [
+              4.613736492693758,
+              -4.296867644933022,
+              0.7400586006888121,
+              0.9982333700781271,
+              0.59726781453547
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 5791,
+            "quality": 1.0098199538184702,
+            "yaw": -2.6996833771985345
+          }
+        ],
+        "origin": [
+          3.8233957098416953,
+          -3.048497911030185,
+          1.0943007481192237
+        ],
+        "rotation": [
+          [
+            -0.9083160520295382,
+            -0.281519670397045,
+            0.30936810566865597
+          ],
+          [
+            -0.41828452469372157,
+            0.6111902109742344,
+            -0.6719260245079204
+          ],
+          [
+            7.763517834141233e-05,
+            -0.7397250848719475,
+            -0.6729092009951781
+          ]
+        ],
+        "stage": "crossing",
+        "t": 161.12,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9322916666666667,
+            "desk": [
+              4.612293836642975,
+              -4.296698607235655,
+              0.7400287552922298,
+              0.999745129931934,
+              0.5957004325266928
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 10209,
+            "quality": 1.1296132189608108,
+            "yaw": -2.6996603035962665
+          }
+        ],
+        "origin": [
+          3.86495126051642,
+          -3.3543858271447275,
+          1.0942995833711568
+        ],
+        "rotation": [
+          [
+            -0.9083404530434531,
+            -0.2814990433012189,
+            0.3093152275354586
+          ],
+          [
+            -0.41823153550087794,
+            0.6112636553017305,
+            -0.6718921985108506
+          ],
+          [
+            6.385445854616979e-05,
+            -0.7396722465576663,
+            -0.6729672827076683
+          ]
+        ],
+        "stage": "crossing",
+        "t": 162.52,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cart": null,
+        "cycle": 0,
+        "desks": [
+          {
+            "confidence": 0.9322916666666667,
+            "desk": [
+              4.612461765130595,
+              -4.297610828546593,
+              0.7400171200009236,
+              0.9999771891966229,
+              0.597448240210186
+            ],
+            "faces": 1,
+            "kind": "goal",
+            "pixels": 9137,
+            "quality": 1.1027772033407721,
+            "yaw": -2.6996667417354243
+          }
+        ],
+        "origin": [
+          3.841163796244493,
+          -3.363017667985503,
+          1.107560156658994
+        ],
+        "rotation": [
+          [
+            -0.9084929399484925,
+            -0.24528672560617365,
+            0.33834154386528603
+          ],
+          [
+            -0.4179000106203805,
+            0.534013101394934,
+            -0.7349759102596822
+          ],
+          [
+            -0.0003989827432371664,
+            -0.8091133602777576,
+            -0.5876524576931548
+          ]
+        ],
+        "stage": "place_scan",
+        "t": 163.76,
+        "target": "apple"
+      },
+      {
+        "camera": "head",
+        "cycle": 0,
+        "objects": [
+          {
+            "box": [
+              579,
+              286,
+              48,
+              49
+            ],
+            "height": 0.058,
+            "label": "apple",
+            "name": "apple",
+            "score": 0.8533840179443359,
+            "source": "yolo+rgbd",
+            "xyz": [
+              4.331632037183566,
+              -4.1778232175013645,
+              0.7690171200009236
+            ],
+            "yaw": 0.0,
+            "yaw_observable": false
+          }
+        ],
+        "origin": [
+          4.3844405734519665,
+          -3.8201154423469537,
+          1.1016790963074992
+        ],
+        "rotation": [
+          [
+            -0.9045509884601202,
+            -0.2672144378437902,
+            0.3322408064697153
+          ],
+          [
+            -0.42636528022564646,
+            0.5676300070893503,
+            -0.7042789382551842
+          ],
+          [
+            -0.00039635076069548546,
+            -0.7787121543032258,
+            -0.6273812426639032
+          ]
+        ],
+        "stage": "after_release",
+        "t": 176.18,
+        "target": "apple"
+      }
+    ],
+    "odometry": {
+      "absolute_xy_mm_yaw_mrad": [
+        2.2547760737567244,
+        3.2934400141188074,
+        3.072034535627352
+      ],
+      "confirmed_depth_rays": 16001,
+      "contradicted_depth_rays": 445,
+      "double_support_samples": 5962,
+      "final_pose": [
+        4.322168438578175,
+        -3.6875843002889805,
+        17.718964608398323
+      ],
+      "frames": {
+        "head_camera": 42,
+        "left_wrist_camera": 0,
+        "right_wrist_camera": 11
+      },
+      "global_relocalizations": 0,
+      "global_searches": 1,
+      "graph_edges": 34,
+      "graph_history": [
+        {
+          "after": 0.10177991688449704,
+          "before": 0.8043192930646466,
+          "max_shift_mm": 0.5513556029328067,
+          "nodes": 10,
+          "time_s": 36.76,
+          "updated_points": 12371
+        },
+        {
+          "after": 0.483618807650468,
+          "before": 1.6127251313176343,
+          "max_shift_mm": 0.2876659126018912,
+          "nodes": 24,
+          "time_s": 105.18,
+          "updated_points": 2511
+        }
+      ],
+      "graph_nodes": 33,
+      "invalid_frames": 0,
+      "keyframes": 31,
+      "loaded_keyframes": 0,
+      "loop_closures": 11,
+      "map_points": 34940,
+      "map_revisits": 37,
+      "matches": [
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.0052,
+            0.0018,
+            -0.0002
+          ],
+          "gain": 0.1765,
+          "inliers": 177,
+          "loop": false,
+          "reference_s": 0.66,
+          "residual_mm": 0.1409,
+          "time_s": 1.82
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0017,
+            0.0015,
+            0.0002
+          ],
+          "gain": 0.1747,
+          "inliers": 1028,
+          "loop": false,
+          "reference_s": 0.66,
+          "residual_mm": 0.1748,
+          "time_s": 2.98
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.002,
+            0.0013,
+            0.0005
+          ],
+          "gain": 0.1743,
+          "inliers": 1684,
+          "loop": false,
+          "reference_s": 0.66,
+          "residual_mm": 0.1815,
+          "time_s": 3.9
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.1982,
+            0.135,
+            -0.2284
+          ],
+          "gain": 1.0,
+          "inliers": 1081,
+          "loop": true,
+          "reference_s": 2.98,
+          "residual_mm": 0.1612,
+          "time_s": 12.28
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0004,
+            -0.0073,
+            -0.0039
+          ],
+          "gain": 0.1732,
+          "inliers": 1016,
+          "loop": false,
+          "reference_s": 12.28,
+          "residual_mm": 0.1981,
+          "time_s": 13.44
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0062,
+            -0.0019,
+            0.0011
+          ],
+          "gain": 0.1727,
+          "inliers": 3074,
+          "loop": false,
+          "reference_s": 12.28,
+          "residual_mm": 0.2058,
+          "time_s": 14.36
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.2969,
+            0.0858,
+            -0.2446
+          ],
+          "gain": 1.0,
+          "inliers": 1140,
+          "loop": true,
+          "reference_s": 13.44,
+          "residual_mm": 0.1913,
+          "time_s": 22.74
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.009,
+            -1.027,
+            -0.131
+          ],
+          "gain": 1.0,
+          "inliers": 95,
+          "loop": true,
+          "reference_s": 1.82,
+          "residual_mm": 0.2234,
+          "time_s": 23.9
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.0333,
+            0.0348,
+            0.0028
+          ],
+          "gain": 0.1646,
+          "inliers": 2279,
+          "loop": false,
+          "reference_s": 23.9,
+          "residual_mm": 0.3057,
+          "time_s": 24.82
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.2894,
+            -0.5305,
+            -0.3267
+          ],
+          "gain": 1.0,
+          "graph_loop": [
+            1,
+            9
+          ],
+          "inliers": 344,
+          "loop": true,
+          "orb_inliers": 23,
+          "reference_s": 1.82,
+          "residual_mm": 0.2678,
+          "time_s": 36.76
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.0368,
+            -0.0029,
+            -0.0071
+          ],
+          "gain": 0.143,
+          "inliers": 369,
+          "loop": false,
+          "reference_s": 1.82,
+          "residual_mm": 0.5091,
+          "time_s": 43.84
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.0119,
+            0.0006,
+            -0.0158
+          ],
+          "gain": 0.1571,
+          "inliers": 292,
+          "loop": false,
+          "reference_s": 43.84,
+          "residual_mm": 0.3817,
+          "time_s": 51.06
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.002,
+            0.0556,
+            -0.0172
+          ],
+          "gain": 0.1715,
+          "inliers": 1439,
+          "loop": false,
+          "reference_s": 51.06,
+          "residual_mm": 0.2227,
+          "time_s": 55.64
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0048,
+            0.0008,
+            0.0105
+          ],
+          "gain": 0.1728,
+          "inliers": 1597,
+          "loop": false,
+          "reference_s": 55.64,
+          "residual_mm": 0.2039,
+          "time_s": 62.86
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0047,
+            0.0117,
+            0.0157
+          ],
+          "gain": 0.1726,
+          "inliers": 1905,
+          "loop": false,
+          "reference_s": 62.86,
+          "residual_mm": 0.2067,
+          "time_s": 67.08
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0047,
+            0.0043,
+            0.0133
+          ],
+          "gain": 0.1742,
+          "inliers": 2615,
+          "loop": false,
+          "reference_s": 67.08,
+          "residual_mm": 0.182,
+          "time_s": 68.24
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0036,
+            0.0221,
+            0.0021
+          ],
+          "gain": 0.1731,
+          "inliers": 2518,
+          "loop": false,
+          "reference_s": 67.08,
+          "residual_mm": 0.1991,
+          "time_s": 69.4
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0026,
+            0.0136,
+            -0.0037
+          ],
+          "gain": 0.1742,
+          "inliers": 4149,
+          "loop": false,
+          "reference_s": 67.08,
+          "residual_mm": 0.1818,
+          "time_s": 70.32
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.0293,
+            0.2483,
+            -0.3026
+          ],
+          "gain": 1.0,
+          "inliers": 841,
+          "loop": true,
+          "reference_s": 69.4,
+          "residual_mm": 0.1992,
+          "time_s": 78.7
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0153,
+            0.0101,
+            0.003
+          ],
+          "gain": 0.1726,
+          "inliers": 177,
+          "loop": false,
+          "reference_s": 78.7,
+          "residual_mm": 0.2072,
+          "time_s": 79.86
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0137,
+            -0.0018,
+            0.0011
+          ],
+          "gain": 0.1721,
+          "inliers": 1492,
+          "loop": false,
+          "reference_s": 78.7,
+          "residual_mm": 0.2137,
+          "time_s": 80.78
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.1938,
+            -0.3311,
+            -0.3305
+          ],
+          "gain": 1.0,
+          "inliers": 687,
+          "loop": true,
+          "reference_s": 79.86,
+          "residual_mm": 0.2263,
+          "time_s": 89.16
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0399,
+            0.0664,
+            -0.0428
+          ],
+          "gain": 1.0,
+          "inliers": 343,
+          "loop": true,
+          "reference_s": 68.24,
+          "residual_mm": 0.1931,
+          "time_s": 90.32
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.004,
+            -0.0143,
+            0.0049
+          ],
+          "gain": 0.1665,
+          "inliers": 203,
+          "loop": false,
+          "reference_s": 89.16,
+          "residual_mm": 0.2843,
+          "time_s": 91.24
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.2814,
+            0.1734,
+            -0.5826
+          ],
+          "gain": 1.0,
+          "graph_loop": [
+            19,
+            23
+          ],
+          "inliers": 796,
+          "loop": true,
+          "orb_inliers": 51,
+          "reference_s": 80.78,
+          "residual_mm": 0.2218,
+          "time_s": 105.18
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0177,
+            -0.0181,
+            -0.0178
+          ],
+          "gain": 0.1734,
+          "inliers": 1600,
+          "loop": false,
+          "reference_s": 78.7,
+          "residual_mm": 0.195,
+          "time_s": 111.4
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0212,
+            0.0157,
+            -0.0521
+          ],
+          "gain": 0.1705,
+          "inliers": 1160,
+          "loop": false,
+          "reference_s": 111.4,
+          "residual_mm": 0.2363,
+          "time_s": 118.22
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            0.002,
+            0.0117,
+            -0.0918
+          ],
+          "gain": 0.1677,
+          "inliers": 951,
+          "loop": false,
+          "reference_s": 118.22,
+          "residual_mm": 0.2709,
+          "time_s": 146.3
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.5824,
+            0.0708,
+            -0.4468
+          ],
+          "gain": 1.0,
+          "inliers": 142,
+          "loop": true,
+          "reference_s": 91.24,
+          "residual_mm": 0.1736,
+          "time_s": 152.52
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.068,
+            -0.0624,
+            -0.0441
+          ],
+          "gain": 1.0,
+          "inliers": 136,
+          "loop": true,
+          "reference_s": 91.24,
+          "residual_mm": 0.1821,
+          "time_s": 155.52
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0026,
+            -0.0203,
+            -0.0013
+          ],
+          "gain": 0.1674,
+          "inliers": 448,
+          "loop": false,
+          "reference_s": 156.92,
+          "residual_mm": 0.2746,
+          "time_s": 158.32
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0209,
+            -0.0387,
+            -0.0006
+          ],
+          "gain": 0.1698,
+          "inliers": 557,
+          "loop": false,
+          "reference_s": 158.32,
+          "residual_mm": 0.2454,
+          "time_s": 159.72
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0208,
+            -0.0285,
+            -0.008
+          ],
+          "gain": 0.1665,
+          "inliers": 589,
+          "loop": false,
+          "reference_s": 159.72,
+          "residual_mm": 0.2847,
+          "time_s": 161.12
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0077,
+            -0.0131,
+            -0.0068
+          ],
+          "gain": 0.1683,
+          "inliers": 586,
+          "loop": false,
+          "reference_s": 161.12,
+          "residual_mm": 0.2631,
+          "time_s": 162.52
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.0067,
+            -0.0248,
+            0.0013
+          ],
+          "gain": 0.1679,
+          "inliers": 945,
+          "loop": false,
+          "reference_s": 162.52,
+          "residual_mm": 0.2684,
+          "time_s": 163.76
+        },
+        {
+          "applied_xy_mm_yaw_mrad": [
+            -0.014,
+            0.2055,
+            0.109
+          ],
+          "gain": 1.0,
+          "inliers": 245,
+          "loop": true,
+          "reference_s": 162.52,
+          "residual_mm": 0.2911,
+          "time_s": 176.18
+        }
+      ],
+      "no_shared_contact_samples": 0,
+      "occluded_depth_rays": 371,
+      "optimizations": 2,
+      "path_m": 18.671657762274936,
+      "registration_attempts": 37,
+      "registrations": 36,
+      "rejected_proposals": 1,
+      "relocalization_attempts": 1,
+      "relocalizations": [],
+      "samples": 9034,
+      "searches": [
+        {
+          "candidates": 0,
+          "recovered": false,
+          "searched": 25,
+          "time_s": 156.92
+        }
+      ],
+      "stale_surfels_removed": 71,
+      "surfels": 34940,
+      "tracking": true,
+      "verified_loops": 2
+    },
+    "order": [
+      "apple"
+    ],
+    "person_audit": {
+      "contact_steps": 0,
+      "first_s": null,
+      "samples": 90330
+    },
+    "perturbation": {
+      "final_m": -4.127089265964703e-07,
+      "samples": [
+        [
+          137.2,
+          0.0
+        ],
+        [
+          137.4,
+          0.0
+        ],
+        [
+          137.6,
+          0.0
+        ],
+        [
+          137.8,
+          0.0
+        ],
+        [
+          138.0,
+          0.0
+        ],
+        [
+          138.2,
+          0.0
+        ],
+        [
+          138.4,
+          0.0
+        ],
+        [
+          138.6,
+          0.0
+        ],
+        [
+          138.8,
+          0.0
+        ],
+        [
+          139.0,
+          0.0
+        ],
+        [
+          139.2,
+          0.0
+        ],
+        [
+          139.4,
+          0.0
+        ],
+        [
+          139.6,
+          0.0
+        ],
+        [
+          139.8,
+          0.0
+        ],
+        [
+          140.0,
+          0.0
+        ],
+        [
+          140.2,
+          0.0
+        ],
+        [
+          140.4,
+          0.0
+        ],
+        [
+          140.6,
+          0.0
+        ],
+        [
+          140.8,
+          0.0
+        ],
+        [
+          141.0,
+          0.0
+        ],
+        [
+          141.2,
+          0.0
+        ],
+        [
+          141.4,
+          0.0
+        ],
+        [
+          141.6,
+          0.0
+        ],
+        [
+          141.8,
+          0.0
+        ],
+        [
+          142.0,
+          0.0
+        ],
+        [
+          142.2,
+          0.0
+        ],
+        [
+          142.4,
+          0.0
+        ],
+        [
+          142.6,
+          0.0
+        ],
+        [
+          142.8,
+          0.0
+        ],
+        [
+          143.0,
+          0.0
+        ],
+        [
+          143.2,
+          0.0
+        ],
+        [
+          143.4,
+          0.0
+        ],
+        [
+          143.6,
+          0.0
+        ],
+        [
+          143.8,
+          0.0
+        ],
+        [
+          144.0,
+          0.0
+        ],
+        [
+          144.2,
+          0.0
+        ],
+        [
+          144.4,
+          0.0
+        ],
+        [
+          144.6,
+          0.0
+        ],
+        [
+          144.8,
+          0.0
+        ],
+        [
+          145.0,
+          0.0
+        ],
+        [
+          145.2,
+          0.0
+        ],
+        [
+          145.4,
+          0.0
+        ],
+        [
+          145.6,
+          0.0
+        ],
+        [
+          145.8,
+          0.0
+        ],
+        [
+          146.0,
+          0.0
+        ],
+        [
+          146.2,
+          0.0
+        ],
+        [
+          146.4,
+          0.0
+        ],
+        [
+          146.6,
+          0.0
+        ],
+        [
+          146.8,
+          0.0
+        ],
+        [
+          147.0,
+          0.0
+        ],
+        [
+          147.2,
+          0.0
+        ],
+        [
+          147.4,
+          0.0
+        ],
+        [
+          147.6,
+          0.0
+        ],
+        [
+          147.8,
+          0.0
+        ],
+        [
+          148.0,
+          0.0
+        ],
+        [
+          148.2,
+          0.0
+        ],
+        [
+          148.4,
+          0.0
+        ],
+        [
+          148.6,
+          0.0
+        ],
+        [
+          148.8,
+          0.0
+        ],
+        [
+          149.0,
+          0.0
+        ]
+      ],
+      "target_m": 0.0,
+      "trigger": 137.01999999992614
+    },
+    "physical_reason": null,
+    "physical_success": true,
+    "planned_distance_m": 9.995037808334875,
+    "planning_calls": 2,
+    "reason": null,
+    "recoveries": [
+      {
+        "action": "limit_loaded_landing",
+        "first_candidate": [
+          3.1981548667440247,
+          -3.497950883916525
+        ],
+        "measured_clearance_m": 1.1395174417269796,
+        "receiver": [
+          4.607756683467597,
+          -4.277986281524643
+        ],
+        "rejected": {
+          "beyond receiver approach": 2
+        },
+        "t": 154.12
+      }
+    ],
+    "registration": null,
+    "route": [
+      {
+        "end_s": 11.12,
+        "error_m": 0.0007250332291341046,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          0.0,
+          0.0,
+          2.0943951023931953
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.0007870562564735728
+      },
+      {
+        "end_s": 21.58,
+        "error_m": 0.0007416395763962112,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          0.0,
+          0.0,
+          4.1887902047863905
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.0009154823643289234
+      },
+      {
+        "end_s": 32.04,
+        "error_m": 0.00074257088304409,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.0009231744455671098
+      },
+      {
+        "end_s": 36.76,
+        "error_m": 0.0008423178166770701,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          0.0,
+          0.0,
+          -0.7496990507181243
+        ],
+        "steps": 5,
+        "yaw_error_rad": 0.0021060980422289433
+      },
+      {
+        "end_s": 43.84,
+        "error_m": 0.0008524444661791132,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          1.0150000000000006,
+          -0.9450000000000003,
+          -0.7496990507181243
+        ],
+        "steps": 11,
+        "yaw_error_rad": 0.0012836459010774348
+      },
+      {
+        "end_s": 51.06,
+        "error_m": 0.000853067042040055,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          1.9250000000000007,
+          -1.8550000000000004,
+          -0.7853981633974483
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.0012751213684132345
+      },
+      {
+        "end_s": 55.64,
+        "error_m": 0.0007558166155441972,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          1.9250000000000007,
+          -1.8550000000000004,
+          0.3217505543966422
+        ],
+        "steps": 6,
+        "yaw_error_rad": 0.0010362282613489704
+      },
+      {
+        "end_s": 62.86,
+        "error_m": 0.0007871161885366195,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          3.1850000000000005,
+          -1.4350000000000005,
+          0.3217505543966422
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.000985035769718312
+      },
+      {
+        "end_s": 67.08,
+        "error_m": 0.0007709678416952714,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          3.588806000852527,
+          -1.2110134046121186,
+          0.5064357948016847
+        ],
+        "steps": 4,
+        "yaw_error_rad": 0.0007632355686810754
+      },
+      {
+        "end_s": 77.54,
+        "error_m": 0.0007416062401804427,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          3.588806000852527,
+          -1.2110134046121186,
+          2.60083089719488
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.0009152255484932148
+      },
+      {
+        "end_s": 88.0,
+        "error_m": 0.0007425686277603341,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          3.588806000852527,
+          -1.2110134046121186,
+          4.695225999588075
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.0009231569742311763
+      },
+      {
+        "end_s": 98.46,
+        "error_m": 0.0007426455568812422,
+        "loaded": false,
+        "phase": "EXPLORE",
+        "pose": [
+          3.588806000852527,
+          -1.2110134046121186,
+          0.5064357948016847
+        ],
+        "steps": 10,
+        "yaw_error_rad": 0.0009237486857620603
+      },
+      {
+        "end_s": 105.18,
+        "error_m": 0.0007494807542441732,
+        "loaded": false,
+        "phase": "NAV_SOURCE",
+        "pose": [
+          3.588806000852527,
+          -1.2110134046121186,
+          2.289798722446563
+        ],
+        "steps": 9,
+        "yaw_error_rad": 0.0011096625362232437
+      },
+      {
+        "end_s": 111.4,
+        "error_m": 0.0008735680899749672,
+        "loaded": false,
+        "phase": "NAV_SOURCE",
+        "pose": [
+          3.087258899772962,
+          -0.3123997742457856,
+          2.0798632335231377
+        ],
+        "steps": 8,
+        "yaw_error_rad": 0.0014782084098459158
+      },
+      {
+        "end_s": 116.98,
+        "error_m": 0.000741143222441287,
+        "loaded": false,
+        "phase": "NAV_SOURCE",
+        "pose": [
+          2.8208699709185328,
+          -0.33367747293533184,
+          -2.6760968351778547
+        ],
+        "steps": 8,
+        "yaw_error_rad": 0.0007411825091385715
+      },
+      {
+        "end_s": 123.16,
+        "error_m": 0.0005913012127370345,
+        "loaded": false,
+        "phase": "REPOSITION",
+        "pose": [
+          2.7280592643308768,
+          -0.5156120142040352,
+          -2.485853280132607
+        ],
+        "steps": 3,
+        "yaw_error_rad": 0.00069585943996886
+      },
+      {
+        "end_s": 140.72,
+        "error_m": 0.0004623371732163443,
+        "loaded": true,
+        "phase": "NAV_GOAL",
+        "pose": [
+          2.937694906077088,
+          -0.41024548316418363,
+          -2.675853280132607
+        ],
+        "steps": 3,
+        "yaw_error_rad": 0.0012649927336743083
+      },
+      {
+        "end_s": 146.3,
+        "error_m": 0.000499731696493255,
+        "loaded": true,
+        "phase": "NAV_GOAL",
+        "pose": [
+          2.937694906077088,
+          -0.41024548316418363,
+          -1.1376755193183432
+        ],
+        "steps": 8,
+        "yaw_error_rad": 0.0008622246970082514
+      },
+      {
+        "end_s": 152.52,
+        "error_m": 0.0005671340359340751,
+        "loaded": true,
+        "phase": "NAV_GOAL",
+        "pose": [
+          3.4940477359710336,
+          -1.1751766592333963,
+          -1.1376755193183432
+        ],
+        "steps": 8,
+        "yaw_error_rad": 0.0011940114872115437
+      },
+      {
+        "end_s": 163.2,
+        "error_m": 0.0006071310389497808,
+        "loaded": true,
+        "phase": "YIELD",
+        "pose": [
+          3.804570697223457,
+          -3.2933541084191083,
+          -1.1376755193183432
+        ],
+        "steps": 15,
+        "yaw_error_rad": 0.0017407860374856199
+      },
+      {
+        "end_s": 168.98,
+        "error_m": 0.0005319857302995391,
+        "loaded": true,
+        "phase": "ALIGN_TABLE_B",
+        "pose": [
+          4.351266573548882,
+          -3.7455591799006243,
+          -1.1288704149405278
+        ],
+        "steps": 6,
+        "yaw_error_rad": 0.000997188492218637
+      }
+    ],
+    "seed": 736946,
+    "semantic_events": [
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 1.82,
+        "xyz": [
+          2.1471147695956865,
+          -0.6672643466552926,
+          0.7401598872634605
+        ]
+      },
+      {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "t": 1.82,
+        "xyz": [
+          2.085040606796249,
+          -1.0598809778855576,
+          0.7901598872634605
+        ]
+      },
+      {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "t": 1.82,
+        "xyz": [
+          1.9660975869502741,
+          -0.4954587849687555,
+          0.7976598872634605
+        ]
+      },
+      {
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 2.98,
+        "xyz": [
+          0.924781425157828,
+          1.0820327974857378,
+          0.7400814983306712
+        ]
+      },
+      {
+        "id": "box",
+        "kind": "object",
+        "label": "box",
+        "t": 2.98,
+        "xyz": [
+          1.2000843243476924,
+          0.9480622660571465,
+          0.7960814983306712
+        ]
+      },
+      {
+        "id": "bottle",
+        "kind": "object",
+        "label": "bottle",
+        "t": 2.98,
+        "xyz": [
+          0.6424039987600245,
+          1.1262171404859247,
+          0.8140814983306711
+        ]
+      },
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 3.9,
+        "xyz": [
+          2.1463698469428443,
+          -0.6678559681323442,
+          0.7401731559930596
+        ]
+      },
+      {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "t": 3.9,
+        "xyz": [
+          2.085839021352864,
+          -1.0591394779052603,
+          0.7901731559930596
+        ]
+      },
+      {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "t": 3.9,
+        "xyz": [
+          1.9669220644265804,
+          -0.4949222372305284,
+          0.7976731559930595
+        ]
+      },
+      {
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 12.28,
+        "xyz": [
+          0.9254344789106982,
+          1.0822823671376762,
+          0.7400565571610856
+        ]
+      },
+      {
+        "id": "box",
+        "kind": "object",
+        "label": "box",
+        "t": 12.28,
+        "xyz": [
+          1.1994032258985454,
+          0.9486516310470479,
+          0.7960565571610857
+        ]
+      },
+      {
+        "id": "bottle",
+        "kind": "object",
+        "label": "bottle",
+        "t": 12.28,
+        "xyz": [
+          0.6421128237985487,
+          1.126942428070361,
+          0.8140565571610856
+        ]
+      },
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 36.76,
+        "xyz": [
+          2.1474304698869813,
+          -0.6684331426771363,
+          0.7400158712864247
+        ]
+      },
+      {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "t": 36.76,
+        "xyz": [
+          1.9662195050398414,
+          -0.4967539568766892,
+          0.7975158712864246
+        ]
+      },
+      {
+        "id": "apple",
+        "kind": "object",
+        "label": "apple",
+        "t": 36.76,
+        "xyz": [
+          2.2823733765359777,
+          -0.6024158457217349,
+          0.7690158712864247
+        ]
+      },
+      {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "t": 36.76,
+        "xyz": [
+          2.085190600907268,
+          -1.061211278613989,
+          0.7900158712864247
+        ]
+      },
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 78.7,
+        "xyz": [
+          2.149642829953107,
+          -0.6706200181325261,
+          0.7400111000982863
+        ]
+      },
+      {
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 78.7,
+        "xyz": [
+          0.927494461582218,
+          1.081362336396494,
+          0.7400111238287794
+        ]
+      },
+      {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "t": 78.7,
+        "xyz": [
+          1.965825050672039,
+          -0.49419441553917653,
+          0.7975111000982863
+        ]
+      },
+      {
+        "id": "apple",
+        "kind": "object",
+        "label": "apple",
+        "t": 78.7,
+        "xyz": [
+          2.2818155689495088,
+          -0.5993548033061998,
+          0.7690111000982863
+        ]
+      },
+      {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "t": 78.7,
+        "xyz": [
+          2.084454845431201,
+          -1.0585751274346251,
+          0.7900111000982863
+        ]
+      },
+      {
+        "id": "bottle",
+        "kind": "object",
+        "label": "bottle",
+        "t": 78.7,
+        "xyz": [
+          0.6420207558221851,
+          1.1276114412875669,
+          0.8140111238287794
+        ]
+      },
+      {
+        "id": "box",
+        "kind": "object",
+        "label": "box",
+        "t": 78.7,
+        "xyz": [
+          1.1993920228975,
+          0.9492340674841855,
+          0.7960111238287795
+        ]
+      },
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 79.86,
+        "xyz": [
+          2.1498463653750726,
+          -0.6701513873796261,
+          0.7400150083595093
+        ]
+      },
+      {
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 79.86,
+        "xyz": [
+          0.9271954427068934,
+          1.0835239974560742,
+          0.7400247571058435
+        ]
+      },
+      {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "t": 79.86,
+        "xyz": [
+          1.964503379526115,
+          -0.4945938751416695,
+          0.7975150083595093
+        ]
+      },
+      {
+        "id": "apple",
+        "kind": "object",
+        "label": "apple",
+        "t": 79.86,
+        "xyz": [
+          2.2806674642183653,
+          -0.5996494267142055,
+          0.7690150083595093
+        ]
+      },
+      {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "t": 79.86,
+        "xyz": [
+          2.0833446373291578,
+          -1.0587409826909384,
+          0.7900150083595093
+        ]
+      },
+      {
+        "id": "bottle",
+        "kind": "object",
+        "label": "bottle",
+        "t": 79.86,
+        "xyz": [
+          0.6398264121718267,
+          1.12628008114491,
+          0.8140247571058434
+        ]
+      },
+      {
+        "id": "box",
+        "kind": "object",
+        "label": "box",
+        "t": 79.86,
+        "xyz": [
+          1.1975958626731438,
+          0.9478509032500281,
+          0.7960247571058435
+        ]
+      },
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 80.78,
+        "xyz": [
+          2.1492371443807388,
+          -0.6710469708239577,
+          0.7400181967476476
+        ]
+      },
+      {
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 80.78,
+        "xyz": [
+          0.9273373929042651,
+          1.0819891651078437,
+          0.7400415418251777
+        ]
+      },
+      {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "t": 80.78,
+        "xyz": [
+          1.9648951282581053,
+          -0.4939343504413458,
+          0.7975181967476476
+        ]
+      },
+      {
+        "id": "apple",
+        "kind": "object",
+        "label": "apple",
+        "t": 80.78,
+        "xyz": [
+          2.2809829211518555,
+          -0.5991658081766196,
+          0.7690181967476476
+        ]
+      },
+      {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "t": 80.78,
+        "xyz": [
+          2.0838627408461434,
+          -1.0583483194209689,
+          0.7900181967476476
+        ]
+      },
+      {
+        "id": "bottle",
+        "kind": "object",
+        "label": "bottle",
+        "t": 80.78,
+        "xyz": [
+          0.640054292217942,
+          1.1277114527603298,
+          0.8140415418251776
+        ]
+      },
+      {
+        "id": "box",
+        "kind": "object",
+        "label": "box",
+        "t": 80.78,
+        "xyz": [
+          1.197744771296211,
+          0.9492000052228908,
+          0.7960415418251777
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 90.32,
+        "xyz": [
+          4.617952320394463,
+          -4.294363813982141,
+          0.7399849123455617
+        ]
+      },
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 105.18,
+        "xyz": [
+          2.1489529258349087,
+          -0.671160811335136,
+          0.7400239914852962
+        ]
+      },
+      {
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 105.18,
+        "xyz": [
+          0.9268597361940337,
+          1.0808075394492112,
+          0.7400183808614756
+        ]
+      },
+      {
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 111.4,
+        "xyz": [
+          0.9256673013589943,
+          1.0820349174700956,
+          0.7400162451444013
+        ]
+      },
+      {
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 118.22,
+        "xyz": [
+          2.153136671184318,
+          -0.6684592856636828,
+          0.7400295662613322
+        ]
+      },
+      {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "t": 118.22,
+        "xyz": [
+          1.9651278426088492,
+          -0.4957793514091558,
+          0.7975295662613322
+        ]
+      },
+      {
+        "id": "apple",
+        "kind": "object",
+        "label": "apple",
+        "t": 118.22,
+        "xyz": [
+          2.2812669401119297,
+          -0.6006862113441279,
+          0.7690295662613322
+        ]
+      },
+      {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "t": 118.22,
+        "xyz": [
+          2.0839186053348,
+          -1.0598930183979056,
+          0.7900295662613323
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 153.32,
+        "xyz": [
+          4.607817224311434,
+          -4.278041818446553,
+          0.7400173815418745
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 154.12,
+        "xyz": [
+          4.607756683467597,
+          -4.277986281524643,
+          0.7400172480201433
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 155.52,
+        "xyz": [
+          4.615314015862724,
+          -4.295101468126787,
+          0.7401615086953549
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 156.92,
+        "xyz": [
+          4.609958490137017,
+          -4.285013952474077,
+          0.7400443797915421
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 158.32,
+        "xyz": [
+          4.6144234522267125,
+          -4.29605899574761,
+          0.7400310769884417
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 159.72,
+        "xyz": [
+          4.6118033598008585,
+          -4.293754350428625,
+          0.7400396129125015
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 161.12,
+        "xyz": [
+          4.613736492693758,
+          -4.296867644933022,
+          0.7400586006888121
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 162.52,
+        "xyz": [
+          4.612293836642975,
+          -4.296698607235655,
+          0.7400287552922298
+        ]
+      },
+      {
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 163.76,
+        "xyz": [
+          4.612461765130595,
+          -4.297610828546593,
+          0.7400171200009236
+        ]
+      },
+      {
+        "id": "apple",
+        "kind": "object",
+        "label": "apple",
+        "t": 176.18,
+        "xyz": [
+          4.331632037183566,
+          -4.1778232175013645,
+          0.7690171200009236
+        ]
+      }
+    ],
+    "semantic_map": {
+      "apple": {
+        "id": "apple",
+        "kind": "object",
+        "label": "apple",
+        "stage": "after_release",
+        "support": "living_1",
+        "t": 176.18,
+        "verified": true,
+        "xyz": [
+          4.331632037183566,
+          -4.1778232175013645,
+          0.7690171200009236
+        ]
+      },
+      "bottle": {
+        "id": "bottle",
+        "kind": "object",
+        "label": "bottle",
+        "stage": "explore",
+        "support": "kitchen_2",
+        "t": 80.78,
+        "verified": false,
+        "xyz": [
+          0.640054292217942,
+          1.1277114527603298,
+          0.8140415418251776
+        ]
+      },
+      "box": {
+        "id": "box",
+        "kind": "object",
+        "label": "box",
+        "stage": "explore",
+        "support": "kitchen_2",
+        "t": 80.78,
+        "verified": false,
+        "xyz": [
+          1.197744771296211,
+          0.9492000052228908,
+          0.7960415418251777
+        ]
+      },
+      "can": {
+        "id": "can",
+        "kind": "object",
+        "label": "can",
+        "stage": "survey",
+        "support": "kitchen_1",
+        "t": 118.22,
+        "verified": false,
+        "xyz": [
+          1.9651278426088492,
+          -0.4957793514091558,
+          0.7975295662613322
+        ]
+      },
+      "cup": {
+        "id": "cup",
+        "kind": "object",
+        "label": "cup",
+        "stage": "survey",
+        "support": "kitchen_1",
+        "t": 118.22,
+        "verified": false,
+        "xyz": [
+          2.0839186053348,
+          -1.0598930183979056,
+          0.7900295662613323
+        ]
+      },
+      "kitchen_1": {
+        "desk": {
+          "confidence": 1.0,
+          "desk": [
+            2.153136671184318,
+            -0.6684592856636828,
+            0.7400295662613322,
+            0.6899086532553356,
+            1.2001406375343844
+          ],
+          "faces": 1,
+          "kind": "source",
+          "pixels": 67849,
+          "quality": 1.24643230503403,
+          "yaw": -2.675853280132607
+        },
+        "id": "kitchen_1",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 118.22,
+        "xyz": [
+          2.153136671184318,
+          -0.6684592856636828,
+          0.7400295662613322
+        ]
+      },
+      "kitchen_2": {
+        "desk": {
+          "confidence": 0.9819444444444444,
+          "desk": [
+            0.9256673013589943,
+            1.0820349174700956,
+            0.7400162451444013,
+            0.7002150830832866,
+            1.1955472961739027
+          ],
+          "faces": 2,
+          "kind": "source",
+          "pixels": 3148,
+          "quality": 0.9448967041985566,
+          "yaw": -2.7410944642409394
+        },
+        "id": "kitchen_2",
+        "kind": "source",
+        "label": "kitchen",
+        "t": 111.4,
+        "xyz": [
+          0.9256673013589943,
+          1.0820349174700956,
+          0.7400162451444013
+        ]
+      },
+      "living_1": {
+        "desk": {
+          "confidence": 0.9322916666666667,
+          "desk": [
+            4.612461765130595,
+            -4.297610828546593,
+            0.7400171200009236,
+            0.9999771891966229,
+            0.597448240210186
+          ],
+          "faces": 1,
+          "kind": "goal",
+          "pixels": 9137,
+          "quality": 1.1027772033407721,
+          "yaw": -2.6996667417354243
+        },
+        "id": "living_1",
+        "kind": "goal",
+        "label": "living",
+        "t": 163.76,
+        "xyz": [
+          4.612461765130595,
+          -4.297610828546593,
+          0.7400171200009236
+        ]
+      }
+    },
+    "servo": {
+      "attempts": [
+        {
+          "close_error_mm": 1.102207191485105,
+          "close_s": 127.94,
+          "cycle": 0,
+          "label": "apple",
+          "ready": true,
+          "rejected": [],
+          "samples": [
+            {
+              "before": [
+                2.2812669401119297,
+                -0.6006862113441279,
+                0.7690295662613322
+              ],
+              "command": [
+                2.2816771907976943,
+                -0.6008415408631402,
+                0.7690295662613322
+              ],
+              "frame": 29,
+              "gain": 0.76,
+              "innovation_mm": 0.5771996416561793,
+              "joint_goal": [
+                0.1838742892094493,
+                -0.8963449103867597,
+                0.0067008684437755385,
+                -0.17990720107835956,
+                0.8723581756408684
+              ],
+              "measured": [
+                2.2818067436458307,
+                -0.6008905922901967,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 126.94,
+              "tcp": [
+                2.3464613183900367,
+                -0.5196087960711168,
+                0.7830911349284831
+              ]
+            },
+            {
+              "before": [
+                2.2816771907976943,
+                -0.6008415408631402,
+                0.7690295662613322
+              ],
+              "command": [
+                2.281778759972526,
+                -0.6008726746131989,
+                0.7690295662613322
+              ],
+              "frame": 30,
+              "gain": 0.76,
+              "innovation_mm": 0.1397812377976331,
+              "joint_goal": [
+                0.15480958312934828,
+                -0.8980492158233319,
+                0.024822259902583767,
+                -0.1579852397539581,
+                0.8741111251769417
+              ],
+              "measured": [
+                2.2818108344487884,
+                -0.6008825063237438,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.04,
+              "tcp": [
+                2.3462178567457825,
+                -0.5203783335645356,
+                0.783030273987619
+              ]
+            },
+            {
+              "before": [
+                2.281778759972526,
+                -0.6008726746131989,
+                0.7690295662613322
+              ],
+              "command": [
+                2.281801455017358,
+                -0.6008810177332129,
+                0.7690295662613322
+              ],
+              "frame": 31,
+              "gain": 0.76,
+              "innovation_mm": 0.031815797949554185,
+              "joint_goal": [
+                0.09249346118608363,
+                -0.8983711649853356,
+                0.0630183713444907,
+                -0.10970666071217716,
+                0.8763193718448182
+              ],
+              "measured": [
+                2.2818086218736213,
+                -0.600883652402691,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.14,
+              "tcp": [
+                2.3429730615750204,
+                -0.5243462614445304,
+                0.7826906420768088
+              ]
+            },
+            {
+              "before": [
+                2.281801455017358,
+                -0.6008810177332129,
+                0.7690295662613322
+              ],
+              "command": [
+                2.2818064252678067,
+                -0.6008738681417132,
+                0.7690295662613322
+              ],
+              "frame": 32,
+              "gain": 0.76,
+              "innovation_mm": 0.011457198451340626,
+              "joint_goal": [
+                0.0017074909183484338,
+                -0.8909124839774816,
+                0.11683484191298985,
+                -0.036181368533262905,
+                0.8754613307363736
+              ],
+              "measured": [
+                2.28180799482058,
+                -0.6008716103759764,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.24,
+              "tcp": [
+                2.3360274589920644,
+                -0.5328902867251365,
+                0.7819516599955246
+              ]
+            },
+            {
+              "before": [
+                2.2818064252678067,
+                -0.6008738681417132,
+                0.7690295662613322
+              ],
+              "command": [
+                2.281826661743364,
+                -0.6008729997641777,
+                0.7690295662613322
+              ],
+              "frame": 33,
+              "gain": 0.76,
+              "innovation_mm": 0.026651445630784615,
+              "joint_goal": [
+                -0.103489118962081,
+                -0.869752764834478,
+                0.174132516356793,
+                0.056012262970301784,
+                0.8673181421136762
+              ],
+              "measured": [
+                2.281833052209329,
+                -0.6008727255396928,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.34,
+              "tcp": [
+                2.3260655501607346,
+                -0.5456224683499882,
+                0.7808761165605707
+              ]
+            },
+            {
+              "before": [
+                2.281826661743364,
+                -0.6008729997641777,
+                0.7690295662613322
+              ],
+              "command": [
+                2.2818491355951496,
+                -0.6008577725359464,
+                0.7690295662613322
+              ],
+              "frame": 34,
+              "gain": 0.76,
+              "innovation_mm": 0.035719322058350746,
+              "joint_goal": [
+                -0.205259270849272,
+                -0.8347997356522854,
+                0.22011191558401885,
+                0.15591552407366377,
+                0.8495061294524199
+              ],
+              "measured": [
+                2.2818562326009766,
+                -0.6008529639375576,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.44,
+              "tcp": [
+                2.3145388077105684,
+                -0.5608805537429393,
+                0.7796030947607551
+              ]
+            },
+            {
+              "before": [
+                2.2818491355951496,
+                -0.6008577725359464,
+                0.7690295662613322
+              ],
+              "command": [
+                2.2818623165014413,
+                -0.6008453753687129,
+                0.7690295662613322
+              ],
+              "frame": 35,
+              "gain": 0.76,
+              "innovation_mm": 0.02380910221952992,
+              "joint_goal": [
+                -0.28837099301484453,
+                -0.7935656174772833,
+                0.2456886998771371,
+                0.24857504962492946,
+                0.8238997239199429
+              ],
+              "measured": [
+                2.281866478892902,
+                -0.600841460473797,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.54,
+              "tcp": [
+                2.3030447747689613,
+                -0.5761546216144879,
+                0.7783277613235536
+              ]
+            },
+            {
+              "before": [
+                2.2818623165014413,
+                -0.6008453753687129,
+                0.7690295662613322
+              ],
+              "command": [
+                2.281884372240097,
+                -0.6008365613276573,
+                0.7690295662613322
+              ],
+              "frame": 36,
+              "gain": 0.76,
+              "innovation_mm": 0.03125222782616755,
+              "joint_goal": [
+                -0.34350593229784854,
+                -0.7584969027227096,
+                0.25307799817118515,
+                0.3171987716162677,
+                0.7983932935539335
+              ],
+              "measured": [
+                2.281891337210199,
+                -0.6008337779462712,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.64,
+              "tcp": [
+                2.2931067362087583,
+                -0.5889054669728775,
+                0.7772468602385962
+              ]
+            },
+            {
+              "before": [
+                2.281884372240097,
+                -0.6008365613276573,
+                0.7690295662613322
+              ],
+              "command": [
+                2.2818965225078,
+                -0.6008288817812674,
+                0.7690295662613322
+              ],
+              "frame": 37,
+              "gain": 0.76,
+              "innovation_mm": 0.018912817456197897,
+              "joint_goal": [
+                -0.3690446083521401,
+                -0.73980286306904,
+                0.25282433695599843,
+                0.351269288492947,
+                0.7833394796065888
+              ],
+              "measured": [
+                2.281900359434443,
+                -0.6008264566613548,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.74,
+              "tcp": [
+                2.2860941755448874,
+                -0.5973818252157349,
+                0.7765091859243917
+              ]
+            },
+            {
+              "before": [
+                2.2818965225078,
+                -0.6008288817812674,
+                0.7690295662613322
+              ],
+              "command": [
+                2.281900414437418,
+                -0.6008242792068366,
+                0.7690295662613322
+              ],
+              "frame": 38,
+              "gain": 0.76,
+              "innovation_mm": 0.00793092665104669,
+              "joint_goal": [
+                -0.3734003732289771,
+                -0.7364177945810584,
+                0.2524633246178267,
+                0.35725426013061695,
+                0.7804865314448141
+              ],
+              "measured": [
+                2.2819016434678234,
+                -0.6008228257622795,
+                0.7690295662613322
+              ],
+              "stage": "approach",
+              "t": 127.84,
+              "tcp": [
+                2.282699681347577,
+                -0.6012618817423145,
+                0.776162791001479
+              ]
+            },
+            {
+              "before": [
+                2.281900414437418,
+                -0.6008242792068366,
+                0.7690295662613322
+              ],
+              "frame": 39,
+              "innovation_mm": 0.007140298778441795,
+              "measured": [
+                2.281896774998419,
+                -0.6008304223615976,
+                0.7690295662613322
+              ],
+              "stage": "before_close",
+              "t": 127.94,
+              "tcp": [
+                2.2821111273828185,
+                -0.6019091972870803,
+                0.776101388322104
+              ],
+              "tcp_error_mm": 1.102207191485105
+            }
+          ],
+          "side": "right",
+          "start_s": 126.94
+        }
+      ],
+      "block_mm": 2.5,
+      "closures": 1,
+      "convergence_mm": 1.2,
+      "failures": 0,
+      "hz": 10,
+      "ik_hz": 50,
+      "rejected": 0,
+      "retries": 0,
+      "tcp_limit_mm": 5.5,
+      "updates": 10
+    },
+    "settings": {
+      "angles": {
+        "A": 0.14036021858139516,
+        "B": 0.11692387716891178,
+        "C": 0.07525583333132643
+      },
+      "level": 2,
+      "light": 0.9837777154380698,
+      "occlusion": 0.16524996938816913,
+      "occlusion_u": 0.4825049832298412,
+      "sigma_mm": 0.20273011435042015,
+      "speed_scale": 1.1355449758185134
+    },
+    "spawn": {
+      "backoff_m": 0.0,
+      "original": [
+        -0.0005553628072030425,
+        -0.013451627606715946,
+        -0.011940237392173012
+      ],
+      "rejected_contacts": []
+    },
+    "steps": 90330,
+    "success": true,
+    "sweep": {
+      "rejected": 0,
+      "robot_geoms": 40,
+      "samples": 146,
+      "scans": 31,
+      "tests": 7
+    },
+    "timing": {
+      "commits": [
+        {
+          "bound": 0.7857332695446141,
+          "nominal": 0.9771365785093373,
+          "t": 154.1200000000078
+        }
+      ],
+      "discarded": 3
+    },
+    "traffic": [
+      {
+        "amplitude": 1.1204113429531988,
+        "center": -2.820314680171274,
+        "hypotheses": 11,
+        "omega": 0.21799999999999997,
+        "rmse": 5.828991075100523e-06,
+        "samples": 5,
+        "t": 154.1200000000078,
+        "tangent": [
+          -0.9475247351241131,
+          -0.3196824617147141
+        ],
+        "transverse_m": 3.435284031044996,
+        "velocity": -0.17194933022852132
+      }
+    ],
+    "traffic_passes": [
+      {
+        "clearance_m": 0.9771365785093373,
+        "direction": [
+          0.4197054748897816,
+          -0.9076603518649159
+        ],
+        "t": 154.1200000000078,
+        "tangent": [
+          -0.9475247351241131,
+          -0.3196824617147141
+        ]
+      }
+    ],
+    "transfers": [],
+    "views": 53,
+    "visitors": {
+      "kind": "visitor",
+      "observations": [
+        {
+          "loaded": false,
+          "pixels": 84,
+          "residual": 0.0006402818646337322,
+          "t": 0.6600000000000005,
+          "xy": [
+            3.3185021888343633,
+            -2.5043061564088496
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 32,
+          "residual": 0.00028012527626587735,
+          "t": 1.8200000000000014,
+          "xy": [
+            3.5858111431083115,
+            -2.417191523722682
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 60,
+          "residual": 0.0006350183754596506,
+          "t": 3.899999999999792,
+          "xy": [
+            4.083557346228951,
+            -2.2469736312484345
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 70,
+          "residual": 0.000519407145024714,
+          "t": 23.899999999997632,
+          "xy": [
+            2.661246154908268,
+            -2.726768843658301
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 38,
+          "residual": 0.0007866756243843781,
+          "t": 36.75999999999896,
+          "xy": [
+            4.700643920954368,
+            -2.0416805557117303
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 93,
+          "residual": 0.0005299791782769347,
+          "t": 43.84000000000761,
+          "xy": [
+            4.459684713176397,
+            -2.1227414710076316
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 285,
+          "residual": 0.0005339258292799132,
+          "t": 51.06000000001644,
+          "xy": [
+            2.9153960512119093,
+            -2.6411070237893424
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 517,
+          "residual": 0.0006152491421162753,
+          "t": 68.24000000002236,
+          "xy": [
+            4.8612990252652715,
+            -1.9847007809796025
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 542,
+          "residual": 0.0005970031297337919,
+          "t": 89.1599999999736,
+          "xy": [
+            3.27777930306819,
+            -2.5181295836347464
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 695,
+          "residual": 0.0005814871814867895,
+          "t": 90.3199999999709,
+          "xy": [
+            3.5344260272348635,
+            -2.4320139487607726
+          ]
+        },
+        {
+          "loaded": false,
+          "pixels": 274,
+          "residual": 0.0005469029269665748,
+          "t": 91.23999999996876,
+          "xy": [
+            3.7491940976524436,
+            -2.360833548091759
+          ]
+        },
+        {
+          "loaded": true,
+          "pixels": 109,
+          "residual": 0.00057632048043188,
+          "t": 146.29999999997045,
+          "xy": [
+            2.929143351882686,
+            -2.6372802534516726
+          ]
+        },
+        {
+          "loaded": true,
+          "pixels": 195,
+          "residual": 0.0005839509239708995,
+          "t": 152.52000000000015,
+          "xy": [
+            4.223793180297927,
+            -2.20093651204712
+          ]
+        },
+        {
+          "loaded": true,
+          "pixels": 195,
+          "residual": 0.0005965161728637147,
+          "t": 152.52000000000015,
+          "xy": [
+            4.223811753628665,
+            -2.200985350478634
+          ]
+        },
+        {
+          "loaded": true,
+          "pixels": 242,
+          "residual": 0.000550478649025507,
+          "t": 153.32000000000397,
+          "xy": [
+            4.383264153073588,
+            -2.1462922006304277
+          ]
+        },
+        {
+          "loaded": true,
+          "pixels": 284,
+          "residual": 0.0006196145211238152,
+          "t": 154.1200000000078,
+          "xy": [
+            4.524462020141773,
+            -2.098966940329725
+          ]
+        },
+        {
+          "loaded": true,
+          "pixels": 414,
+          "residual": 0.0005840553850763458,
+          "t": 155.52000000001448,
+          "xy": [
+            4.717105119750996,
+            -2.033808880664706
+          ]
+        },
+        {
+          "loaded": true,
+          "pixels": 476,
+          "residual": 0.0005817470487200632,
+          "t": 156.92000000002116,
+          "xy": [
+            4.826102836539392,
+            -1.99599455486251
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "clearance_m": 0.9771365785093373,
+          "end": 163.20000000005115,
+          "loaded": true,
+          "offset_m": 0.3199999999999999,
+          "start": 152.52000000000015,
+          "t": 154.1200000000078,
+          "wait_s": 1.6
+        }
+      ]
+    },
+    "wait_s": 1.6,
+    "warnings": 0,
+    "windows": [
+      {
+        "goal": [
+          1.0150000000000006,
+          -0.9450000000000003,
+          -0.7496990507181243
+        ],
+        "path_m": 4.568261939398889,
+        "predicted_clearance_m": null,
+        "steps": 10,
+        "t": 36.76,
+        "velocity": [
+          0.20300000000000012,
+          -0.18900000000000006,
+          0.0
+        ]
+      },
+      {
+        "goal": [
+          1.9250000000000007,
+          -1.8550000000000004,
+          -0.7853981633974483
+        ],
+        "path_m": 3.269642828899595,
+        "predicted_clearance_m": null,
+        "steps": 9,
+        "t": 43.84,
+        "velocity": [
+          0.20222222222222225,
+          -0.20222222222222225,
+          -0.007933136150960843
+        ]
+      },
+      {
+        "goal": [
+          3.1850000000000005,
+          -1.4350000000000005,
+          0.3217505543966422
+        ],
+        "path_m": 1.9417034365061947,
+        "predicted_clearance_m": null,
+        "steps": 9,
+        "t": 55.64,
+        "velocity": [
+          0.27999999999999997,
+          0.09333333333333332,
+          0.0
+        ]
+      },
+      {
+        "goal": [
+          3.588806000852527,
+          -1.2110134046121186,
+          0.5064357948016847
+        ],
+        "path_m": 0.507733740309495,
+        "predicted_clearance_m": null,
+        "steps": 3,
+        "t": 62.86,
+        "velocity": [
+          0.2692040005683509,
+          0.1493243969252546,
+          0.12312349360336168
+        ]
+      },
+      {
+        "goal": [
+          3.087258899772962,
+          -0.3123997742457856,
+          2.0798632335231377
+        ],
+        "path_m": 1.2648026363316833,
+        "predicted_clearance_m": null,
+        "steps": 7,
+        "t": 105.18,
+        "velocity": [
+          -0.14329917173701848,
+          0.256746751533238,
+          -0.05998156826383573
+        ]
+      },
+      {
+        "goal": [
+          2.8208699709185328,
+          -0.33367747293533184,
+          -2.6760968351778547
+        ],
+        "path_m": 0.26851718156613746,
+        "predicted_clearance_m": null,
+        "steps": 7,
+        "t": 111.4,
+        "velocity": [
+          -0.07611112252983698,
+          -0.006079342482727504,
+          0.4363500681367411
+        ]
+      },
+      {
+        "goal": [
+          3.4940477359710336,
+          -1.1751766592333963,
+          -1.1376755193183432
+        ],
+        "path_m": 0.9961820186570184,
+        "predicted_clearance_m": null,
+        "steps": 7,
+        "t": 146.3,
+        "velocity": [
+          0.15895795139827015,
+          -0.21855176459120362,
+          0.0
+        ]
+      },
+      {
+        "goal": [
+          3.804570697223457,
+          -3.2933541084191083,
+          -1.1376755193183432
+        ],
+        "path_m": 2.1408176512033585,
+        "predicted_clearance_m": 0.9771365785093373,
+        "steps": 14,
+        "t": 154.12,
+        "velocity": [
+          0.04436042303606052,
+          -0.3025967784551017,
+          0.0
+        ]
+      }
+    ]
+  },
+  "sha256": "23f9a6c913a57c1eef60e71687e2cdba7d06718966fa14910ceebd3604358034"
+}

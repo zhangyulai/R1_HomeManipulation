@@ -1,0 +1,15 @@
+# metres. East is +X, north is +Y. Top-facing Z.
+x_limits: [-4.8,5.0]
+y_limits: [-3.5,6.7]
+height: 3.2
+dining_center: [-1.95,-2.10]
+kitchen:
+  fridge_y: -2.92
+  stove_y: -1.38
+  sink_y: 0.58
+  countertop_height: 0.92
+living:
+  coffee_center: [2.82,4.16]
+  sofa_center: [2.95,5.58]
+  screen_center: [3.25,2.38]
+# The robot bases and manipulation tables are added by the shared environment.

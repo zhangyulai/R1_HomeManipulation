@@ -1,0 +1,27 @@
+# CPython 3.10, Linux x86_64
+docstring_parser==0.18.0
+gitdb==4.0.12
+gitpython==3.2.1
+imageio-ffmpeg==0.8.2
+importlib_metadata==9.0.1
+markdown-it-py==4.3.0
+mdurl==0.1.2
+mediapy==1.2.7
+mjlab==1.6.0
+mjviser==0.0.14
+msgspec==0.23.0
+mujoco-warp==3.11.0
+orjson==3.13.0
+prettytable==3.18.0
+psutil==7.2.2
+pyvers==0.2.3
+rich==15.0.0
+rsl-rl-lib==5.4.2
+smmap==5.0.3
+tensordict==0.10.0
+tqdm==4.70.2
+typeguard==4.7.0
+tyro==1.0.17
+viser==1.1.1
+warp-lang==1.19.0
+yourdfpy==0.0.60

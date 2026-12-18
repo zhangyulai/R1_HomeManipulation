@@ -1,0 +1,82 @@
+{
+  "inputs": {
+    "sources": {
+      "v6/crowd_replay.py": "41300c4b74442f318c8876558f8003bb11ba0b9e49ddd786a8dbd489ac7308b0",
+      "v54/people_verify.py": "5da43382d54bdabd6ddc87a6baed313bbb74fec36e4184e8d848622e37782da8",
+      "v6/crowd_blocked.py": "b9a224a41a1ec032c2421413d22c32a2c5cdbade2b0acebe038543e5aef91ecf"
+    },
+    "condition": "06ac3282b60e1002f3edf468f0153105115675c1bed60ff7f1e235b30b3bacaa",
+    "plan": "929f2714cb35436f0ad4ecb4b2349e3a98b26355ce352cf4e9a452cb85256d5b"
+  },
+  "physics": {
+    "chair_contact_steps": 0,
+    "closure_samples": 300,
+    "closure_support_gaps": 0,
+    "final_stand_gaps": 0,
+    "final_stand_samples": 1620,
+    "loaded_lane_samples": 17370,
+    "matching_detection_sets": 0,
+    "matching_rgbd": 0,
+    "minimum_lift_in_lane_m": 0.17676097779967992,
+    "pad_missing_samples": 0,
+    "person_contact_steps": 0,
+    "placement_mm": 1.0691024559310227,
+    "release_samples": 300,
+    "release_table_gaps": 0,
+    "sampled_gap_m": {
+      "can_chair": {
+        "a": "can_collision",
+        "b": "office_back",
+        "min_m": 0.6033367358780551,
+        "time": 95.6399999999585
+      },
+      "can_person": {
+        "a": "can_collision",
+        "b": "violet_visitor_sleeve-1",
+        "min_m": 0.5687265068685119,
+        "time": 62.52000000003044
+      },
+      "robot_seat": {
+        "a": 806,
+        "b": "office_back",
+        "min_m": 0.5062196471954717,
+        "time": 95.6399999999585
+      },
+      "robot_visitors": {
+        "a": 806,
+        "b": "jade_visitor_shirt",
+        "min_m": 0.5311711425075617,
+        "time": 90.95999999996941
+      },
+      "seat_fixed": {
+        "a": "office_back",
+        "b": "table_B",
+        "min_m": 0.19281217969871897,
+        "time": 85.03999999998321
+      },
+      "violet_jade": {
+        "a": "violet_visitor_sleeve1",
+        "b": "jade_visitor_sleeve-1",
+        "min_m": 0.05170897138627223,
+        "time": 64.20000000003178
+      },
+      "visitors_fixed": {
+        "a": "jade_visitor_shoe1",
+        "b": "home_tv_wall",
+        "min_m": 0.22304228326745704,
+        "time": 69.84000000001863
+      },
+      "visitors_seat": {
+        "a": "jade_visitor_arm1",
+        "b": "office_back",
+        "min_m": 0.14755696729797213,
+        "time": 112.27999999991972
+      }
+    },
+    "source_samples": 318,
+    "states": 5625,
+    "steps": 56240,
+    "traffic_frames_rerendered": 0,
+    "warnings": 0
+  }
+}

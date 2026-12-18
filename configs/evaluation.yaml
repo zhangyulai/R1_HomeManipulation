@@ -1,0 +1,7 @@
+first_seed: 4200301
+count: 20
+floor_friction: [0.88,1.12]
+pad_friction: [1.38,1.65]
+table_friction: [0.75,0.90]
+
+can_xy_range_m: [0.010, 0.030]

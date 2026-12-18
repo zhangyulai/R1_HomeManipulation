@@ -1,0 +1,31 @@
+{
+  "source": "polyhaven",
+  "source_id": "ceramic_vase_02",
+  "license": "CC0-1.0",
+  "author": "James Ray Cock",
+  "label": "彩绘陶瓶",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 3999,
+      "sha256": "80911e4293abfb22d5fa34aa3a01323406b49b0c2533d667e64a2eb044e3791d",
+      "offset": [
+        0.0,
+        1e-05,
+        -1e-05
+      ],
+      "half": [
+        0.10926,
+        0.1092,
+        0.15464
+      ],
+      "png": "p0.png"
+    }
+  ],
+  "tris": 3999,
+  "size": [
+    0.2184,
+    0.2184,
+    0.3092
+  ]
+}

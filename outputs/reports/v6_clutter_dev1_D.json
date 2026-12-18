@@ -1,0 +1,305 @@
+{
+  "actions": [],
+  "apartment_start": [
+    0.020000000000004015,
+    0.7600000000000038,
+    -2.353841228350185
+  ],
+  "band": null,
+  "belief_events": [],
+  "carry_m": 0.0,
+  "changes": [],
+  "collision": [
+    [
+      0.66,
+      "EXPLORE",
+      "bottle_collision",
+      "home_dining"
+    ]
+  ],
+  "completed": 0,
+  "crossings": [],
+  "design": "开放式客餐厅",
+  "design_id": 0,
+  "distractors": {
+    "peak_m": {
+      "apple": 6.849997911288149e-05,
+      "bottle": 6.847521027419257e-05,
+      "box": 6.846906541563066e-05,
+      "cup": 6.853147121756713e-05
+    },
+    "poses": 33,
+    "positions": {
+      "apple": [
+        3.312142615082876,
+        1.2211606353596585,
+        0.78405
+      ],
+      "bottle": [
+        3.0776367426512756,
+        1.3291930184449816,
+        0.82905
+      ],
+      "box": [
+        3.2984464721909164,
+        1.4106980081120606,
+        0.81105
+      ],
+      "cup": [
+        3.2193305065952735,
+        1.1443041943928434,
+        0.80505
+      ]
+    }
+  },
+  "dropped": false,
+  "duration_s": 0.68,
+  "events": [
+    {
+      "check": "single reset",
+      "end": 0.0,
+      "ok": true,
+      "start": 0.0,
+      "state": "INIT"
+    },
+    {
+      "check": "free standing",
+      "end": 0.6600000000000005,
+      "ok": true,
+      "start": 0.0,
+      "state": "STAND"
+    },
+    {
+      "end": 0.6800000000000005,
+      "fault": "unexpected environment contact",
+      "ok": false,
+      "start": 0.6600000000000005,
+      "state": "EXPLORE"
+    },
+    {
+      "end": 0.6800000000000005,
+      "ok": false,
+      "state": "FAILURE"
+    }
+  ],
+  "fall": false,
+  "final": [
+    3.220388772652806,
+    1.2935013919661782,
+    0.8124973491260418
+  ],
+  "foreground": [],
+  "found": null,
+  "frame": "current_session",
+  "friction": {
+    "floor": 0.9158427422741955,
+    "pad": 1.6366222665779737,
+    "table": 0.8127803897200354
+  },
+  "furniture": [],
+  "guarded_crossings": [],
+  "hazards": [],
+  "hide_first": 0,
+  "initial": [
+    3.220388716657249,
+    1.2935016480958628,
+    0.81255
+  ],
+  "initial_stance": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "inventory_frames": [],
+  "layout": {
+    "apple": [
+      3.312142615082876,
+      1.2211606353596585,
+      2.353841228350185
+    ],
+    "bottle": [
+      3.0776367426512756,
+      1.3291930184449816,
+      2.353841228350185
+    ],
+    "box": [
+      3.2984464721909164,
+      1.4106980081120606,
+      5.579433881939979
+    ],
+    "can": [
+      3.220388716657249,
+      1.2935016480958628,
+      2.353841228350185
+    ],
+    "cup": [
+      3.2193305065952735,
+      1.1443041943928434,
+      2.353841228350185
+    ]
+  },
+  "legs": [
+    {
+      "index": 0,
+      "label": "can",
+      "start_s": 0.6600000000000005,
+      "target": "can",
+      "visited": []
+    }
+  ],
+  "localization_max_mm": 0.02115181844372543,
+  "localization_rms_mm": 0.020700172527979295,
+  "map_loaded": false,
+  "map_views": 0,
+  "mapped_m2": 0.0,
+  "new_furniture": [],
+  "oblique": [],
+  "observations": [],
+  "odometry": {
+    "absolute_xy_mm_yaw_mrad": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confirmed_depth_rays": 0,
+    "contradicted_depth_rays": 0,
+    "double_support_samples": 34,
+    "final_pose": [
+      -0.04301793857540353,
+      7.434718410778864e-09,
+      3.4978624708048837e-09
+    ],
+    "frames": {
+      "head_camera": 0,
+      "left_wrist_camera": 0,
+      "right_wrist_camera": 0
+    },
+    "global_relocalizations": 0,
+    "global_searches": 0,
+    "graph_edges": 0,
+    "graph_history": [],
+    "graph_nodes": 0,
+    "invalid_frames": 0,
+    "keyframes": 0,
+    "loaded_keyframes": 0,
+    "loop_closures": 0,
+    "map_points": 0,
+    "map_revisits": 0,
+    "matches": [],
+    "no_shared_contact_samples": 0,
+    "occluded_depth_rays": 0,
+    "optimizations": 0,
+    "path_m": 0.00046526265636522566,
+    "registration_attempts": 0,
+    "registrations": 0,
+    "rejected_proposals": 0,
+    "relocalization_attempts": 0,
+    "relocalizations": [],
+    "samples": 35,
+    "searches": [],
+    "stale_surfels_removed": 0,
+    "surfels": 0,
+    "tracking": true,
+    "verified_loops": 0
+  },
+  "order": [
+    "can"
+  ],
+  "pilot": true,
+  "planned_distance_m": 0.0,
+  "planning_calls": 0,
+  "pose_error": null,
+  "previous": null,
+  "queue": [],
+  "reason": "EXPLORE: unexpected environment contact",
+  "recoveries": [],
+  "reference": "map_8510",
+  "reference_files": {
+    "atlas.npz": "d67796e53f4889367287bdf732ba2c5a278a4507aa8caf68760f9cc3dfcae4f1",
+    "map.npz": "a81aed59ad8f8ce6ae842436f8ce0eabd755c0c26b04fed18077249ca97431bc",
+    "places.json": "c383353efc189cfd485b78c7bd12821ea639f426767de2a4a89c26daebbff091",
+    "slam.npz": "448de6873ee2b216d977a1c62f84fc43b38e59f04be7976b1d000b3b8f8e3a9e"
+  },
+  "registration": null,
+  "registration_attempts": [],
+  "route": [],
+  "scenario": "D",
+  "seed": 8510,
+  "semantic_events": [],
+  "semantic_map": {},
+  "servo": {
+    "attempts": [],
+    "block_mm": 2.5,
+    "closures": 0,
+    "convergence_mm": 1.2,
+    "failures": 0,
+    "hz": 10,
+    "ik_hz": 50,
+    "rejected": 0,
+    "retries": 0,
+    "tcp_limit_mm": 5.5,
+    "updates": 0
+  },
+  "settings": {
+    "angles": {
+      "A": 0.028588652737376718,
+      "B": -0.031800679107318576,
+      "C": 0.040813851059788415
+    },
+    "level": 1,
+    "light": 0.8733174356286707,
+    "occlusion": 0.16136445713943665,
+    "occlusion_u": 0.710185315802196,
+    "sigma_mm": 0.7735270714856712,
+    "speed_scale": 1.1417438987944069
+  },
+  "spawn": {
+    "backoff_m": 0.0,
+    "original": [
+      -0.007080746703522801,
+      -0.006501181531347332,
+      0.011278625198666167
+    ],
+    "rejected_contacts": []
+  },
+  "stationary_support": [
+    {
+      "geom": "home_dining",
+      "t": 0.6200000000000004
+    },
+    {
+      "geom": "home_dining",
+      "t": 0.6400000000000005
+    },
+    {
+      "geom": "home_dining",
+      "t": 0.6600000000000005
+    }
+  ],
+  "steps": 340,
+  "stops": [],
+  "success": false,
+  "support_log": [
+    {
+      "end": 0.66,
+      "geoms": [
+        "home_dining"
+      ],
+      "t": 0.02
+    }
+  ],
+  "sweep": {
+    "rejected": 0,
+    "robot_geoms": 40,
+    "samples": 0,
+    "scans": 0,
+    "tests": 0
+  },
+  "traffic": [],
+  "traffic_passes": [],
+  "transfers": [],
+  "views": 0,
+  "wait_s": 0.0,
+  "warnings": 0,
+  "windows": []
+}

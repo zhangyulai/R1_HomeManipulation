@@ -1,0 +1,5 @@
+现代木柜（条案）
+来源：polyhaven / modern_wooden_cabinet
+作者：Patrik Pangerl
+许可：CC0-1.0
+加工：Y-up→Z-up、按材质拆成单网格 OBJ、减面到 12000 面/组、居中

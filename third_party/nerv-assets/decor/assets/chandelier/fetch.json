@@ -1,0 +1,46 @@
+{
+  "source": "polyhaven",
+  "source_id": "Chandelier_02",
+  "license": "CC0-1.0",
+  "author": "Kirill Sannikov",
+  "label": "优雅吊灯",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 12000,
+      "sha256": "8119d2a34d603e1f6cc69a414b9b8f237215c4ad78115de36a83f13ec6254390",
+      "offset": [
+        -2e-05,
+        7e-05,
+        0.0
+      ],
+      "half": [
+        0.3395,
+        0.30938,
+        0.42404
+      ],
+      "png": "p0.png"
+    },
+    {
+      "obj": "p1.obj",
+      "tris": 804,
+      "sha256": "617cec8b7b19cf6a66262ef802e38ed408136208e9625823468a457c20b1c799",
+      "offset": [
+        -0.00021,
+        -0.00018,
+        -0.16447
+      ],
+      "half": [
+        0.27878,
+        0.24928,
+        0.03294
+      ]
+    }
+  ],
+  "tris": 12804,
+  "size": [
+    0.679,
+    0.6191,
+    0.8481
+  ]
+}

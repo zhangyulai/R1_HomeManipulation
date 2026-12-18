@@ -1,0 +1,82 @@
+{
+  "inputs": {
+    "sources": {
+      "v6/crowd_replay.py": "41300c4b74442f318c8876558f8003bb11ba0b9e49ddd786a8dbd489ac7308b0",
+      "v54/people_verify.py": "5da43382d54bdabd6ddc87a6baed313bbb74fec36e4184e8d848622e37782da8",
+      "v6/crowd_blocked.py": "b9a224a41a1ec032c2421413d22c32a2c5cdbade2b0acebe038543e5aef91ecf"
+    },
+    "condition": "f8d4e3f43d45ae127b2713858b4a683999e9c637ded3201a7d105bc82c798687",
+    "plan": "929f2714cb35436f0ad4ecb4b2349e3a98b26355ce352cf4e9a452cb85256d5b"
+  },
+  "physics": {
+    "chair_contact_steps": 0,
+    "closure_samples": 300,
+    "closure_support_gaps": 0,
+    "final_stand_gaps": 0,
+    "final_stand_samples": 1620,
+    "loaded_lane_samples": 16810,
+    "matching_detection_sets": 0,
+    "matching_rgbd": 0,
+    "minimum_lift_in_lane_m": 0.17676603889824538,
+    "pad_missing_samples": 0,
+    "person_contact_steps": 0,
+    "placement_mm": 1.0434492378750129,
+    "release_samples": 300,
+    "release_table_gaps": 0,
+    "sampled_gap_m": {
+      "can_chair": {
+        "a": "can_collision",
+        "b": "office_back",
+        "min_m": 0.5696941611937812,
+        "time": 98.15999999995263
+      },
+      "can_person": {
+        "a": "can_collision",
+        "b": "violet_visitor_sleeve-1",
+        "min_m": 0.5285676939271968,
+        "time": 64.76000000003047
+      },
+      "robot_seat": {
+        "a": 793,
+        "b": "office_back",
+        "min_m": 0.4721639035245581,
+        "time": 98.15999999995263
+      },
+      "robot_visitors": {
+        "a": "left_pad_2",
+        "b": "violet_visitor_sleeve-1",
+        "min_m": 0.5244667103247178,
+        "time": 68.4800000000218
+      },
+      "seat_fixed": {
+        "a": "office_seat",
+        "b": "home_sofa",
+        "min_m": 0.17234235647202,
+        "time": 0.04000000000000002
+      },
+      "violet_jade": {
+        "a": "violet_visitor_sleeve1",
+        "b": "jade_visitor_sleeve-1",
+        "min_m": 0.0750688842573497,
+        "time": 68.56000000002162
+      },
+      "visitors_fixed": {
+        "a": "violet_visitor_thigh-1",
+        "b": 645,
+        "min_m": 0.39379292003345706,
+        "time": 70.48000000001714
+      },
+      "visitors_seat": {
+        "a": "jade_visitor_arm1",
+        "b": "office_back",
+        "min_m": 0.14127423757674262,
+        "time": 72.92000000001146
+      }
+    },
+    "source_samples": 318,
+    "states": 5701,
+    "steps": 57000,
+    "traffic_frames_rerendered": 0,
+    "warnings": 0
+  }
+}

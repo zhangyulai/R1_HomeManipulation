@@ -1,0 +1,540 @@
+{
+  "scope": "Targeted familiar apartment 8510. Independent resets with true five-object clutter on one of four supports. A and C include an opaque, collidable counter divider. D and B have a bottle across the usual camera ray. Same controller, room, start and search order logic. No reference object positions; persist the last verified release measurement only. Not a blind generalization test.",
+  "n": 4,
+  "found": 4,
+  "delivered": 4,
+  "measured_pairs": 4,
+  "hidden_then_detected": 3,
+  "stale": 2,
+  "shifted": 1,
+  "collisions": 0,
+  "falls": 0,
+  "drops": 0,
+  "steps": 365100,
+  "wrist_frames": 44,
+  "plan_sha256": "d47075b32ab05d2403426a5e16a440331c614c0660f5d2b2f4c2905c48a95bc9",
+  "verifier": "fd7125ed02c76dc7cd484c78ce98639056debcb9932413df5fb0b47efcd57980",
+  "rows": [
+    {
+      "key": "A",
+      "seed": 8510,
+      "report_sha256": "f9a3f5eb5452182502531383dbdc7f2c4e85eedbf3661b9824465f655651e224",
+      "sensors_sha256": "8ac752f2b69fee9cc01da3fa8f5f35240b6dc2d45c70cc08fce5c159bdf3b64f",
+      "success": true,
+      "reason": null,
+      "steps": 49800,
+      "duration_s": 99.6,
+      "collision": [],
+      "fall": false,
+      "dropped": false,
+      "initial": {
+        "screen_center": false,
+        "red_pixels": 0,
+        "range_m": 0.9321159311929278
+      },
+      "stops": [
+        {
+          "label": "kitchen",
+          "index": 4,
+          "t": 28.38,
+          "found": true,
+          "route_m": 1.0732513877923413,
+          "screen_center": true,
+          "red_pixels": 1148,
+          "range_m": 0.6108804410008265
+        }
+      ],
+      "servo": {
+        "attempts": 1,
+        "updates": 10,
+        "closures": 1,
+        "rejected": 0,
+        "retries": 0,
+        "max_correction_mm": 0.3514586690974269,
+        "max_tcp_error_mm": 0.6466651411089237
+      },
+      "wrist_replayed": 11,
+      "detected": true,
+      "localization_mm": 0.5899912336555301,
+      "detector": "yolo+rgbd",
+      "detection_s": 28.38,
+      "route_m": 1.0732513877923413,
+      "camera_range_m": 0.6108804410008265,
+      "center_distance_m": 0.840350749232404,
+      "lift_m": 0.10592559188212636,
+      "hold_s": 5.0,
+      "side": "left",
+      "destination": "B",
+      "carry_m": 4.519169960743731,
+      "placement_mm": 0.46152604713928164,
+      "release_pose_error_mm": 1.3665135160834725,
+      "support_s": 7.319999999999993,
+      "crossing_passes": 1,
+      "memory_sha256": "b327ad4f1b91a5000255cb16f408565c0b116565d19e78da7001c1ca94f9c33a",
+      "memory_version": 1,
+      "views": [
+        {
+          "front": {
+            "frame": 3,
+            "found": false,
+            "objects": [
+              "bottle",
+              "cup",
+              "apple"
+            ],
+            "t": 20.2,
+            "screen_center": true,
+            "red_pixels": 0,
+            "range_m": 0.6848224133042958,
+            "rays": 1454,
+            "blocked": 1454,
+            "occluded": 1.0
+          },
+          "side": {
+            "frame": 4,
+            "found": true,
+            "objects": [
+              "bottle",
+              "cup",
+              "can",
+              "apple",
+              "box"
+            ],
+            "t": 28.38,
+            "screen_center": true,
+            "red_pixels": 1148,
+            "range_m": 0.6108804410008265,
+            "rays": 1289,
+            "blocked": 0,
+            "occluded": 0.0
+          },
+          "motion_m": 0.3726563526061385,
+          "foreground": {
+            "points": 1116,
+            "high_return": [
+              -0.1265763203432384,
+              0.749711078712592,
+              0.9600367260976858
+            ],
+            "along": 0.22442305535047646,
+            "extent": 0.3557607008916903,
+            "lateral": 0.3724230553504765
+          },
+          "high_after_move": true
+        }
+      ],
+      "distractors": 4,
+      "neighbor_m": [
+        0.11684177335182827,
+        0.21681328372588252
+      ],
+      "samples": 4980,
+      "max_distractor_motion_mm": 0.0685174197413718
+    },
+    {
+      "key": "C",
+      "seed": 8510,
+      "report_sha256": "e18275d1b7621f780707147885a6b7639f940577f0d6b622598b859f02a453a2",
+      "sensors_sha256": "6083c52074945b81d33a3f7a9768fb298a603260b67bcb323d5c5f3f8c9321fa",
+      "success": true,
+      "reason": null,
+      "steps": 119600,
+      "duration_s": 239.2,
+      "collision": [],
+      "fall": false,
+      "dropped": false,
+      "initial": {
+        "screen_center": false,
+        "red_pixels": 0,
+        "range_m": 3.2901686380594364
+      },
+      "stops": [
+        {
+          "label": "living",
+          "index": 18,
+          "t": 55.04,
+          "found": false,
+          "route_m": 3.6131282675731566,
+          "screen_center": false,
+          "red_pixels": 0,
+          "range_m": 6.347436364264255
+        },
+        {
+          "label": "kitchen",
+          "index": 43,
+          "t": 118.2,
+          "found": false,
+          "route_m": 7.994056673625684,
+          "screen_center": false,
+          "red_pixels": 0,
+          "range_m": 2.6200904636149227
+        },
+        {
+          "label": "kitchen",
+          "index": 49,
+          "t": 160.24,
+          "found": true,
+          "route_m": 10.671482165243566,
+          "screen_center": true,
+          "red_pixels": 1142,
+          "range_m": 0.6106914083846184
+        }
+      ],
+      "servo": {
+        "attempts": 1,
+        "updates": 10,
+        "closures": 1,
+        "rejected": 0,
+        "retries": 0,
+        "max_correction_mm": 0.3900706063768542,
+        "max_tcp_error_mm": 0.527516066689998
+      },
+      "wrist_replayed": 11,
+      "detected": true,
+      "localization_mm": 0.7705904488907634,
+      "detector": "yolo+rgbd",
+      "detection_s": 160.24,
+      "route_m": 10.671482165243566,
+      "camera_range_m": 0.6106914083846184,
+      "center_distance_m": 3.3211452773998946,
+      "lift_m": 0.10594866955674254,
+      "hold_s": 5.0,
+      "side": "right",
+      "recall": "stale",
+      "prior_frame": 18,
+      "bare_samples": 80,
+      "prior_error_m": 6.631725183927406,
+      "destination": "B",
+      "carry_m": 6.315119029607378,
+      "placement_mm": 0.9536798220629866,
+      "release_pose_error_mm": 2.1839488600601715,
+      "support_s": 7.319999999999993,
+      "crossing_passes": 3,
+      "memory_sha256": "2936fac080efa35a3d68f18d62bd90896eeb1500715a1b75d9cc2f6829e5ff38",
+      "memory_version": 2,
+      "views": [
+        {
+          "front": {
+            "frame": 48,
+            "found": false,
+            "objects": [
+              "box",
+              "apple",
+              "cup",
+              "bottle"
+            ],
+            "t": 152.06,
+            "screen_center": true,
+            "red_pixels": 0,
+            "range_m": 0.6860195798604272,
+            "rays": 1460,
+            "blocked": 1460,
+            "occluded": 1.0
+          },
+          "side": {
+            "frame": 49,
+            "found": true,
+            "objects": [
+              "box",
+              "apple",
+              "can",
+              "cup",
+              "bottle"
+            ],
+            "t": 160.24,
+            "screen_center": true,
+            "red_pixels": 1142,
+            "range_m": 0.6106914083846184,
+            "rays": 1291,
+            "blocked": 0,
+            "occluded": 0.0
+          },
+          "motion_m": 0.37536321432878106,
+          "foreground": {
+            "points": 1114,
+            "high_return": [
+              1.7110104067865222,
+              2.7122224535568558,
+              0.9595759293688148
+            ],
+            "along": -0.2257091409965335,
+            "extent": 0.3583721667357268,
+            "lateral": -0.3737091409965335
+          },
+          "high_after_move": true
+        }
+      ],
+      "distractors": 4,
+      "neighbor_m": [
+        0.11684177335182805,
+        0.2168132837258827
+      ],
+      "samples": 11960,
+      "max_distractor_motion_mm": 0.06852789189238599
+    },
+    {
+      "key": "D",
+      "seed": 8510,
+      "report_sha256": "4fdd6287e802da61e32e796e6b15e20e3a7469abce33ef875e8dff487c402504",
+      "sensors_sha256": "12e4fb93e7f797e969d453885d6c0498593ca23c1f211f3da7ca8bb61e057e52",
+      "success": true,
+      "reason": null,
+      "steps": 128800,
+      "duration_s": 257.6,
+      "collision": [],
+      "fall": false,
+      "dropped": false,
+      "initial": {
+        "screen_center": true,
+        "red_pixels": 83,
+        "range_m": 3.3966308963328875
+      },
+      "stops": [
+        {
+          "label": "living",
+          "index": 18,
+          "t": 55.04,
+          "found": false,
+          "route_m": 3.613099999471166,
+          "screen_center": false,
+          "red_pixels": 0,
+          "range_m": 6.071503072233579
+        },
+        {
+          "label": "kitchen",
+          "index": 43,
+          "t": 118.84,
+          "found": false,
+          "route_m": 7.994042840135643,
+          "screen_center": false,
+          "red_pixels": 0,
+          "range_m": 2.997134262138854
+        },
+        {
+          "label": "kitchen",
+          "index": 48,
+          "t": 152.7,
+          "found": false,
+          "route_m": 10.295985543378846,
+          "screen_center": false,
+          "red_pixels": 0,
+          "range_m": 1.7285784089789387
+        },
+        {
+          "label": "dining",
+          "index": 51,
+          "t": 179.28,
+          "found": true,
+          "route_m": 11.66332043854349,
+          "screen_center": true,
+          "red_pixels": 1214,
+          "range_m": 0.6001908057337587
+        }
+      ],
+      "servo": {
+        "attempts": 1,
+        "updates": 10,
+        "closures": 1,
+        "rejected": 0,
+        "retries": 0,
+        "max_correction_mm": 0.27580956975236404,
+        "max_tcp_error_mm": 0.6972444942667
+      },
+      "wrist_replayed": 11,
+      "detected": true,
+      "localization_mm": 2.1740007396420618,
+      "detector": "yolo+rgbd",
+      "detection_s": 179.28,
+      "route_m": 11.66332043854349,
+      "camera_range_m": 0.6001908057337587,
+      "center_distance_m": 3.4704537539157854,
+      "lift_m": 0.10402487491196566,
+      "hold_s": 5.0,
+      "side": "left",
+      "recall": "stale",
+      "prior_frame": 18,
+      "bare_samples": 81,
+      "prior_error_m": 6.523158016515779,
+      "destination": "B",
+      "carry_m": 6.261667257719745,
+      "placement_mm": 0.09802734982861737,
+      "release_pose_error_mm": 2.724709749990252,
+      "support_s": 7.400000000000034,
+      "crossing_passes": 3,
+      "memory_sha256": "d82bb34f9e68af5ab0184cc1166741b6980ebbe2165dcaaab85430420c37f2a9",
+      "memory_version": 3,
+      "views": [
+        {
+          "front": {
+            "frame": 50,
+            "found": true,
+            "objects": [
+              "bottle",
+              "can",
+              "box"
+            ],
+            "t": 171.1,
+            "screen_center": true,
+            "red_pixels": 368,
+            "range_m": 0.6832714680527412,
+            "rays": 1546,
+            "blocked": 1077,
+            "occluded": 0.6966364812419146
+          },
+          "side": {
+            "frame": 51,
+            "found": true,
+            "objects": [
+              "bottle",
+              "can",
+              "box"
+            ],
+            "t": 179.28,
+            "screen_center": true,
+            "red_pixels": 1214,
+            "range_m": 0.6001908057337587,
+            "rays": 1346,
+            "blocked": 0,
+            "occluded": 0.0
+          },
+          "motion_m": 0.3738435087562765,
+          "foreground": {
+            "points": 1005,
+            "high_return": [
+              3.5677023558483265,
+              0.4968737148089232,
+              1.0005295500847793
+            ],
+            "along": 0.22593004038883802,
+            "extent": 0.7222768396650845,
+            "lateral": 0.37393004038883804
+          },
+          "high_after_move": true
+        }
+      ],
+      "distractors": 4,
+      "neighbor_m": [
+        0.11684177335182801,
+        0.14920120642943838
+      ],
+      "samples": 12880,
+      "max_distractor_motion_mm": 0.06853147121756714
+    },
+    {
+      "key": "B",
+      "seed": 8510,
+      "report_sha256": "fdda0613db670975798a0f1abc1426d7c36c88092e5d64266dc70c72b23c6a89",
+      "sensors_sha256": "78e732689809a0ab815c76c3b746115f597d5ce7b91a263a388804de1038b76a",
+      "success": true,
+      "reason": null,
+      "steps": 66900,
+      "duration_s": 133.8,
+      "collision": [],
+      "fall": false,
+      "dropped": false,
+      "initial": {
+        "screen_center": false,
+        "red_pixels": 0,
+        "range_m": 3.547031052774957
+      },
+      "stops": [
+        {
+          "label": "living",
+          "index": 18,
+          "t": 55.04,
+          "found": true,
+          "route_m": 3.6110488593519356,
+          "screen_center": true,
+          "red_pixels": 1179,
+          "range_m": 0.6166217536677681
+        }
+      ],
+      "servo": {
+        "attempts": 1,
+        "updates": 10,
+        "closures": 1,
+        "rejected": 0,
+        "retries": 0,
+        "max_correction_mm": 0.21076942406433796,
+        "max_tcp_error_mm": 2.1299559053970034
+      },
+      "wrist_replayed": 11,
+      "detected": true,
+      "localization_mm": 1.9315300982712635,
+      "detector": "rgbd-cylinder",
+      "detection_s": 55.04,
+      "route_m": 3.6110488593519356,
+      "camera_range_m": 0.6166217536677681,
+      "center_distance_m": 3.483726073655087,
+      "lift_m": 0.1058876477981483,
+      "hold_s": 5.0,
+      "side": "left",
+      "recall": "shifted",
+      "prior_frame": 18,
+      "bare_samples": 77,
+      "prior_error_m": 0.3299438524430995,
+      "destination": "A",
+      "carry_m": 4.076594847866966,
+      "placement_mm": 1.3716059792610835,
+      "release_pose_error_mm": 0.12139380786177223,
+      "support_s": 7.300000000000011,
+      "crossing_passes": 2,
+      "memory_sha256": "9d7a81abd22ca199ca6f50498091ce119fc22e3e35b3f884a679a4ed715ed2fd",
+      "memory_version": 4,
+      "views": [
+        {
+          "front": {
+            "frame": 17,
+            "found": false,
+            "objects": [
+              "bottle"
+            ],
+            "t": 46.36,
+            "screen_center": true,
+            "red_pixels": 406,
+            "range_m": 0.6838409132292004,
+            "rays": 1474,
+            "blocked": 960,
+            "occluded": 0.6512890094979648
+          },
+          "side": {
+            "frame": 18,
+            "found": true,
+            "objects": [
+              "bottle",
+              "box",
+              "can"
+            ],
+            "t": 55.04,
+            "screen_center": true,
+            "red_pixels": 1179,
+            "range_m": 0.6166217536677681,
+            "rays": 1320,
+            "blocked": 0,
+            "occluded": 0.0
+          },
+          "motion_m": 0.4303408267906048,
+          "foreground": {
+            "points": 1123,
+            "high_return": [
+              -1.9780277968879032,
+              -3.1598576192602783,
+              0.9533604876155426
+            ],
+            "along": 0.28194844659618024,
+            "extent": 0.7327885224954123,
+            "lateral": 0.42994844659618026
+          },
+          "high_after_move": true
+        }
+      ],
+      "distractors": 4,
+      "neighbor_m": [
+        0.1168417733518281,
+        0.14920120642943846
+      ],
+      "samples": 6690,
+      "max_distractor_motion_mm": 0.06850309499328204
+    }
+  ]
+}

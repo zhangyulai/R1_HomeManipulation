@@ -1,0 +1,392 @@
+model: Unitree R1 EDU + 2 x Dex1-1
+xml: assets/robots/r1/r1.xml
+joint_order: actuator
+torque_control: controllers/whole_body.py
+gripper_control: controllers/gripper.py
+joints:
+  left_hip_pitch_joint:
+    actuator: left_hip_pitch
+    ctrl: 0
+    qpos: 7
+    qvel: 6
+    type: hinge
+    range:
+    - -2.932153143
+    - 2.548180708
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  left_hip_roll_joint:
+    actuator: left_hip_roll
+    ctrl: 1
+    qpos: 8
+    qvel: 7
+    type: hinge
+    range:
+    - -1.047197551
+    - 1.745329252
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  left_hip_yaw_joint:
+    actuator: left_hip_yaw
+    ctrl: 2
+    qpos: 9
+    qvel: 8
+    type: hinge
+    range:
+    - -2.7402
+    - 2.7402
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  left_knee_joint:
+    actuator: left_knee
+    ctrl: 3
+    qpos: 10
+    qvel: 9
+    type: hinge
+    range:
+    - -0.174532925
+    - 2.42600766
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  left_ankle_pitch_joint:
+    actuator: left_ankle_pitch
+    ctrl: 4
+    qpos: 11
+    qvel: 10
+    type: hinge
+    range:
+    - -0.87266
+    - 0.57596
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 50.0
+    velocity_rad_s: 30.0
+  left_ankle_roll_joint:
+    actuator: left_ankle_roll
+    ctrl: 5
+    qpos: 12
+    qvel: 11
+    type: hinge
+    range:
+    - -0.2618
+    - 0.2618
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 50.0
+    velocity_rad_s: 30.0
+  right_hip_pitch_joint:
+    actuator: right_hip_pitch
+    ctrl: 6
+    qpos: 13
+    qvel: 12
+    type: hinge
+    range:
+    - -2.932153143
+    - 2.548180708
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  right_hip_roll_joint:
+    actuator: right_hip_roll
+    ctrl: 7
+    qpos: 14
+    qvel: 13
+    type: hinge
+    range:
+    - -1.745329252
+    - 1.047197551
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  right_hip_yaw_joint:
+    actuator: right_hip_yaw
+    ctrl: 8
+    qpos: 15
+    qvel: 14
+    type: hinge
+    range:
+    - -2.7402
+    - 2.7402
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  right_knee_joint:
+    actuator: right_knee
+    ctrl: 9
+    qpos: 16
+    qvel: 15
+    type: hinge
+    range:
+    - -0.17453
+    - 2.42600766
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  right_ankle_pitch_joint:
+    actuator: right_ankle_pitch
+    ctrl: 10
+    qpos: 17
+    qvel: 16
+    type: hinge
+    range:
+    - -0.87266
+    - 0.57596
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 50.0
+    velocity_rad_s: 30.0
+  right_ankle_roll_joint:
+    actuator: right_ankle_roll
+    ctrl: 11
+    qpos: 18
+    qvel: 17
+    type: hinge
+    range:
+    - -0.261799388
+    - 0.261799388
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 50.0
+    velocity_rad_s: 30.0
+  waist_roll_joint:
+    actuator: waist_roll
+    ctrl: 12
+    qpos: 19
+    qvel: 18
+    type: hinge
+    range:
+    - -0.5236
+    - 0.5236
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.8
+  waist_yaw_joint:
+    actuator: waist_yaw
+    ctrl: 13
+    qpos: 20
+    qvel: 19
+    type: hinge
+    range:
+    - -2.618
+    - 2.618
+    armature: 0.014
+    damping: 0.15
+    effort_Nm: 60.0
+    velocity_rad_s: 18.7
+  left_shoulder_pitch_joint:
+    actuator: left_shoulder_pitch
+    ctrl: 14
+    qpos: 21
+    qvel: 20
+    type: hinge
+    range:
+    - -3.1416
+    - 2.0944
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 60.0
+    velocity_rad_s: 18.7
+  left_shoulder_roll_joint:
+    actuator: left_shoulder_roll
+    ctrl: 15
+    qpos: 22
+    qvel: 21
+    type: hinge
+    range:
+    - -0.22689
+    - 2.4784
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 60.0
+    velocity_rad_s: 18.7
+  left_shoulder_yaw_joint:
+    actuator: left_shoulder_yaw
+    ctrl: 16
+    qpos: 23
+    qvel: 22
+    type: hinge
+    range:
+    - -1.9199
+    - 1.9199
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 33.0
+    velocity_rad_s: 33.4
+  left_elbow_joint:
+    actuator: left_elbow
+    ctrl: 17
+    qpos: 24
+    qvel: 23
+    type: hinge
+    range:
+    - -0.97564
+    - 2.1852
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 33.0
+    velocity_rad_s: 33.4
+  left_wrist_roll_joint:
+    actuator: left_wrist_roll
+    ctrl: 18
+    qpos: 25
+    qvel: 24
+    type: hinge
+    range:
+    - -1.9199
+    - 1.9199
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 33.0
+    velocity_rad_s: 33.4
+  right_shoulder_pitch_joint:
+    actuator: right_shoulder_pitch
+    ctrl: 19
+    qpos: 28
+    qvel: 27
+    type: hinge
+    range:
+    - -3.1416
+    - 2.0944
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 60.0
+    velocity_rad_s: 18.7
+  right_shoulder_roll_joint:
+    actuator: right_shoulder_roll
+    ctrl: 20
+    qpos: 29
+    qvel: 28
+    type: hinge
+    range:
+    - -2.47849
+    - 0.2268
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 60.0
+    velocity_rad_s: 18.7
+  right_shoulder_yaw_joint:
+    actuator: right_shoulder_yaw
+    ctrl: 21
+    qpos: 30
+    qvel: 29
+    type: hinge
+    range:
+    - -1.9199
+    - 1.9199
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 33.0
+    velocity_rad_s: 33.4
+  right_elbow_joint:
+    actuator: right_elbow
+    ctrl: 22
+    qpos: 31
+    qvel: 30
+    type: hinge
+    range:
+    - -0.97564
+    - 2.1852
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 33.0
+    velocity_rad_s: 33.4
+  right_wrist_roll_joint:
+    actuator: right_wrist_roll
+    ctrl: 23
+    qpos: 32
+    qvel: 31
+    type: hinge
+    range:
+    - -1.9199
+    - 1.9199
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 33.0
+    velocity_rad_s: 33.4
+  head_pitch_joint:
+    actuator: head_pitch
+    ctrl: 24
+    qpos: 35
+    qvel: 34
+    type: hinge
+    range:
+    - -0.62832
+    - 0.62832
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 33.0
+    velocity_rad_s: 33.4
+  head_yaw_joint:
+    actuator: head_yaw
+    ctrl: 25
+    qpos: 36
+    qvel: 35
+    type: hinge
+    range:
+    - -2.0071
+    - 2.0071
+    armature: 0.004
+    damping: 0.08
+    effort_Nm: 0.86
+    velocity_rad_s: 11.0
+  left_finger_1:
+    actuator: left_finger_1
+    ctrl: 26
+    qpos: 26
+    qvel: 25
+    type: slide
+    range:
+    - 0.0
+    - 0.0425
+    armature: 0.004
+    damping: 1.0
+    force_N: 30.0
+  left_finger_2:
+    actuator: left_finger_2
+    ctrl: 27
+    qpos: 27
+    qvel: 26
+    type: slide
+    range:
+    - 0.0
+    - 0.0425
+    armature: 0.004
+    damping: 1.0
+    force_N: 30.0
+  right_finger_1:
+    actuator: right_finger_1
+    ctrl: 28
+    qpos: 33
+    qvel: 32
+    type: slide
+    range:
+    - 0.0
+    - 0.0425
+    armature: 0.004
+    damping: 1.0
+    force_N: 30.0
+  right_finger_2:
+    actuator: right_finger_2
+    ctrl: 29
+    qpos: 34
+    qvel: 33
+    type: slide
+    range:
+    - 0.0
+    - 0.0425
+    armature: 0.004
+    damping: 1.0
+    force_N: 30.0

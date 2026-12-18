@@ -1,0 +1,68 @@
+{
+  "free": [
+    "pelvis",
+    "can",
+    "bottle",
+    "cup",
+    "apple",
+    "box"
+  ],
+  "identical_states": 10217,
+  "images": {
+    "cameras": {
+      "head": 60,
+      "right_wrist": 11
+    },
+    "frames": 71,
+    "ok": true
+  },
+  "inputs": {
+    "outputs/reports/v6_arrival.json": "0e721acdfa093a5e39631b9b9cbee9185421af4103c50037f1bed3b63f64145c",
+    "outputs/sensors/v6_arrival.npz": "229d250f576770ec8e7553ac2c7a58fdfaa6416648dd260b74043e04f955ab61",
+    "outputs/traces/v6_arrival.npz": "0b6cf383c2fef129481b8e93da3ad0841b8f72a6cf5507decc8da16e8578a1a2",
+    "outputs/traces/v6_arrival_controls.npy": "7ee3e4f67acbf816c2e452e8b6cdab42cb92d487c4a6fb38a12a60d99ed36358",
+    "v51/world.py": "7caac7e13bed61933b5f6e2eb7cf4735067a0bdfce569df0dc0dde1b4e94bd1b",
+    "v52/adapt_test.py": "d2a19e7ecedc3eb6b2b42d6826c73edf672bf143f15515b276a43e6247d01d10",
+    "v53/cli.py": "5b8679674dce484f6e07c44d90c154ad8f5811d7fe546f629de6fbf7f54b94c1",
+    "v53/hold.py": "ba33350d52a417cf73c81636fa4d9b33972f20594125084df00814506a12328b",
+    "v53/obstacle.py": "b56f38dd121baead3d99a67b7f4445ea38994deb56b15d895ced41799ebafe3b",
+    "v53/rescue.py": "db40e1fa5d639d0f669f593e2a2ab3efa6aed7530418928eb2663282d41edf1a",
+    "v53/revision.py": "9e1fb578f9219caec8d08bcda03cb4d30e5b96b4dc42747b5f8ed64f7d816d61",
+    "v53/scene.py": "55aae9dd2858dc2ce8f92da76a9c81ef81529a0b3d26ee7a184e85cc3c134a33",
+    "v53/timing.py": "213a7d115825af7e76ec088864bfd0b4e4d85b66534d09702058ad83f67904f0",
+    "v53/traffic.py": "563383bc9b1037c3ade6972544e766f3039f652ae3e0608112865662672ecb16",
+    "v53/traffic_verify.py": "f3688043c52937d9120ed862fd55113c0b062658ef428ccfb452812be65e0a05",
+    "v53/wrist_replay.py": "40f33158b1217ecdb5898ffb6eac17d8e4a2820d82723e8dc5f210f8b61e1ef4",
+    "v53/wrist_verify.py": "ec46aa340526c487112d68eaee1a657acff3cae951b3efd2781c4ff356f58d61",
+    "v54/mission.py": "b37268c6715828b7bc6eddcea9672a70c73778e995b6ca89008b309b8150d960",
+    "v6/audit.py": "322e4c8a1aec8b1ffd4c015b75842bec66499671eb340cf95c277fa4ebbdd446",
+    "v6/capture.py": "9e554228290c764a805390b5bddf8d86b13c18b2d4b9db96590fcbed196e6e66",
+    "v6/house.py": "480d46be95b4647d59becfe6758a8366a319d1faa7c114ec786d0b7f833fd220",
+    "v6/navigator.py": "86e04163f0d8e01db6d860c21a0a453f0aa1a37478475e5a3951ee00f3957f2b",
+    "v6/pinch.py": "d7bbcd28f601f790fbfa67129ec02ec55f12d8d5444716bf6c267c98e1d8536e",
+    "v6/pinch_install.py": "63ebf40de54b26970c73b72cab3efb19f4ce79f15a17c54b0fb96accdeb83c7a",
+    "v6/trial.py": "8228d770135748d380bb0653d0caa80dea2f493edd4a28ffb150b63115ad304b",
+    "whole_table/world.py": "02dfb3ea0ef1228247a40b266da5fce594b8159b82c69572cbfb58e4b4a1eb25"
+  },
+  "ok": true,
+  "rails": [
+    "sweep",
+    "drawer"
+  ],
+  "servo": {
+    "attempts": 1,
+    "closures": 1,
+    "max_correction_mm": 0.2990702333490131,
+    "max_tcp_error_mm": 2.5192261087626155,
+    "rejected": 0,
+    "retries": 0,
+    "updates": 10
+  },
+  "steps": 102160,
+  "wrist": {
+    "fit_frames": 11,
+    "max_error_m": 0.0,
+    "no_fit_frames": 0,
+    "sha256": "229d250f576770ec8e7553ac2c7a58fdfaa6416648dd260b74043e04f955ab61"
+  }
+}

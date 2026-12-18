@@ -1,0 +1,47 @@
+{
+  "source": "polyhaven",
+  "source_id": "modern_arm_chair_01",
+  "license": "CC0-1.0",
+  "author": "Vibrant Nordic",
+  "label": "现代单椅",
+  "parts": [
+    {
+      "obj": "p0.obj",
+      "tris": 5608,
+      "sha256": "a6c07d81ea27c6da0d747616d6beca9c3c905fafe9983d063d56ac8c871dc23f",
+      "offset": [
+        0.0,
+        -0.00753,
+        -0.07671
+      ],
+      "half": [
+        0.41017,
+        0.48575,
+        0.43471
+      ],
+      "png": "p0.png"
+    },
+    {
+      "obj": "p1.obj",
+      "tris": 3308,
+      "sha256": "6440fd610c59e4edb933ffe25e9f7d20da62130e855e549cc6c132d596293a94",
+      "offset": [
+        -0.00165,
+        0.01347,
+        0.17355
+      ],
+      "half": [
+        0.35664,
+        0.47981,
+        0.33787
+      ],
+      "png": "p1.png"
+    }
+  ],
+  "tris": 8916,
+  "size": [
+    0.8203,
+    0.9866,
+    1.0229
+  ]
+}

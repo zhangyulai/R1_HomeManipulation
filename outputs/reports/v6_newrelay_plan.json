@@ -1,0 +1,191 @@
+{
+  "seed": 8510,
+  "random": 160653,
+  "initial_items": [
+    "can",
+    "bottle",
+    "apple",
+    "cup",
+    "box"
+  ],
+  "pose": [
+    0.6600000000000046,
+    4.920000000000007,
+    -0.4169263196262736
+  ],
+  "permutations": [
+    [
+      "box",
+      "bottle",
+      "apple",
+      "can",
+      "cup"
+    ],
+    [
+      "bottle",
+      "box",
+      "cup",
+      "can",
+      "apple"
+    ]
+  ],
+  "transfers": [
+    "box",
+    "bottle",
+    "bottle",
+    "box",
+    "apple",
+    "can",
+    "can",
+    "apple",
+    "cup",
+    "cup",
+    "bottle",
+    "box",
+    "box",
+    "bottle",
+    "cup",
+    "can",
+    "can",
+    "cup",
+    "apple",
+    "apple"
+  ],
+  "reverse": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true
+  ],
+  "scope": "Zero historical grid, atlas or images. Same robot start, schedule, task fixtures and initial object arrangement as the reference run. New envelope and room geometry. Independent test, not pooled with random one-item missions.",
+  "thresholds": {
+    "lift_m": 0.08,
+    "hold_s": 5,
+    "loaded_m": 3,
+    "standing_s": 3,
+    "placement_mm": 30,
+    "closure_gaps": 0,
+    "release_gaps": 0
+  },
+  "code": {
+    "v53/ten.py": "ab81e3d13b4085d4d6a170a6dbf66a8b018214c80a6d21789c4ed138f50ca119",
+    "v53/wrist.py": "0c709cdcd7b1232ce5fee4068b77ffbe221fe87294d5adc6452a9c2d85c80d67",
+    "v53/ten_record.py": "fb23f454184f2c2aa7311712f327a9aaa27791ec04e8923ae2c95a94f1344fb2",
+    "v52/mission.py": "10eaab93f469fe09026d31d61255297c94577168de23e9f88adddda87122f29d",
+    "v52/pilot.py": "f45bf3e33925bd548f467326777edb57fa6ae5ad351c52d6cda86bdd4795c282",
+    "v51/world.py": "7caac7e13bed61933b5f6e2eb7cf4735067a0bdfce569df0dc0dde1b4e94bd1b",
+    "v5/mission.py": "09225bd716751bbe998915ff3bf15de429e5896918bbdbf623c38633c5300bcf",
+    "v5/navigation.py": "a71cb3f41a93cedb174684875842b1ee30f8f4e6475eb9f4f688e9b361fa2201",
+    "field/packing.py": "f24bf5d5907f8a4c61835ceb39128a5eb44163c61953de94f3defab14c2edd29",
+    "field/mission.py": "1b03530cda9b8faf8964f48740108f06d8437e43deb6fea32f01674fd31dbf16",
+    "field/perception.py": "869b39a878b35b0ee82504b8a2fc24cb6aac020277c73e4b67a64fe404abf711",
+    "autonomy/audit.py": "312688fa7a8688d15bf30b965dc6ff4d81f2adc2137c6320daf58824b3992b03",
+    "whole_table/skills.py": "b2aca93cedd8191e425d746166dc742ec2a44bcd36d1569f35bce9d76d29ee20",
+    "simulation/environment.py": "4a32fd57f0ec4ad7172970f0603804b6ce931af8bd910d122033068a4fe86b94",
+    "v53/ten_gentle.py": "2303045d7635007232129d4f35a74b4e05be2fb923a08a013709de6bb1f35632",
+    "v54/twenty.py": "8bed39d6068fae92e15452044f0e9ce258eda8c5501e836448ad34836e54c93e",
+    "v54/twenty_plan.py": "29dd3282578a969270340dc220d53115662e380711bee0613f47ef9e3a9f40ad",
+    "v54/unload_control.py": "cc344f7b6bab1ed15a2173416baa2539e515cfdec60674d3539ff39104db0f16",
+    "v54/unload.py": "f97f176763286bf788bca66c5c8432f3664bf73f4a4f840b7965ac93e0d93989",
+    "controllers/gripper.py": "8401726ead4c30e18c55ab17e7fb3a2e4e1beb109d3a7f3383a888584feb835f",
+    "configs/gripper.yaml": "a3f97cc5464dedd5d132eae46d3636efa782627db5c4d7e7caa547a4722b971b",
+    "controllers/locomotion.py": "eb772b8c09430ec889db65ea3d2b11392bbb6da78a86e9707cab1f29250b24f2",
+    "simulation/tabletop.py": "e16c6cbf91bf888bcfa98d02f6ecd41a5c111c83d051f069d0fad800fc9b686e",
+    "v6/relay.py": "be3926e5b1435cd8f7325986c8c1a2bdbb4ab41fe57f9e4f8f6a70abd6627e77",
+    "v6/relay_plan.py": "09af4100dd76dd4ecfee096464357d435ddce98740195bc204b4492421bac297",
+    "v6/pinch.py": "d7bbcd28f601f790fbfa67129ec02ec55f12d8d5444716bf6c267c98e1d8536e",
+    "v6/newrelay.py": "695740e39b3e34d0809a54d5b70e3962c60a0270c6f91e5b2047194350767069",
+    "v6/house.py": "480d46be95b4647d59becfe6758a8366a319d1faa7c114ec786d0b7f833fd220",
+    "v6/navigator.py": "86e04163f0d8e01db6d860c21a0a453f0aa1a37478475e5a3951ee00f3957f2b",
+    "v6/pinch_install.py": "63ebf40de54b26970c73b72cab3efb19f4ce79f15a17c54b0fb96accdeb83c7a",
+    "v54/cold.py": "ab6400abee8bfe402dd0281df12e304e1ec2339eddd61339f540667580119564",
+    "v54/recenter_policy.py": "fc0ab0e86226a9a0a7ced0f25cebc992f66a80294c8b8316e83ab49d7457c8c2",
+    "v54/recenter_safe.py": "90bc75c550d58a247c17937bab076b7a918de4a2760f7f2ed8201a44ddae48c7",
+    "v51/core.py": "958c63c375691e0e4e1ae2b2785778d5ccbcc5425edf950dc0b40b9403b00f52",
+    "v51/stream.py": "54c05575ba63158d37b6231c9b1a8ad1c32233958ca7cb42347935b9e22b0486",
+    "checkpoints/leg_policy.npz": "c36fa998d78b310c174d6c2d8695241b00cea23fd873b50478596beb2ce6509d",
+    "checkpoints/tabletop_yolo.pt": "8291ff1b510a1e54498af0e9a7eb85e95e99cc7ea3daa4e19d0569165ea6b6ff"
+  },
+  "home": {
+    "axis": 0,
+    "d": 4.675219730786786,
+    "desk_turn": true,
+    "dining_yaw": 90,
+    "e": 3.6772684472149746,
+    "h": 2.2808793449355145,
+    "index": 6,
+    "l": 4.72534754049519,
+    "n": 6.577237943582336,
+    "name": "错层窗湾",
+    "nonce": 613004,
+    "outline": [
+      [
+        -4.675219730786786,
+        -3.5
+      ],
+      [
+        5,
+        -3.5
+      ],
+      [
+        5,
+        2.2808793449355145
+      ],
+      [
+        4.72534754049519,
+        2.2808793449355145
+      ],
+      [
+        4.72534754049519,
+        6.577237943582336
+      ],
+      [
+        -4.675051228900797,
+        6.577237943582336
+      ],
+      [
+        -4.675051228900797,
+        2.56
+      ],
+      [
+        -2.26396857364817,
+        2.56
+      ],
+      [
+        -2.26396857364817,
+        1.41
+      ],
+      [
+        -3.6772684472149746,
+        1.41
+      ],
+      [
+        -3.6772684472149746,
+        -0.62
+      ],
+      [
+        -4.675219730786786,
+        -0.62
+      ]
+    ],
+    "paint": "clay",
+    "s": 4.675051228900797
+  },
+  "schedule": "09af4100dd76dd4ecfee096464357d435ddce98740195bc204b4492421bac297"
+}

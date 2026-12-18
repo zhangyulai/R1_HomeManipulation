@@ -1,0 +1,142 @@
+{
+  "protocol": "e5caf03c90954ce5eb2fbb5dd19551553222575d925c0100c5cef392d77fc446",
+  "rows_digest": "0908f88ef2beebd47bfa0b113edc13f87dbb0e4d73d40745be96baa7f4ad7960",
+  "survey_digest": "6ddea4728a16ae6060117393bd0ccc5582e57800074c93deb64b0f7f16dbf27d",
+  "summary": {
+    "arms": {
+      "left": 51,
+      "right": 45
+    },
+    "by_layout": [
+      [
+        10,
+        10
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "by_object": {
+      "apple": [
+        20,
+        20
+      ],
+      "bottle": [
+        20,
+        20
+      ],
+      "box": [
+        20,
+        20
+      ],
+      "can": [
+        17,
+        20
+      ],
+      "cup": [
+        19,
+        20
+      ]
+    },
+    "carry_m": 496.13327968874944,
+    "closing": {
+      "affected": [],
+      "gaps": 0,
+      "samples": 36900,
+      "windows": 117
+    },
+    "collision": 1,
+    "crossings": 128,
+    "dropped": 0,
+    "empty_returns": 31,
+    "exception": 0,
+    "failures": [
+      [
+        600015,
+        "EXPLORE: no swept staging path"
+      ],
+      [
+        600044,
+        "RETRACT_ARM: unexpected environment contact"
+      ],
+      [
+        600079,
+        "EXPLORE: no swept staging path"
+      ],
+      [
+        600089,
+        "APPROACH_CAN: Retry limit: TCP/vision disagreement before closing"
+      ]
+    ],
+    "fall": 0,
+    "found": 98,
+    "guest_contacts": 0,
+    "monitor": 9278030,
+    "n": 100,
+    "passed": 96,
+    "placement_mm": 1.0939853055535578,
+    "recovery": [
+      20,
+      20
+    ],
+    "release": {
+      "affected": [],
+      "gaps": 0,
+      "samples": 29100,
+      "windows": 97
+    },
+    "steps": 9278030,
+    "warnings": 0
+  },
+  "coverage": {
+    "rates": [
+      1.0,
+      1.0,
+      1.0,
+      0.999635435654393,
+      1.0,
+      0.9993641103904363,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "complete": 10,
+    "over98": 10,
+    "marked": 85807,
+    "total": 85815
+  }
+}

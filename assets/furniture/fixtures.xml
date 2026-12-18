@@ -1,0 +1,367 @@
+<fixtures>
+  <worldbody>
+    <body name="ix_a2_fridge" pos="-10.7 3.799999995 0.9458769999" quat="1 0 0 0">
+      <body name="ix_a2_fridge__root0">
+        <body name="ix_a2_fridge__root1">
+          <body name="ix_a2_fridge__object">
+            <geom type="box" pos="0.4227152699 0.07986227677 4.949999781e-08" size="0.03086257247 0.3437423006 0.93641844" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="9.899999562e-09 0.08000036196 0.9157613643" size="0.4535776552 0.3438803217 0.02065707641" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.0002129390906 0.3255382602 -5.939999737e-08" size="0.4238256687 0.098342066 0.9364185581" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.05826212112 -0.00880898991 5.143049772e-05" size="0.03396619594 0.2473016169 0.8950528834" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.3853484343 -0.0003744674834 -0.1608720031" size="0.01410464761 0.2397918437 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.4229790455 0.08000028276 -0.002811035576" size="0.03059850531 0.3438803217 0.9336074476" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.0001227500946 -0.004950554181 -0.5066086186" size="0.412881905 0.2350736934 0.008456875904" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.09990915218 -0.0003744674834 -0.1608720031" size="0.01655213238 0.2397918437 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.01427128497 -0.0003744674834 -0.1608720031" size="0.01655213238 0.2397918437 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision8" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.3848518207 -0.0003744674834 -0.1608720031" size="0.01655213238 0.2397918437 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision9" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.3831162913 0.02523573248 0.1919332715" size="0.01117104726 0.2141816411 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision10" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.01427128497 0.01826687529 0.1919332715" size="0.01655213238 0.2211504972 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision11" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.09990915218 0.01826687529 0.1919332715" size="0.01655213238 0.2211504972 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision12" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.3853484343 0.01826687529 0.1919332715" size="0.01410464761 0.2211504972 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision13" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.3853484343 0.01490966664 0.5349384078" size="0.01410464761 0.2245077028 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision14" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.09990915218 0.01490961714 0.5349384078" size="0.01655213238 0.2245077618 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision15" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.01427128497 0.01490964684 0.5349384078" size="0.01655213238 0.2245077323 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision16" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.3817184015 0.01490958744 0.5349384078" size="0.01031985749 0.2245077913 0.008178141426" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision17" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="9.899999562e-09 0.08000036196 -0.9157099635" size="0.4535776552 0.3438803217 0.02070843786" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision18" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.2125235579 -0.007268203478 -0.1463242606" size="0.1882276544 0.2373913298 0.006048621705" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision19" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.2125235876 0.01827109269 0.2076602623" size="0.1882276544 0.2118520408 0.006003997377" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision20" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.2130262502 0.01827108279 0.5493856059" size="0.1864268301 0.2118520555 0.005867451486" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision21" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.1603882594 -0.007268203478 -0.146123845" size="0.2526163883 0.2373913298 0.004388369686" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision22" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.1603882396 0.01827109269 0.206803447" size="0.2526163883 0.2118520408 0.004388375219" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision23" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.159885577 0.01827108279 0.5497209486" size="0.250815564 0.2118520555 0.00438837568" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__object__collision24" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom name="dg_a2_fridge_0" type="mesh" mesh="home_rc_fridge_0_1000" group="2" contype="0" conaffinity="0" density="0" />
+            <body name="ix_a2_fridge__freezer_door">
+              <joint axis="0.0 0.0 -1.0" pos="-0.4097308166 -0.3466074987 0.001705354125" limited="true" name="ix_a2_fridge__freezer_door_joint" range="0 1.570796327" type="hinge" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="-0.3714735652 -0.223176888 -0.04236427613" size="0.005249933908 0.03403963952 0.04467003066" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2621835694 -0.1960958946 -0.04039376041" size="0.1064884682 0.002212516924 0.03891337334" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.1511402936 -0.2225750869 -0.04205492094" size="0.006079601218 0.03343783667 0.04459492747" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2565032269 -0.2233430694 -0.08203305957" size="0.1104495898 0.03361363065 0.004599708972" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2285147599 -0.3400680738 0.5858922206" size="0.170142523 0.02929424939 0.3485714755" quat="0.9999542236328125 0.0 -0.0 -0.00956775899976492" density="450" name="ix_a2_fridge__freezer_door__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.3855408606 -0.3377115076 0.006050859932" size="0.004963886975 0.02461252215 0.9284128619" quat="0.972369909286499 0.0 -0.0 -0.2334454208612442" density="450" name="ix_a2_fridge__freezer_door__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.266467121 -0.3525644472 0.2486678029" size="0.04264572234 0.03408939483 0.03497687304" quat="0.9998664259910583 0.0 -0.0 -0.016344254836440086" density="450" name="ix_a2_fridge__freezer_door__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2680917505 -0.3509915452 0.3480459191" size="0.1183053304 0.0335504767 0.07607063613" quat="0.9998664259910583 0.0 -0.0 -0.016344254836440086" density="450" name="ix_a2_fridge__freezer_door__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2488505173 -0.2675894444 0.6500344959" size="0.1301894108 0.05032183708 0.2440026824" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision8" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2538128723 -0.2814156847 0.1246949594" size="0.1370487175 0.02624796567 0.2594283996" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision9" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.09447982412 -0.3438801478 -0.3148063439" size="0.03599471231 0.02929424939 0.6080219739" quat="0.9996857047080994 0.0 -0.0 -0.02506900392472744" density="450" name="ix_a2_fridge__freezer_door__collision10" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.1313914775 -0.3397551546 0.006050859932" size="0.017112679 0.03120461579 0.9284128619" quat="0.972369909286499 0.0 0.0 0.23344537615776062" density="450" name="ix_a2_fridge__freezer_door__collision11" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2285895643 -0.3397572831 -0.4842853769" size="0.170142523 0.02669006913 0.4385429731" quat="0.9996857047080994 0.0 -0.0 -0.02506900392472744" density="450" name="ix_a2_fridge__freezer_door__collision12" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.09438433862 -0.3922801764 0.545997628" size="0.009721771253 0.01901899963 0.02235013444" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision13" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.09438433862 -0.3922801764 -0.3109308108" size="0.009721771253 0.01901899963 0.02235013444" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision14" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.09445496522 -0.4174795957 0.1271739391" size="0.01605114387 0.007053428832 0.5453016785" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_door__collision15" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2280184828 -0.3140592701 0.01236226805" size="0.1667121173 0.006204111199 0.9164626181" quat="0.9996857047080994 0.0 -0.0 -0.02506900392472744" density="450" name="ix_a2_fridge__freezer_door__collision16" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_fridge_1" type="mesh" mesh="home_rc_fridge_1_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_fridge__freezer_drawer0">
+              <joint axis="0.0 -1.0 0.0" pos="-0.2303281626 -0.01688021205 -0.7476199697" limited="true" name="ix_a2_fridge__freezer_drawer0_joint" range="0 0.3761999834" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="-0.23002746 -0.005860859141 -0.8751701187" size="0.1200276217 0.1649925183 0.002630788521" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.1163324496 -0.007525583667 -0.7419782768" size="0.002561708818 0.1666572098 0.1305678329" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.3459989061 -0.005860839341 -0.7419782174" size="0.004043002979 0.1649923855 0.1305675969" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2300274006 0.1564262202 -0.7428225091" size="0.1200271496 0.002698752132 0.1297230954" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2303281626 -0.1842781859 -0.650463255" size="0.1266464314 0.008607285126 0.04148655011" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2303281626 -0.1842781859 -0.8101900856" size="0.1266464314 0.008607280516 0.07491540272" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.1456373195 -0.1842781859 -0.7135338851" size="0.04195559838 0.008607275906 0.02419828734" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.3137658737 -0.1842781859 -0.7135338851" size="0.0432087086 0.008607271296 0.0241982689" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer0__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_fridge_2" type="mesh" mesh="home_rc_fridge_2_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_fridge__freezer_drawer1">
+              <joint axis="0.0 -1.0 0.0" pos="-0.2303281527 -0.01688020215 -0.3562080133" limited="true" name="ix_a2_fridge__freezer_drawer1_joint" range="0 0.3761999834" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="-0.2275425106 0.1581268916 -0.3540194105" size="0.1150023611 0.002726063431 0.133353614" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.3453995304 -0.004095867419 -0.3540194105" size="0.002866566585 0.1649548413 0.133353555" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.1151737536 -0.004212271614 -0.3540193511" size="0.002587757425 0.1648383878 0.1333534517" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2275425106 -0.004095976319 -0.4847096414" size="0.1150024054 0.1649546348 0.00265746202" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2303281626 -0.1851422183 -0.2594715041" size="0.1266464314 0.009471276999 0.04148640628" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2303281626 -0.185142248 -0.4191983347" size="0.1266464314 0.009471307425 0.07491510768" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.1456373195 -0.185142248 -0.3225421342" size="0.04195559838 0.009471302815 0.02419814167" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.3137658737 -0.185142248 -0.3225421342" size="0.0432087086 0.009471301893 0.02419812323" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__freezer_drawer1__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_fridge_3" type="mesh" mesh="home_rc_fridge_3_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_fridge__fridge_door">
+              <joint axis="0.0 0.0 1.0" pos="0.4096240154 -0.3444718015 0.002091959007" limited="true" name="ix_a2_fridge__fridge_door_joint" range="0 1.570796327" type="hinge" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="0.3602995248 -0.2683295584 0.2564240962" size="0.004067716516 0.03656609254 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.04507348031 -0.2683295584 0.2564240962" size="0.004067716977 0.03656609254 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.2323160231 0.2564240962" size="0.1617413069 0.002122351098 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.2673801089 0.2092678341" size="0.1617413069 0.03570549643 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.3039819021 0.2564241259" size="0.1617413069 0.00212235202 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.3039819021 0.04384910776" size="0.1617413069 0.00212235202 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.267658685 -0.003793531332" size="0.1617413069 0.03542693898 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.2328731258 0.04384909786" size="0.1617413069 0.002122351098 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.04507348031 -0.2686080751 0.04384909786" size="0.004067716977 0.03628753509 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision8" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.3602995248 -0.2686080751 0.04384909786" size="0.004067716516 0.03628753509 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision9" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.04507348031 -0.2679662977 0.4858885234" size="0.004067716977 0.03692932733 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision10" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2041458318 -0.2315895414 0.4858885234" size="0.1572402493 0.002122351098 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision11" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.2670169076 0.4395022735" size="0.1617413069 0.03606873122 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision12" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.3039819021 0.4858885234" size="0.1617413069 0.00212235202 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision13" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.2665870298 0.6598977863" size="0.1617413069 0.03649860884 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision14" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.2307297858 0.7060970352" size="0.1617413069 0.002122351098 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision15" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.04507348031 -0.26753642 0.7060970352" size="0.004067716977 0.03735920495 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision16" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.3602995248 -0.26753642 0.7060970352" size="0.004067716516 0.03735920495 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision17" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.3602995248 -0.2679662977 0.4858885234" size="0.004067716516 0.03692932733 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision18" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2026259541 -0.3039819021 0.7060970352" size="0.1617413069 0.00212235202 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision19" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.1967297025 -0.2753511133 0.8762860862" size="0.1923856361 0.02910014799 0.009965253627" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision20" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.3817174016 -0.2753511133 0.3775391761" size="0.008176267903 0.02910014799 0.5087121595" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision21" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.01655203697 -0.2753511133 0.3775391761" size="0.01014550276 0.02910014799 0.5087121595" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision22" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.1967297025 -0.2753511133 -0.1250618138" size="0.1923856361 0.02910014799 0.009965253627" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision23" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.01207804897 -0.3901444792 0.545997628" size="0.009721771253 0.01901899963 0.02235013444" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision24" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.01207804897 -0.3901444792 -0.3109308108" size="0.009721771253 0.01901899963 0.02235013444" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision25" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.01214868546 -0.4153438985 0.1271739391" size="0.01605114387 0.007053428832 0.5453016785" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision26" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.179684002 -0.3558873425 0.006172402227" size="0.223249256 0.01476243302 0.9302460229" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door__collision27" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_fridge_4" type="mesh" mesh="home_rc_fridge_4_1000" group="2" contype="0" conaffinity="0" density="0" />
+              <body name="ix_a2_fridge__fridge_door_Clear">
+                <geom type="box" pos="0.3602995248 -0.2683295584 0.2564240962" size="0.004067716516 0.03656609254 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.04507348031 -0.2683295584 0.2564240962" size="0.004067716977 0.03656609254 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.2323160231 0.2564240962" size="0.1617413069 0.002122351098 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.2673801089 0.2092678341" size="0.1617413069 0.03570549643 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.3039819021 0.2564241259" size="0.1617413069 0.00212235202 0.04813921239" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.3039819021 0.04384910776" size="0.1617413069 0.00212235202 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.267658685 -0.003793531332" size="0.1617413069 0.03542693898 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.2328731258 0.04384909786" size="0.1617413069 0.002122351098 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.04507348031 -0.2686080751 0.04384909786" size="0.004067716977 0.03628753509 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision8" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.3602995248 -0.2686080751 0.04384909786" size="0.004067716516 0.03628753509 0.0482784948" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision9" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.04507348031 -0.2679662977 0.4858885234" size="0.004067716977 0.03692932733 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision10" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2041458318 -0.2315895414 0.4858885234" size="0.1572402493 0.002122351098 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision11" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.2670169076 0.4395022735" size="0.1617413069 0.03606873122 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision12" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.3039819021 0.4858885234" size="0.1617413069 0.00212235202 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision13" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.2665870298 0.6598977863" size="0.1617413069 0.03649860884 0.002546066008" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision14" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.2307297858 0.7060970352" size="0.1617413069 0.002122351098 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision15" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.04507348031 -0.26753642 0.7060970352" size="0.004067716977 0.03735920495 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision16" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.3602995248 -0.26753642 0.7060970352" size="0.004067716516 0.03735920495 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision17" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.3602995248 -0.2679662977 0.4858885234" size="0.004067716516 0.03692932733 0.04893232479" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision18" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom type="box" pos="0.2026259541 -0.3039819021 0.7060970352" size="0.1617413069 0.00212235202 0.04835201951" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_door_Clear__collision19" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom name="dg_a2_fridge_5" type="mesh" mesh="home_rc_fridge_5_1000" group="2" contype="0" conaffinity="0" density="0" />
+              </body>
+            </body>
+            <body name="ix_a2_fridge__fridge_drawer0">
+              <joint axis="0.0 -1.0 0.0" pos="0.17131973 -0.009960122259 -0.7293643012" limited="true" name="ix_a2_fridge__fridge_drawer0_joint" range="0 0.3761999834" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="0.17131973 -0.1839941946 -0.6147626389" size="0.185743009 0.005334804865 0.04371798598" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.1684016655 0.17070593 -0.7269830642" size="0.1779658383 0.002862038597 0.1512766045" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.0005066423776 -0.005722843247 -0.7269830642" size="0.002861923116 0.1726500047 0.1512760735" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.3429295795 -0.005722843247 -0.7269830642" size="0.002861915048 0.1726494442 0.1512755866" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.1684016556 -0.005722843247 -0.8763266267" size="0.1779647024 0.1726488836 0.002789877539" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.17131973 -0.1839941946 -0.7902192124" size="0.185743009 0.005334793801 0.09093435556" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2869279055 -0.1839941946 -0.6791596115" size="0.07013483609 0.005334791496 0.02611519633" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.0541953795 -0.1839941946 -0.6791596115" size="0.06861865448 0.005334789191 0.02611517973" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer0__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_fridge_6" type="mesh" mesh="home_rc_fridge_6_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_fridge__fridge_drawer1">
+              <joint axis="0.0 -1.0 0.0" pos="0.1713197399 -0.009960102459 -0.3390197232" limited="true" name="ix_a2_fridge__fridge_drawer1_joint" range="0 0.3761999834" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="0.1708843478 0.0004715765791 -0.4841513705" size="0.1739188223 0.1833395594 0.002769387035" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.3419574986 0.004539308199 -0.3357702364" size="0.002845700132 0.1792716691 0.1513681711" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.0001389662939 0.0003827933831 -0.3357702364" size="0.003173394917 0.183428028 0.1513679646" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.1708843775 0.1753217058 -0.3362981044" size="0.1739188223 0.008473007379 0.1518956047" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.17131973 -0.1839941946 -0.2270306708" size="0.185743009 0.005334778127 0.04371776838" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.17131973 -0.1839941946 -0.402487274" size="0.185743009 0.005334775822 0.09093377285" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2869279055 -0.1839941946 -0.2914276434" size="0.07013483609 0.005334773517 0.02611505249" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.0541953795 -0.1839941946 -0.2914276434" size="0.06861865448 0.005334771212 0.02611503405" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__fridge_drawer1__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_fridge_7" type="mesh" mesh="home_rc_fridge_7_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_fridge__Body001_Clear">
+              <geom type="box" pos="0.1603882594 -0.007268203478 -0.146123845" size="0.2526163883 0.2373913298 0.004388369686" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__Body001_Clear__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.1603882396 0.01827109269 0.206803447" size="0.2526163883 0.2118520408 0.004388375219" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__Body001_Clear__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.159885577 0.01827108279 0.5497209486" size="0.250815564 0.2118520555 0.00438837568" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_fridge__Body001_Clear__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_fridge_8" type="mesh" mesh="home_rc_fridge_8_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="ix_a2_stove" pos="-8.400000002 6.950000001 0.5664150204" quat="1 0 0 0">
+      <body name="ix_a2_stove__root0">
+        <body name="ix_a2_stove__root1">
+          <body name="ix_a2_stove__object">
+            <geom type="box" pos="-3.959999869e-08 0.3280980078 0.0004268087859" size="0.3768793488 0.02037274003 0.5590898103" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-5.939999804e-08 0.01006641867 0.2687405797" size="0.3768792898 0.3129136173 0.01725601292" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.3402562568 0.01951238456 -0.1544732688" size="0.03662242403 0.2905851775 0.4046746401" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.3402826898 0.01951235486 -0.1544732688" size="0.03659584435 0.2905854135 0.4046749941" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="7.919999739e-08 0.04685822305 -0.3909281478" size="0.3768791718 0.301612527 0.1698185824" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-8.909999706e-08 0.2935334558 0.4738086681" size="0.3768792308 0.02197761526 0.08594269402" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-7.919999739e-08 -0.275545889 -0.4307663504" size="0.3768791718 0.02728337505 0.1299824839" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-7.919999739e-08 0.02670466502 0.214804936" size="0.3768792898 0.2962753764 0.0372077303" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-4.949999837e-08 0.2676840617 -0.1430787058" size="0.3768792898 0.05233242279 0.4155842969" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision8" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="2.969999902e-08 0.3226602151 0.3369314112" size="0.3768793488 0.0210891007 0.05093460135" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision9" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="-0.3003697422 -0.02536810566 -0.03460392426" size="0.008045200682 0.2280233195 0.005771785248" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision10" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0.3004030854 -0.02536810566 -0.03460392426" size="0.008045207136 0.2280235703 0.005771790781" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__object__collision11" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom name="dg_a2_stove_0" type="mesh" mesh="home_rc_stove_0_1000" group="2" contype="0" conaffinity="0" density="0" />
+            <site type="cylinder" rgba="0 0 0 0" size="0.07515130518 9.899999673e-05" pos="0.1838749511 0.1387583756 0.2844280994" name="ix_a2_stove__burner_on_rear_right" group="5" />
+            <site type="cylinder" rgba="0 0 0 0" size="0.09472596869 9.899999673e-05" pos="-0.1514604019 0.1269691392 0.2844280994" name="ix_a2_stove__burner_on_rear_left" group="5" />
+            <site type="cylinder" rgba="0 0 0 0" size="0.1193181995 9.899999673e-05" pos="0.1675976588 -0.1422363049 0.2844280994" name="ix_a2_stove__burner_on_front_right" group="5" />
+            <site type="cylinder" rgba="0 0 0 0" size="0.09700455614 9.899999673e-05" pos="-0.1686599782 -0.1461911271 0.2844280994" name="ix_a2_stove__burner_on_front_left" group="5" />
+            <site name="ix_a2_stove__burner_rear_right_place_site" type="cylinder" rgba="0 0 0 0" size="0.07515130518 4.949999712e-05" pos="0.1838749511 0.1387583756 0.2844280994" group="5" />
+            <site name="ix_a2_stove__burner_rear_left_place_site" type="cylinder" rgba="0 0 0 0" size="0.09472596869 4.949999712e-05" pos="-0.1514604019 0.1269691392 0.2844280994" group="5" />
+            <site name="ix_a2_stove__burner_front_right_place_site" type="cylinder" rgba="0 0 0 0" size="0.1193181995 4.949999712e-05" pos="0.1675976588 -0.1422363049 0.2844280994" group="5" />
+            <site name="ix_a2_stove__burner_front_left_place_site" type="cylinder" rgba="0 0 0 0" size="0.09700455614 4.949999712e-05" pos="-0.1686599782 -0.1461911271 0.2844280994" group="5" />
+            <body name="ix_a2_stove__knob_front_left">
+              <joint axis="0.0 -1.0 0.0" pos="-0.2969752798 0.2613381025 0.4764025967" limited="true" name="ix_a2_stove__knob_front_left_joint" range="0 3.490658504" type="hinge" damping="0.05" frictionloss="0.75" armature="1" />
+              <geom type="cylinder" pos="-0.2972187505 0.2555421279 0.4763400485" size="0.02456493753 0.01051531897" quat="0.7071067094802856 0.70710688829422 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_front_left__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2970908722 0.2429183908 0.4723633968" size="0.005708161534 0.003935416062 0.01782191089" quat="1.0 0.0 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_front_left__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_1" type="mesh" mesh="home_rc_stove_1_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_stove__knob_front_right">
+              <joint axis="0.0 -1.0 0.0" pos="0.2970246709 0.2613381025 0.4764025967" limited="true" name="ix_a2_stove__knob_front_right_joint" range="0 3.490658504" type="hinge" damping="0.05" frictionloss="0.75" armature="1" />
+              <geom type="cylinder" pos="0.2966116924 0.2555421279 0.4765099622" size="0.02456493753 0.01051531897" quat="0.7071067094802856 0.70710688829422 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_front_right__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2968728346 0.2429183908 0.4725791673" size="0.005708169372 0.003935419289 0.01782193118" quat="1.0 0.0 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_front_right__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_2" type="mesh" mesh="home_rc_stove_2_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_stove__knob_rear_left">
+              <joint axis="0.0 -1.0 0.0" pos="-0.1781752936 0.2613381025 0.47642207" limited="true" name="ix_a2_stove__knob_rear_left_joint" range="0 3.490658504" type="hinge" damping="0.05" armature="1" frictionloss="0.75" />
+              <geom type="cylinder" pos="-0.1779941335 0.2555421279 0.4763400485" size="0.02456493753 0.01051531897" quat="0.7071067094802856 0.70710688829422 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_rear_left__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.1784325649 0.2429183908 0.4723633968" size="0.005708172138 0.003935421133 0.0178219533" quat="1.0 0.0 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_rear_left__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_3" type="mesh" mesh="home_rc_stove_3_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_stove__knob_rear_right">
+              <joint axis="0.0 -1.0 0.0" pos="0.1782246946 0.2613381025 0.47642207" limited="true" name="ix_a2_stove__knob_rear_right_joint" range="0 3.490658504" type="hinge" damping="0.05" frictionloss="0.75" armature="1" />
+              <geom type="cylinder" pos="0.177909934 0.2555421279 0.4762810445" size="0.02456493753 0.01051531897" quat="0.7071067094802856 0.70710688829422 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_rear_right__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.1781552857 0.2429183908 0.4725791673" size="0.005708179975 0.00393542436 0.01782197359" quat="1.0 0.0 0.0 0.0" friction="100 0.5 0.01" density="450" name="ix_a2_stove__knob_rear_right__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_4" type="mesh" mesh="home_rc_stove_4_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_stove__Door001">
+              <joint axis="1.0 0.0 0.0" pos="2.445299919e-05 -0.3028540976 -0.2876978911" limited="true" name="ix_a2_stove__Door001_joint" range="0 1.570796327" type="hinge" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="-0.0001623203946 -0.2877012175 -0.02230284796" size="0.3760166727 0.01514600566 0.2674590005" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__Door001__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.2541555141 -0.3160830811 0.2253295762" size="0.05646104038 0.01108713808 0.01627279694" quat="1.9142196094890096e-07 0.9831273555755615 -0.18292252719402313 -3.5616331217624975e-08" density="450" name="ix_a2_stove__Door001__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.2526536842 -0.3167651613 0.2253295762" size="0.05517766979 0.011087139 0.01627279694" quat="0.9820809364318848 0.0 0.0 0.1884595900774002" density="450" name="ix_a2_stove__Door001__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.002171515428 -0.339416618 0.2253295762" size="0.2037063195 0.00949041894 0.01627314177" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__Door001__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.0001118897963 -0.2890863265 -0.005610102115" size="0.3737515687 0.01063689051 0.1478275243" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__Door001__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_5" type="mesh" mesh="home_rc_stove_5_1000" group="2" contype="0" conaffinity="0" density="0" />
+              <body name="ix_a2_stove__Door001_Clear">
+                <geom type="box" pos="-0.0001118897963 -0.2890863265 -0.005610102115" size="0.3737515687 0.01063689051 0.1478275243" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__Door001_Clear__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+                <geom name="dg_a2_stove_6" type="mesh" mesh="home_rc_stove_6_1000" group="2" contype="0" conaffinity="0" density="0" />
+              </body>
+            </body>
+            <body name="ix_a2_stove__Knob001">
+              <joint axis="0.0 1.0 0.0" pos="-0.06025893191 0.2563517003 0.4777853197" limited="true" name="ix_a2_stove__Knob001_joint" range="0 5.235987756" type="hinge" damping="0.05" armature="0.001" />
+              <geom type="cylinder" pos="-0.06095432769 0.2555421279 0.4776570355" size="0.02456493753 0.01051531897" quat="0.7071067094802856 0.70710688829422 0.0 0.0" density="450" name="ix_a2_stove__Knob001__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="-0.05676519233 0.2429183908 0.4776742615" size="0.01782199572 0.003935428048 0.005708185507" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__Knob001__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_7" type="mesh" mesh="home_rc_stove_7_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_stove__Knob002">
+              <joint axis="0.0 1.0 0.0" pos="0.05942469854 0.2613381025 0.4764025967" limited="true" name="ix_a2_stove__Knob002_joint" range="0 5.585053606" type="hinge" damping="0.05" frictionloss="0.1" armature="0.001" />
+              <geom type="cylinder" pos="0.05961090763 0.2555421279 0.4763400485" size="0.02456493753 0.01051531897" quat="0.7071067094802856 0.70710688829422 0.0 0.0" density="450" name="ix_a2_stove__Knob002__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom type="box" pos="0.05926524914 0.242409115 0.4809199467" size="0.005708190117 0.003935429431 0.01782201416" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__Knob002__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_8" type="mesh" mesh="home_rc_stove_8_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_stove__Shelf001">
+              <joint axis="0.0 -1.0 0.0" pos="-0.0003067217899 -0.02750380289 -0.0241567021" limited="true" name="ix_a2_stove__Shelf001_joint" range="0 0.2969999902" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="4.879709839e-05 -0.02746618289 -0.0241998265" size="0.3028316446 0.2211530371 0.003324625226" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_stove__Shelf001__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_stove_9" type="mesh" mesh="home_rc_stove_9_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="ix_a2_sink" pos="-8.400000002 4.199999999 0.9500000013" quat="1 0 0 0">
+      <body name="ix_a2_sink__root0">
+        <body name="ix_a2_sink__root1">
+          <body name="ix_a2_sink__object">
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0 0 -0.1970656189" size="0.3824658288 0.2094527326 0.005067064332" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.3699100685 0 -0.1099992194" size="0.01369856679 0.2094527326 0.09213346014" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.3698883239 0 -0.109999212" size="0.01372031146 0.2094527326 0.09213346752" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.001201016678 0.2021135387 -0.1097722281" size="0.3596652029 0.007728234393 0.09180875798" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.001201016678 -0.2022456884 -0.109723369" size="0.3596652029 0.007595953259 0.09185761709" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.001201016678 0.1852788292 -0.1151136492" size="0.3596652029 0.01063188644 0.08701851403" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.001201016678 -0.1891853162 -0.1151136492" size="0.3596652029 0.01022165869 0.08701857303" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision6" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.3480095597 0 -0.1152207203" size="0.01002163523 0.209453957 0.08691195926" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision7" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.34613347 0 -0.1152567524" size="0.01099359069 0.20945378 0.08694799138" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision8" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.04943315933 0 -0.1152567524" size="0.02013187925 0.2094527326 0.08694799138" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision9" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.002207039456 0 -0.1868524556" size="0.3433966513 0.1816020184 0.01528022579" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision10" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.330338905 0.1699014254 -0.1152567524" size="0.01972637956 0.007387718383 0.08694799138" quat="0.940239667892456 0.0 0.0 0.3405134379863739" density="450" name="ix_a2_sink__object__collision11" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.02360691751 0.1701494238 -0.1152567524" size="0.01972637956 0.007387718383 0.08694799138" quat="0.940239667892456 0.0 0.0 0.3405134379863739" density="450" name="ix_a2_sink__object__collision12" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.3318780557 -0.1774553074 -0.1152207203" size="0.01972637956 0.007387718383 0.08691195926" quat="0.9531394243240356 0.0 0.0 0.302531361579895" density="450" name="ix_a2_sink__object__collision13" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.07701719158 -0.1765797231 -0.1152207203" size="0.01972637956 0.007387718844 0.08691195926" quat="0.9558876156806946 0.0 0.0 0.29373273253440857" density="450" name="ix_a2_sink__object__collision14" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.330497225 -0.178330877 -0.1152567524" size="0.01972637956 0.007387718383 0.08694799138" quat="0.9399371147155762 0.0 -0.0 -0.34134769439697266" density="450" name="ix_a2_sink__object__collision15" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.07395266873 0.1754029147 -0.1152567524" size="0.01972637956 0.007387718383 0.08694799138" quat="0.9495238065719604 0.0 -0.0 -0.3136950433254242" density="450" name="ix_a2_sink__object__collision16" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="-0.02316910509 -0.1787686765 -0.1152207277" size="0.01972637956 0.007387718844 0.08691196663" quat="0.9591093063354492 0.0 -0.0 -0.28303593397140503" density="450" name="ix_a2_sink__object__collision17" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="box" pos="0.3323158404 0.1745273157 -0.1152207203" size="0.01972637956 0.007387718844 0.08691195926" quat="0.9488807916641235 0.0 -0.0 -0.3156346082687378" density="450" name="ix_a2_sink__object__collision18" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.04895014079 0.1752386938 -0.02690637017" size="0.02048931828 0.001914388982" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision19" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.04895014079 0.1754891411 0.02237059341" size="0.01688158812 0.04904107304" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__object__collision20" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.02009186589 0.1756089285 0.01880248384" size="0.01263964742 0.01739906768" quat="0.7071068286895752 -0.0 0.7071067690849304 0.0" density="450" name="ix_a2_sink__object__collision21" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+            <geom name="dg_a2_sink_0" type="mesh" mesh="home_rc_sink_0_1000" group="2" contype="0" conaffinity="0" density="0" />
+            <body name="ix_a2_sink__handle">
+              <joint axis="1.0 0.0 0.0" pos="0.012453408 0.1757603593 0.01930728392" limited="true" name="ix_a2_sink__handle_temp_joint" type="hinge" range="-0.7853981634 0.7853981634" damping="0.5" frictionloss="1" armature="2" />
+              <joint axis="0.0 1.0 0.0" pos="0.012453408 0.1757603593 0.01930728392" limited="true" name="ix_a2_sink__handle_joint" type="hinge" range="0 0.5" damping="0.5" frictionloss="1" armature="2" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="0.01533447405 0.1756079549 0.01980205255" size="0.01431739361 0.007109273421" quat="0.7071068286895752 -0.0 0.7071067690849304 0.0" density="450" name="ix_a2_sink__handle__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="0.01295092882 0.1757451351 0.05868689452" size="0.003248279761 0.02801492038" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__handle__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom name="dg_a2_sink_1" type="mesh" mesh="home_rc_sink_1_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_sink__spout">
+              <joint axis="0.0 0.0 1.0" pos="-0.04855094396 0.176726035 0.1349589108" limited="true" name="ix_a2_sink__spout_joint" range="-0.7853981634 1.570796327" type="hinge" damping="10" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.04895014079 0.1767201931 0.1115866539" size="0.009472242167 0.03667220135" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__spout__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.05228216066 0.1685736878 0.1665872962" size="0.009472242167 0.02001955639" quat="0.9513658285140991 0.2607976198196411 -0.1363416612148285 0.09109681844711304" density="450" name="ix_a2_sink__spout__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.06147959059 0.1482913422 0.1873554006" size="0.009472241245 0.01485470375" quat="0.8503028154373169 0.4190908372402191 -0.2927687466144562 0.12503796815872192" density="450" name="ix_a2_sink__spout__collision2" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.07379385447 0.1205719073 0.1930929243" size="0.009472242167 0.02001955639" quat="0.7059001326560974 0.5602014064788818 -0.4060839116573334 0.15157592296600342" density="450" name="ix_a2_sink__spout__collision3" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.09845328063 0.06301967434 0.1933157703" size="0.009472242167 0.04745052218" quat="0.6845719814300537 0.5685099959373474 -0.42573148012161255 0.16404356062412262" density="450" name="ix_a2_sink__spout__collision4" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom solimp="0.998 0.998 0.001" solref="0.005 1" type="cylinder" pos="-0.1118652998 0.03142694853 0.1808008144" size="0.007226605558 0.006779564282" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_sink__spout__collision5" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" />
+              <geom name="dg_a2_sink_2" type="mesh" mesh="home_rc_sink_2_1000" group="2" contype="0" conaffinity="0" density="0" />
+              <site type="cylinder" rgba="0 0 0 0" size="0.004645328523 0.1839746507" pos="-0.1121216332 0.03161985869 -0.002352820189" name="ix_a2_sink__water" group="5" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="ix_a2_hood" pos="-8.4 6.949999999 2.049999991" quat="1 0 0 0">
+      <body name="ix_a2_hood__root0">
+        <body name="ix_a2_hood__root1">
+          <body name="ix_a2_hood__object">
+            <geom type="box" pos="-0.00599246977 0.0182011493 0.04152653841" size="0.210158097 0.08081042091 0.395168294" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_hood__object__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom type="box" pos="0 0.002007719923 -0.3948327749" size="0.4772986709 0.1361314444 0.04186136927" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_hood__object__collision1" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+            <geom name="dg_a2_hood_0" type="mesh" mesh="home_rc_hood_0_1000" group="2" contype="0" conaffinity="0" density="0" />
+            <body name="ix_a2_hood__Button001">
+              <joint axis="0.0 1.0 0.0" pos="-0.0598890577 -0.1360388648 -0.4202302339" limited="true" name="ix_a2_hood__Button001_joint" range="0 0.001979999924" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="-0.0598652977 -0.1363180448 -0.4201936039" size="0.00710755036 0.00182120973 0.007050560964" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_hood__Button001__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_hood_1" type="mesh" mesh="home_rc_hood_1_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_hood__Button002">
+              <joint axis="0.0 1.0 0.0" pos="-0.02996234885 -0.1360388648 -0.4202302339" limited="true" name="ix_a2_hood__Button002_joint" range="0 0.001979999924" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="-0.02993462885 -0.1363180448 -0.4201936039" size="0.00710755036 0.00182120973 0.007050560964" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_hood__Button002__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_hood_2" type="mesh" mesh="home_rc_hood_2_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_hood__Button003">
+              <joint axis="0.0 1.0 0.0" pos="-3.563999863e-05 -0.1360388648 -0.4202302339" limited="true" name="ix_a2_hood__Button003_joint" range="0 0.001979999924" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="-1.385999947e-05 -0.1363180448 -0.4201936039" size="0.00710755036 0.00182120973 0.007050560964" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_hood__Button003__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_hood_3" type="mesh" mesh="home_rc_hood_3_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_hood__Button004">
+              <joint axis="0.0 1.0 0.0" pos="0.02989106885 -0.1360388648 -0.4202302339" limited="true" name="ix_a2_hood__Button004_joint" range="0 0.001979999924" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="0.02990789885 -0.1363180448 -0.4201936039" size="0.00710755036 0.00182120973 0.007050560964" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_hood__Button004__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_hood_4" type="mesh" mesh="home_rc_hood_4_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+            <body name="ix_a2_hood__Button005">
+              <joint axis="0.0 1.0 0.0" pos="0.0598177777 -0.1360388648 -0.4202302339" limited="true" name="ix_a2_hood__Button005_joint" range="0 0.001979999924" type="slide" damping="1" frictionloss="1" armature=".01" stiffness="0.05" />
+              <geom type="box" pos="0.0598207477 -0.1363180448 -0.4201936039" size="0.00710755036 0.00182120973 0.007050560964" quat="1.0 0.0 0.0 0.0" density="450" name="ix_a2_hood__Button005__collision0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" solref="0.005 1" />
+              <geom name="dg_a2_hood_5" type="mesh" mesh="home_rc_hood_5_1000" group="2" contype="0" conaffinity="0" density="0" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="ix_a2_fruit" pos="-9.15 3.95 0.99">
+      <freejoint name="ix_a2_fruit__free" />
+      <geom name="furn_a2_fruit" type="sphere" size="0.045" pos="0 0 0" material="a2_walnut" density="550" solref="0.005 1" priority="1" />
+    </body>
+    <body name="ix_a2_book" pos="-7.45 4.25 0.9575">
+      <freejoint name="ix_a2_book__free" />
+      <geom name="furn_a2_book" type="box" size="0.1 0.07 0.02" pos="0 0 0" material="a2_linen" density="350" solref="0.005 1" priority="1" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="ix_a2_fridge__object" body2="ix_a2_fridge__freezer_door" />
+    <exclude body1="ix_a2_fridge__object" body2="ix_a2_fridge__freezer_drawer0" />
+    <exclude body1="ix_a2_fridge__object" body2="ix_a2_fridge__freezer_drawer1" />
+    <exclude body1="ix_a2_fridge__object" body2="ix_a2_fridge__fridge_door" />
+    <exclude body1="ix_a2_fridge__object" body2="ix_a2_fridge__fridge_drawer0" />
+    <exclude body1="ix_a2_fridge__object" body2="ix_a2_fridge__fridge_drawer1" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__knob_front_left" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__knob_front_right" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__knob_rear_left" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__knob_rear_right" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__Door001" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__Knob001" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__Knob002" />
+    <exclude body1="ix_a2_stove__object" body2="ix_a2_stove__Shelf001" />
+    <exclude body1="ix_a2_sink__object" body2="ix_a2_sink__handle" />
+    <exclude body1="ix_a2_sink__object" body2="ix_a2_sink__spout" />
+    <exclude body1="ix_a2_hood__object" body2="ix_a2_hood__Button001" />
+    <exclude body1="ix_a2_hood__object" body2="ix_a2_hood__Button002" />
+    <exclude body1="ix_a2_hood__object" body2="ix_a2_hood__Button003" />
+    <exclude body1="ix_a2_hood__object" body2="ix_a2_hood__Button004" />
+    <exclude body1="ix_a2_hood__object" body2="ix_a2_hood__Button005" />
+  </contact>
+</fixtures>
